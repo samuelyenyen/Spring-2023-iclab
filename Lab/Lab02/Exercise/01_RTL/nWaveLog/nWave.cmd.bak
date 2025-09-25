@@ -1,0 +1,5337 @@
+wvResizeWindow -win $_nWave1 0 23 1920 1017
+wvSetPosition -win $_nWave1 {("G1" 0)}
+wvOpenFile -win $_nWave1 \
+           {/RAID2/COURSE/iclab/iclab081/Lab02/Exercise/01_RTL/QUEEN.fsdb}
+wvGetSignalOpen -win $_nWave1
+wvGetSignalSetScope -win $_nWave1 "/TESTBED"
+wvGetSignalSetScope -win $_nWave1 "/TESTBED/u_QUEEN"
+wvGetSignalClose -win $_nWave1
+wvRestoreSignal -win $_nWave1 \
+           "/RAID2/COURSE/iclab/iclab081/Lab02/Exercise/01_RTL/signal.rc" \
+           -overWriteAutoAlias on -appendSignals on
+wvResizeWindow -win $_nWave1 0 23 1920 1017
+wvZoomOut -win $_nWave1
+wvZoomIn -win $_nWave1
+wvGetSignalOpen -win $_nWave1
+wvGetSignalSetScope -win $_nWave1 "/TESTBED"
+wvGetSignalSetScope -win $_nWave1 "/TESTBED/u_QUEEN"
+wvSetPosition -win $_nWave1 {("G1" 17)}
+wvSetPosition -win $_nWave1 {("G1" 17)}
+wvAddSignal -win $_nWave1 -clear
+wvAddSignal -win $_nWave1 -group {"G1" \
+{/TESTBED/u_QUEEN/clk} \
+{/TESTBED/u_QUEEN/rst_n} \
+{/TESTBED/u_QUEEN/in_valid_num} \
+{/TESTBED/u_QUEEN/in_num\[2:0\]} \
+{/TESTBED/u_QUEEN/in_valid} \
+{/TESTBED/u_QUEEN/row\[3:0\]} \
+{/TESTBED/u_QUEEN/col\[3:0\]} \
+{/TESTBED/u_QUEEN/out\[3:0\]} \
+{/TESTBED/u_QUEEN/out_valid} \
+{/TESTBED/u_QUEEN/current_state\[2:0\]} \
+{/TESTBED/u_QUEEN/next_state\[2:0\]} \
+{/TESTBED/u_QUEEN/flags\[0:11\]} \
+{/TESTBED/u_QUEEN/store_count\[3:0\]} \
+{/TESTBED/u_QUEEN/in_num_r\[2:0\]} \
+{/TESTBED/u_QUEEN/pos\[0:11\]} \
+{/TESTBED/u_QUEEN/idx_c\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r\[3:0\]} \
+}
+wvAddSignal -win $_nWave1 -group {"G2" \
+}
+wvSelectSignal -win $_nWave1 {( "G1" 16 17 )} 
+wvSetPosition -win $_nWave1 {("G1" 17)}
+wvGetSignalClose -win $_nWave1
+wvSetCursor -win $_nWave1 28843.086267 -snap {("G2" 0)}
+wvSetCursor -win $_nWave1 72500.520344 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 77887.555911 -snap {("G1" 10)}
+wvGetSignalOpen -win $_nWave1
+wvGetSignalSetScope -win $_nWave1 "/TESTBED"
+wvGetSignalSetScope -win $_nWave1 "/TESTBED/u_QUEEN"
+wvGetSignalSetScope -win $_nWave1 "/TESTBED/u_QUEEN"
+wvGetSignalClose -win $_nWave1
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvGetSignalOpen -win $_nWave1
+wvSetPosition -win $_nWave1 {("G1" 18)}
+wvSetPosition -win $_nWave1 {("G1" 18)}
+wvAddSignal -win $_nWave1 -clear
+wvAddSignal -win $_nWave1 -group {"G1" \
+{/TESTBED/u_QUEEN/clk} \
+{/TESTBED/u_QUEEN/rst_n} \
+{/TESTBED/u_QUEEN/in_valid_num} \
+{/TESTBED/u_QUEEN/in_num\[2:0\]} \
+{/TESTBED/u_QUEEN/in_valid} \
+{/TESTBED/u_QUEEN/row\[3:0\]} \
+{/TESTBED/u_QUEEN/col\[3:0\]} \
+{/TESTBED/u_QUEEN/out\[3:0\]} \
+{/TESTBED/u_QUEEN/out_valid} \
+{/TESTBED/u_QUEEN/current_state\[2:0\]} \
+{/TESTBED/u_QUEEN/next_state\[2:0\]} \
+{/TESTBED/u_QUEEN/flags\[0:11\]} \
+{/TESTBED/u_QUEEN/store_count\[3:0\]} \
+{/TESTBED/u_QUEEN/in_num_r\[2:0\]} \
+{/TESTBED/u_QUEEN/pos\[0:11\]} \
+{/TESTBED/u_QUEEN/idx_c\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r\[3:0\]} \
+{/TESTBED/u_QUEEN/curr_col\[11:0\]} \
+}
+wvAddSignal -win $_nWave1 -group {"G2" \
+}
+wvSelectSignal -win $_nWave1 {( "G1" 18 )} 
+wvSetPosition -win $_nWave1 {("G1" 18)}
+wvGetSignalClose -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 18 )} 
+wvSetRadix -win $_nWave1 -format UDec
+wvSelectSignal -win $_nWave1 {( "G1" 18 )} 
+wvSetRadix -win $_nWave1 -format Bin
+wvSetCursor -win $_nWave1 72051.600713 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 77438.636281 -snap {("G1" 11)}
+wvGetSignalOpen -win $_nWave1
+wvGetSignalSetScope -win $_nWave1 "/TESTBED"
+wvGetSignalSetScope -win $_nWave1 "/TESTBED/u_QUEEN"
+wvGetSignalSetScope -win $_nWave1 "/TESTBED/u_QUEEN"
+wvGetSignalClose -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 16 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 17 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 18 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 18 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 17 )} 
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSetCursor -win $_nWave1 83947.970925 -snap {("G1" 16)}
+wvSetCursor -win $_nWave1 89896.156030 -snap {("G1" 11)}
+wvSelectSignal -win $_nWave1 {( "G1" 17 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 17 )} 
+wvSetRadix -win $_nWave1 -format UDec
+wvSetCursor -win $_nWave1 101119.146796 -snap {("G1" 17)}
+wvSetCursor -win $_nWave1 107965.171162 -snap {("G1" 1)}
+wvSetCursor -win $_nWave1 78224.245634 -snap {("G1" 17)}
+wvSetCursor -win $_nWave1 90120.615846 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 95732.111228 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 102016.986057 -snap {("G1" 10)}
+wvSetCursor -win $_nWave1 95619.881321 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 101119.146796 -snap {("G1" 10)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvGetSignalOpen -win $_nWave1
+wvSetPosition -win $_nWave1 {("G1" 19)}
+wvSetPosition -win $_nWave1 {("G1" 19)}
+wvAddSignal -win $_nWave1 -clear
+wvAddSignal -win $_nWave1 -group {"G1" \
+{/TESTBED/u_QUEEN/clk} \
+{/TESTBED/u_QUEEN/rst_n} \
+{/TESTBED/u_QUEEN/in_valid_num} \
+{/TESTBED/u_QUEEN/in_num\[2:0\]} \
+{/TESTBED/u_QUEEN/in_valid} \
+{/TESTBED/u_QUEEN/row\[3:0\]} \
+{/TESTBED/u_QUEEN/col\[3:0\]} \
+{/TESTBED/u_QUEEN/out\[3:0\]} \
+{/TESTBED/u_QUEEN/out_valid} \
+{/TESTBED/u_QUEEN/current_state\[2:0\]} \
+{/TESTBED/u_QUEEN/next_state\[2:0\]} \
+{/TESTBED/u_QUEEN/flags\[0:11\]} \
+{/TESTBED/u_QUEEN/store_count\[3:0\]} \
+{/TESTBED/u_QUEEN/in_num_r\[2:0\]} \
+{/TESTBED/u_QUEEN/pos\[0:11\]} \
+{/TESTBED/u_QUEEN/idx_c\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r\[3:0\]} \
+{/TESTBED/u_QUEEN/curr_col\[11:0\]} \
+{/TESTBED/u_QUEEN/given} \
+}
+wvAddSignal -win $_nWave1 -group {"G2" \
+}
+wvSelectSignal -win $_nWave1 {( "G1" 19 )} 
+wvSetPosition -win $_nWave1 {("G1" 19)}
+wvGetSignalClose -win $_nWave1
+wvSaveSignal -win $_nWave1 \
+           "/RAID2/COURSE/iclab/iclab081/Lab02/Exercise/01_RTL/signal.rc"
+wvSetCursor -win $_nWave1 108077.401070 -snap {("G1" 1)}
+wvSetCursor -win $_nWave1 102129.215964 -snap {("G1" 1)}
+wvSetCursor -win $_nWave1 107740.711347 -snap {("G1" 1)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSetCursor -win $_nWave1 96321.318243 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 102381.733257 -snap {("G1" 10)}
+wvSetCursor -win $_nWave1 107768.768824 -snap {("G1" 11)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSetCursor -win $_nWave1 95872.398613 -snap {("G1" 19)}
+wvSetCursor -win $_nWave1 78027.843296 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 83863.798494 -snap {("G1" 16)}
+wvSetCursor -win $_nWave1 95311.249075 -snap {("G1" 11)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSetCursor -win $_nWave1 102045.043534 -snap {("G1" 11)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSetCursor -win $_nWave1 78588.992834 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 83863.798494 -snap {("G1" 10)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSetCursor -win $_nWave1 72079.658190 -snap {("G1" 16)}
+wvSetCursor -win $_nWave1 78476.762927 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 72304.118006 -snap {("G1" 16)}
+wvSetCursor -win $_nWave1 77578.923665 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 83527.108771 -snap {("G1" 10)}
+wvSetCursor -win $_nWave1 90036.443415 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 95423.478982 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 101820.583718 -snap {("G1" 11)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvGetSignalOpen -win $_nWave1
+wvSetPosition -win $_nWave1 {("G1" 20)}
+wvSetPosition -win $_nWave1 {("G1" 20)}
+wvAddSignal -win $_nWave1 -clear
+wvAddSignal -win $_nWave1 -group {"G1" \
+{/TESTBED/u_QUEEN/clk} \
+{/TESTBED/u_QUEEN/rst_n} \
+{/TESTBED/u_QUEEN/in_valid_num} \
+{/TESTBED/u_QUEEN/in_num\[2:0\]} \
+{/TESTBED/u_QUEEN/in_valid} \
+{/TESTBED/u_QUEEN/row\[3:0\]} \
+{/TESTBED/u_QUEEN/col\[3:0\]} \
+{/TESTBED/u_QUEEN/out\[3:0\]} \
+{/TESTBED/u_QUEEN/out_valid} \
+{/TESTBED/u_QUEEN/current_state\[2:0\]} \
+{/TESTBED/u_QUEEN/next_state\[2:0\]} \
+{/TESTBED/u_QUEEN/flags\[0:11\]} \
+{/TESTBED/u_QUEEN/store_count\[3:0\]} \
+{/TESTBED/u_QUEEN/in_num_r\[2:0\]} \
+{/TESTBED/u_QUEEN/pos\[0:11\]} \
+{/TESTBED/u_QUEEN/idx_c\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r\[3:0\]} \
+{/TESTBED/u_QUEEN/curr_col\[11:0\]} \
+{/TESTBED/u_QUEEN/given} \
+{/TESTBED/u_QUEEN/given_r} \
+}
+wvAddSignal -win $_nWave1 -group {"G2" \
+}
+wvSelectSignal -win $_nWave1 {( "G1" 20 )} 
+wvSetPosition -win $_nWave1 {("G1" 20)}
+wvGetSignalClose -win $_nWave1
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSetCursor -win $_nWave1 108105.458547 -snap {("G1" 1)}
+wvSetCursor -win $_nWave1 126286.703587 -snap {("G1" 17)}
+wvSetCursor -win $_nWave1 132150.716262 -snap {("G1" 17)}
+wvSetCursor -win $_nWave1 155831.226777 -snap {("G1" 16)}
+wvSetCursor -win $_nWave1 162424.733851 -snap {("G1" 17)}
+wvSetCursor -win $_nWave1 180241.231691 -snap {("G1" 17)}
+wvSetCursor -win $_nWave1 186077.186889 -snap {("G1" 16)}
+wvSetCursor -win $_nWave1 198422.476731 -snap {("G1" 16)}
+wvSetCursor -win $_nWave1 17171.175871 -snap {("G2" 0)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvUnknownSaveResult -win $_nWave1 -clear
+wvGetSignalOpen -win $_nWave1
+wvGetSignalClose -win $_nWave1
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvGetSignalOpen -win $_nWave1
+wvSetPosition -win $_nWave1 {("G2" 4)}
+wvSetPosition -win $_nWave1 {("G2" 4)}
+wvAddSignal -win $_nWave1 -clear
+wvAddSignal -win $_nWave1 -group {"G1" \
+{/TESTBED/u_QUEEN/clk} \
+{/TESTBED/u_QUEEN/rst_n} \
+{/TESTBED/u_QUEEN/in_valid_num} \
+{/TESTBED/u_QUEEN/in_num\[2:0\]} \
+{/TESTBED/u_QUEEN/in_valid} \
+{/TESTBED/u_QUEEN/row\[3:0\]} \
+{/TESTBED/u_QUEEN/col\[3:0\]} \
+{/TESTBED/u_QUEEN/out\[3:0\]} \
+{/TESTBED/u_QUEEN/out_valid} \
+{/TESTBED/u_QUEEN/current_state\[2:0\]} \
+{/TESTBED/u_QUEEN/next_state\[2:0\]} \
+{/TESTBED/u_QUEEN/store_count\[3:0\]} \
+{/TESTBED/u_QUEEN/in_num_r\[2:0\]} \
+{/TESTBED/u_QUEEN/idx_c\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r\[3:0\]} \
+{/TESTBED/u_QUEEN/curr_col\[11:0\]} \
+{/TESTBED/u_QUEEN/given} \
+{/TESTBED/u_QUEEN/given_r} \
+}
+wvAddSignal -win $_nWave1 -group {"G2" \
+{/TESTBED/u_QUEEN/flags\[0:11\]} \
+{/TESTBED/u_QUEEN/flags_ori\[0:11\]} \
+{/TESTBED/u_QUEEN/pos\[0:11\]} \
+{/TESTBED/u_QUEEN/pos_ori\[0:11\]} \
+}
+wvAddSignal -win $_nWave1 -group {"G3" \
+}
+wvSelectSignal -win $_nWave1 {( "G2" 1 2 3 4 )} 
+wvSetPosition -win $_nWave1 {("G2" 4)}
+wvGetSignalClose -win $_nWave1
+wvSetPosition -win $_nWave1 {("G2" 1)}
+wvSetPosition -win $_nWave1 {("G2" 0)}
+wvSetPosition -win $_nWave1 {("G1" 18)}
+wvMoveSelected -win $_nWave1
+wvSetPosition -win $_nWave1 {("G1" 18)}
+wvSetPosition -win $_nWave1 {("G1" 22)}
+wvSelectGroup -win $_nWave1 {G3}
+wvSetCursor -win $_nWave1 10437.381412 -snap {("G1" 20)}
+wvSetCursor -win $_nWave1 19976.923562 -snap {("G1" 19)}
+wvSelectSignal -win $_nWave1 {( "G1" 19 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 19 20 21 22 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 19 20 21 22 )} 
+wvSetRadix -win $_nWave1 -format UDec
+wvSelectSignal -win $_nWave1 {( "G1" 19 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 19 20 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 19 20 )} 
+wvSetRadix -win $_nWave1 -format Bin
+wvSetCursor -win $_nWave1 92140.754183 -snap {("G1" 20)}
+wvSelectSignal -win $_nWave1 {( "G1" 21 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 20 )} 
+wvSetPosition -win $_nWave1 {("G1" 20)}
+wvSetPosition -win $_nWave1 {("G1" 21)}
+wvMoveSelected -win $_nWave1
+wvSetPosition -win $_nWave1 {("G1" 21)}
+wvSetCursor -win $_nWave1 20538.073101 -snap {("G3" 0)}
+wvSaveSignal -win $_nWave1 \
+           "/RAID2/COURSE/iclab/iclab081/Lab02/Exercise/01_RTL/signal.rc"
+wvGetSignalOpen -win $_nWave1
+wvGetSignalSetScope -win $_nWave1 "/TESTBED"
+wvGetSignalSetScope -win $_nWave1 "/TESTBED/u_QUEEN"
+wvGetSignalSetScope -win $_nWave1 "/TESTBED/u_QUEEN"
+wvSetPosition -win $_nWave1 {("G1" 22)}
+wvSetPosition -win $_nWave1 {("G1" 22)}
+wvAddSignal -win $_nWave1 -clear
+wvAddSignal -win $_nWave1 -group {"G1" \
+{/TESTBED/u_QUEEN/clk} \
+{/TESTBED/u_QUEEN/rst_n} \
+{/TESTBED/u_QUEEN/in_valid_num} \
+{/TESTBED/u_QUEEN/in_num\[2:0\]} \
+{/TESTBED/u_QUEEN/in_valid} \
+{/TESTBED/u_QUEEN/row\[3:0\]} \
+{/TESTBED/u_QUEEN/col\[3:0\]} \
+{/TESTBED/u_QUEEN/out\[3:0\]} \
+{/TESTBED/u_QUEEN/out_valid} \
+{/TESTBED/u_QUEEN/current_state\[2:0\]} \
+{/TESTBED/u_QUEEN/next_state\[2:0\]} \
+{/TESTBED/u_QUEEN/store_count\[3:0\]} \
+{/TESTBED/u_QUEEN/in_num_r\[2:0\]} \
+{/TESTBED/u_QUEEN/idx_c\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r\[3:0\]} \
+{/TESTBED/u_QUEEN/curr_col\[11:0\]} \
+{/TESTBED/u_QUEEN/given} \
+{/TESTBED/u_QUEEN/given_r} \
+{/TESTBED/u_QUEEN/flags\[0:11\]} \
+{/TESTBED/u_QUEEN/pos\[0:11\]} \
+{/TESTBED/u_QUEEN/flags_ori\[0:11\]} \
+{/TESTBED/u_QUEEN/backup} \
+{/TESTBED/u_QUEEN/pos_ori\[0:11\]} \
+}
+wvAddSignal -win $_nWave1 -group {"G2" \
+}
+wvAddSignal -win $_nWave1 -group {"G3" \
+}
+wvSelectSignal -win $_nWave1 {( "G1" 22 )} 
+wvSetPosition -win $_nWave1 {("G1" 22)}
+wvGetSignalClose -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 23 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 22 )} 
+wvSetPosition -win $_nWave1 {("G1" 23)}
+wvMoveSelected -win $_nWave1
+wvSetPosition -win $_nWave1 {("G1" 23)}
+wvSetCursor -win $_nWave1 37484.789156 -snap {("G3" 0)}
+wvSetCursor -win $_nWave1 90569.535476 -snap {("G3" 0)}
+wvSetCursor -win $_nWave1 204595.121652 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 209982.157219 -snap {("G1" 11)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvGetSignalOpen -win $_nWave1
+wvSetPosition -win $_nWave1 {("G1" 25)}
+wvSetPosition -win $_nWave1 {("G1" 25)}
+wvAddSignal -win $_nWave1 -clear
+wvAddSignal -win $_nWave1 -group {"G1" \
+{/TESTBED/u_QUEEN/clk} \
+{/TESTBED/u_QUEEN/rst_n} \
+{/TESTBED/u_QUEEN/in_valid_num} \
+{/TESTBED/u_QUEEN/in_num\[2:0\]} \
+{/TESTBED/u_QUEEN/in_valid} \
+{/TESTBED/u_QUEEN/row\[3:0\]} \
+{/TESTBED/u_QUEEN/col\[3:0\]} \
+{/TESTBED/u_QUEEN/out\[3:0\]} \
+{/TESTBED/u_QUEEN/out_valid} \
+{/TESTBED/u_QUEEN/current_state\[2:0\]} \
+{/TESTBED/u_QUEEN/next_state\[2:0\]} \
+{/TESTBED/u_QUEEN/store_count\[3:0\]} \
+{/TESTBED/u_QUEEN/in_num_r\[2:0\]} \
+{/TESTBED/u_QUEEN/idx_c\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r\[3:0\]} \
+{/TESTBED/u_QUEEN/curr_col\[11:0\]} \
+{/TESTBED/u_QUEEN/given} \
+{/TESTBED/u_QUEEN/given_r} \
+{/TESTBED/u_QUEEN/flags\[0:11\]} \
+{/TESTBED/u_QUEEN/pos\[0:11\]} \
+{/TESTBED/u_QUEEN/flags_ori\[0:11\]} \
+{/TESTBED/u_QUEEN/pos_ori\[0:11\]} \
+{/TESTBED/u_QUEEN/backup} \
+{/TESTBED/u_QUEEN/idx_c_ori\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r_ori\[3:0\]} \
+}
+wvAddSignal -win $_nWave1 -group {"G2" \
+}
+wvAddSignal -win $_nWave1 -group {"G3" \
+}
+wvSelectSignal -win $_nWave1 {( "G1" 24 25 )} 
+wvSetPosition -win $_nWave1 {("G1" 25)}
+wvGetSignalClose -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 24 25 )} 
+wvSetRadix -win $_nWave1 -format UDec
+wvSetCursor -win $_nWave1 215537.537648 -snap {("G1" 25)}
+wvSetCursor -win $_nWave1 84677.465324 -snap {("G1" 23)}
+wvSetCursor -win $_nWave1 78280.360588 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 72332.175483 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 77831.440958 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 83218.476525 -snap {("G1" 10)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSetCursor -win $_nWave1 209982.157219 -snap {("G1" 23)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSetCursor -win $_nWave1 213629.629218
+wvResizeWindow -win $_nWave1 0 23 1920 1017
+wvSetCursor -win $_nWave1 211929.430212 -snap {("G1" 20)}
+wvSelectSignal -win $_nWave1 {( "G1" 20 )} 
+wvSetCursor -win $_nWave1 217210.163926 -snap {("G1" 20)}
+wvZoom -win $_nWave1 216423.671670 219906.708801
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomIn -win $_nWave1
+wvSetCursor -win $_nWave1 209777.056094 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 214161.500350
+wvResizeWindow -win $_nWave1 0 23 1920 1017
+wvSetCursor -win $_nWave1 209943.560044 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 215791.251679 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 210328.276599 -snap {("G1" 11)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSetCursor -win $_nWave1 216022.081612 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 221946.716559 -snap {("G1" 15)}
+wvSetCursor -win $_nWave1 227871.351505 -snap {("G1" 10)}
+wvSetCursor -win $_nWave1 258148.544379 -snap {("G1" 20)}
+wvSetCursor -win $_nWave1 227832.879849 -snap {("G1" 20)}
+wvSelectSignal -win $_nWave1 {( "G1" 21 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 21 22 )} 
+wvSetPosition -win $_nWave1 {("G1" 21)}
+wvSetPosition -win $_nWave1 {("G1" 23)}
+wvSetPosition -win $_nWave1 {("G1" 24)}
+wvSetPosition -win $_nWave1 {("G1" 25)}
+wvSetPosition -win $_nWave1 {("G1" 24)}
+wvSetPosition -win $_nWave1 {("G1" 23)}
+wvMoveSelected -win $_nWave1
+wvSetPosition -win $_nWave1 {("G1" 23)}
+wvSelectSignal -win $_nWave1 {( "G1" 20 )} 
+wvSetCursor -win $_nWave1 239682.149742 -snap {("G1" 14)}
+wvSetCursor -win $_nWave1 245760.671310 -snap {("G1" 10)}
+wvSetCursor -win $_nWave1 204134.340064
+wvSetCursor -win $_nWave1 213290.594072
+wvSetCursor -win $_nWave1 219984.662128
+wvSetCursor -win $_nWave1 222139.074836 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 227448.163294 -snap {("G1" 10)}
+wvSetCursor -win $_nWave1 233757.514795 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 227986.766471 -snap {("G1" 12)}
+wvSetCursor -win $_nWave1 234142.231350 -snap {("G1" 12)}
+wvSetCursor -win $_nWave1 239759.093053 -snap {("G1" 12)}
+wvSetCursor -win $_nWave1 243837.088535
+wvSelectSignal -win $_nWave1 {( "G1" 19 )} 
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvUnknownSaveResult -win $_nWave1 -clear
+wvSelectSignal -win $_nWave1 {( "G1" 11 )} 
+wvSetCursor -win $_nWave1 204284.490677 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 210016.767345 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 214402.536072
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvGetSignalOpen -win $_nWave1
+wvSetPosition -win $_nWave1 {("G2" 1)}
+wvSetPosition -win $_nWave1 {("G2" 1)}
+wvAddSignal -win $_nWave1 -clear
+wvAddSignal -win $_nWave1 -group {"G1" \
+{/TESTBED/u_QUEEN/clk} \
+{/TESTBED/u_QUEEN/rst_n} \
+{/TESTBED/u_QUEEN/in_valid_num} \
+{/TESTBED/u_QUEEN/in_num\[2:0\]} \
+{/TESTBED/u_QUEEN/in_valid} \
+{/TESTBED/u_QUEEN/row\[3:0\]} \
+{/TESTBED/u_QUEEN/col\[3:0\]} \
+{/TESTBED/u_QUEEN/out\[3:0\]} \
+{/TESTBED/u_QUEEN/out_valid} \
+{/TESTBED/u_QUEEN/current_state\[2:0\]} \
+{/TESTBED/u_QUEEN/next_state\[2:0\]} \
+{/TESTBED/u_QUEEN/store_count\[3:0\]} \
+{/TESTBED/u_QUEEN/in_num_r\[2:0\]} \
+{/TESTBED/u_QUEEN/idx_c\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r\[3:0\]} \
+{/TESTBED/u_QUEEN/curr_col\[11:0\]} \
+{/TESTBED/u_QUEEN/given} \
+{/TESTBED/u_QUEEN/given_r} \
+{/TESTBED/u_QUEEN/flags\[0:11\]} \
+{/TESTBED/u_QUEEN/pos\[0:11\]} \
+{/TESTBED/u_QUEEN/idx_c_ori\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r_ori\[3:0\]} \
+}
+wvAddSignal -win $_nWave1 -group {"G2" \
+{/TESTBED/u_QUEEN/backup} \
+}
+wvAddSignal -win $_nWave1 -group {"G3" \
+}
+wvSelectSignal -win $_nWave1 {( "G2" 1 )} 
+wvSetPosition -win $_nWave1 {("G2" 1)}
+wvGetSignalClose -win $_nWave1
+wvSetPosition -win $_nWave1 {("G1" 22)}
+wvSetPosition -win $_nWave1 {("G1" 21)}
+wvSetPosition -win $_nWave1 {("G1" 20)}
+wvMoveSelected -win $_nWave1
+wvSetPosition -win $_nWave1 {("G1" 20)}
+wvSetPosition -win $_nWave1 {("G1" 21)}
+wvSelectGroup -win $_nWave1 {G3}
+wvSetCursor -win $_nWave1 209862.880724 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 36163.356165 -snap {("G1" 22)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSetCursor -win $_nWave1 209978.295690 -snap {("G1" 10)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSetCursor -win $_nWave1 212709.783231
+wvSetCursor -win $_nWave1 217788.041756
+wvSetCursor -win $_nWave1 222019.923861 -snap {("G1" 10)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 12 )} 
+wvGetSignalOpen -win $_nWave1
+wvSetPosition -win $_nWave1 {("G1" 23)}
+wvSetPosition -win $_nWave1 {("G1" 23)}
+wvAddSignal -win $_nWave1 -clear
+wvAddSignal -win $_nWave1 -group {"G1" \
+{/TESTBED/u_QUEEN/clk} \
+{/TESTBED/u_QUEEN/rst_n} \
+{/TESTBED/u_QUEEN/in_valid_num} \
+{/TESTBED/u_QUEEN/in_num\[2:0\]} \
+{/TESTBED/u_QUEEN/in_valid} \
+{/TESTBED/u_QUEEN/row\[3:0\]} \
+{/TESTBED/u_QUEEN/col\[3:0\]} \
+{/TESTBED/u_QUEEN/out\[3:0\]} \
+{/TESTBED/u_QUEEN/out_valid} \
+{/TESTBED/u_QUEEN/current_state\[2:0\]} \
+{/TESTBED/u_QUEEN/next_state\[2:0\]} \
+{/TESTBED/u_QUEEN/store_count\[3:0\]} \
+{/TESTBED/u_QUEEN/in_num_r\[2:0\]} \
+{/TESTBED/u_QUEEN/idx_c\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r\[3:0\]} \
+{/TESTBED/u_QUEEN/curr_col\[11:0\]} \
+{/TESTBED/u_QUEEN/given} \
+{/TESTBED/u_QUEEN/given_r} \
+{/TESTBED/u_QUEEN/flags\[0:11\]} \
+{/TESTBED/u_QUEEN/pos\[0:11\]} \
+{/TESTBED/u_QUEEN/backup} \
+{/TESTBED/u_QUEEN/my_col\[3:0\]} \
+{/TESTBED/u_QUEEN/my_row\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_c_ori\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r_ori\[3:0\]} \
+}
+wvAddSignal -win $_nWave1 -group {"G2" \
+}
+wvAddSignal -win $_nWave1 -group {"G3" \
+}
+wvSelectSignal -win $_nWave1 {( "G1" 22 23 )} 
+wvSetPosition -win $_nWave1 {("G1" 23)}
+wvGetSignalClose -win $_nWave1
+wvSetPosition -win $_nWave1 {("G1" 22)}
+wvSetPosition -win $_nWave1 {("G1" 23)}
+wvSetPosition -win $_nWave1 {("G1" 24)}
+wvSetPosition -win $_nWave1 {("G1" 25)}
+wvMoveSelected -win $_nWave1
+wvSetPosition -win $_nWave1 {("G1" 25)}
+wvSetCursor -win $_nWave1 35932.526232 -snap {("G1" 10)}
+wvGetSignalOpen -win $_nWave1
+wvGetSignalSetScope -win $_nWave1 "/TESTBED"
+wvGetSignalSetScope -win $_nWave1 "/TESTBED/u_QUEEN"
+wvGetSignalSetScope -win $_nWave1 "/TESTBED/u_QUEEN"
+wvSetPosition -win $_nWave1 {("G1" 26)}
+wvSetPosition -win $_nWave1 {("G1" 26)}
+wvAddSignal -win $_nWave1 -clear
+wvAddSignal -win $_nWave1 -group {"G1" \
+{/TESTBED/u_QUEEN/clk} \
+{/TESTBED/u_QUEEN/rst_n} \
+{/TESTBED/u_QUEEN/in_valid_num} \
+{/TESTBED/u_QUEEN/in_num\[2:0\]} \
+{/TESTBED/u_QUEEN/in_valid} \
+{/TESTBED/u_QUEEN/row\[3:0\]} \
+{/TESTBED/u_QUEEN/col\[3:0\]} \
+{/TESTBED/u_QUEEN/out\[3:0\]} \
+{/TESTBED/u_QUEEN/out_valid} \
+{/TESTBED/u_QUEEN/current_state\[2:0\]} \
+{/TESTBED/u_QUEEN/next_state\[2:0\]} \
+{/TESTBED/u_QUEEN/store_count\[3:0\]} \
+{/TESTBED/u_QUEEN/in_num_r\[2:0\]} \
+{/TESTBED/u_QUEEN/idx_c\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r\[3:0\]} \
+{/TESTBED/u_QUEEN/curr_col\[11:0\]} \
+{/TESTBED/u_QUEEN/given} \
+{/TESTBED/u_QUEEN/given_r} \
+{/TESTBED/u_QUEEN/flags\[0:11\]} \
+{/TESTBED/u_QUEEN/pos\[0:11\]} \
+{/TESTBED/u_QUEEN/backup} \
+{/TESTBED/u_QUEEN/idx_c_ori\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r_ori\[3:0\]} \
+{/TESTBED/u_QUEEN/my_col\[3:0\]} \
+{/TESTBED/u_QUEEN/my_row\[3:0\]} \
+{/TESTBED/u_QUEEN/myself\[1:0\]} \
+}
+wvAddSignal -win $_nWave1 -group {"G2" \
+}
+wvAddSignal -win $_nWave1 -group {"G3" \
+}
+wvSelectSignal -win $_nWave1 {( "G1" 26 )} 
+wvSetPosition -win $_nWave1 {("G1" 26)}
+wvGetSignalClose -win $_nWave1
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvGetSignalOpen -win $_nWave1
+wvSetPosition -win $_nWave1 {("G1" 28)}
+wvSetPosition -win $_nWave1 {("G1" 28)}
+wvAddSignal -win $_nWave1 -clear
+wvAddSignal -win $_nWave1 -group {"G1" \
+{/TESTBED/u_QUEEN/clk} \
+{/TESTBED/u_QUEEN/rst_n} \
+{/TESTBED/u_QUEEN/in_valid_num} \
+{/TESTBED/u_QUEEN/in_num\[2:0\]} \
+{/TESTBED/u_QUEEN/in_valid} \
+{/TESTBED/u_QUEEN/row\[3:0\]} \
+{/TESTBED/u_QUEEN/col\[3:0\]} \
+{/TESTBED/u_QUEEN/out\[3:0\]} \
+{/TESTBED/u_QUEEN/out_valid} \
+{/TESTBED/u_QUEEN/current_state\[2:0\]} \
+{/TESTBED/u_QUEEN/next_state\[2:0\]} \
+{/TESTBED/u_QUEEN/store_count\[3:0\]} \
+{/TESTBED/u_QUEEN/in_num_r\[2:0\]} \
+{/TESTBED/u_QUEEN/idx_c\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r\[3:0\]} \
+{/TESTBED/u_QUEEN/curr_col\[11:0\]} \
+{/TESTBED/u_QUEEN/given} \
+{/TESTBED/u_QUEEN/given_r} \
+{/TESTBED/u_QUEEN/flags\[0:11\]} \
+{/TESTBED/u_QUEEN/pos\[0:11\]} \
+{/TESTBED/u_QUEEN/backup} \
+{/TESTBED/u_QUEEN/idx_c_ori\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r_ori\[3:0\]} \
+{/TESTBED/u_QUEEN/my_col\[3:0\]} \
+{/TESTBED/u_QUEEN/my_row\[3:0\]} \
+{/TESTBED/u_QUEEN/myself\[1:0\]} \
+{/TESTBED/u_QUEEN/col_back\[0:5\]} \
+{/TESTBED/u_QUEEN/row_back\[0:5\]} \
+}
+wvAddSignal -win $_nWave1 -group {"G2" \
+}
+wvAddSignal -win $_nWave1 -group {"G3" \
+}
+wvSelectSignal -win $_nWave1 {( "G1" 27 28 )} 
+wvSetPosition -win $_nWave1 {("G1" 28)}
+wvGetSignalClose -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 5 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 6 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 6 7 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 6 7 )} 
+wvSetRadix -win $_nWave1 -format UDec
+wvSelectSignal -win $_nWave1 {( "G1" 27 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 27 28 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 27 28 )} 
+wvSetRadix -win $_nWave1 -format UDec
+wvSaveSignal -win $_nWave1 \
+           "/RAID2/COURSE/iclab/iclab081/Lab02/Exercise/01_RTL/signal.rc"
+wvSetCursor -win $_nWave1 210093.710656 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 215171.969182 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 221866.037238 -snap {("G1" 10)}
+wvSetCursor -win $_nWave1 215941.402292 -snap {("G1" 10)}
+wvSetCursor -win $_nWave1 222096.867171 -snap {("G1" 12)}
+wvGetSignalOpen -win $_nWave1
+wvGetSignalSetScope -win $_nWave1 "/TESTBED"
+wvGetSignalSetScope -win $_nWave1 "/TESTBED/u_QUEEN"
+wvGetSignalSetScope -win $_nWave1 "/TESTBED/u_QUEEN"
+wvGetSignalClose -win $_nWave1
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 24 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 24 25 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 24 25 )} 
+wvSetRadix -win $_nWave1 -format UDec
+wvSetCursor -win $_nWave1 245718.463645 -snap {("G1" 25)}
+wvSetCursor -win $_nWave1 365442.255544 -snap {("G1" 12)}
+wvSetCursor -win $_nWave1 456043.004234 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 461813.752558 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 456196.890856 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 209708.994101 -snap {("G1" 26)}
+wvSelectSignal -win $_nWave1 {( "G1" 14 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 15 )} 
+wvSetCursor -win $_nWave1 221481.320683 -snap {("G1" 10)}
+wvSetCursor -win $_nWave1 36086.412854 -snap {("G1" 10)}
+wvSetCursor -win $_nWave1 84252.925533 -snap {("G1" 10)}
+wvSetCursor -win $_nWave1 264030.971660 -snap {("G1" 11)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvGetSignalOpen -win $_nWave1
+wvSetPosition -win $_nWave1 {("G1" 29)}
+wvSetPosition -win $_nWave1 {("G1" 29)}
+wvAddSignal -win $_nWave1 -clear
+wvAddSignal -win $_nWave1 -group {"G1" \
+{/TESTBED/u_QUEEN/clk} \
+{/TESTBED/u_QUEEN/rst_n} \
+{/TESTBED/u_QUEEN/in_valid_num} \
+{/TESTBED/u_QUEEN/in_num\[2:0\]} \
+{/TESTBED/u_QUEEN/in_valid} \
+{/TESTBED/u_QUEEN/row\[3:0\]} \
+{/TESTBED/u_QUEEN/col\[3:0\]} \
+{/TESTBED/u_QUEEN/out\[3:0\]} \
+{/TESTBED/u_QUEEN/out_valid} \
+{/TESTBED/u_QUEEN/current_state\[2:0\]} \
+{/TESTBED/u_QUEEN/next_state\[2:0\]} \
+{/TESTBED/u_QUEEN/store_count\[3:0\]} \
+{/TESTBED/u_QUEEN/in_num_r\[2:0\]} \
+{/TESTBED/u_QUEEN/idx_c\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r\[3:0\]} \
+{/TESTBED/u_QUEEN/curr_col\[11:0\]} \
+{/TESTBED/u_QUEEN/given} \
+{/TESTBED/u_QUEEN/given_r} \
+{/TESTBED/u_QUEEN/flags\[0:11\]} \
+{/TESTBED/u_QUEEN/pos\[0:11\]} \
+{/TESTBED/u_QUEEN/backup} \
+{/TESTBED/u_QUEEN/idx_c_ori\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r_ori\[3:0\]} \
+{/TESTBED/u_QUEEN/my_col\[3:0\]} \
+{/TESTBED/u_QUEEN/my_row\[3:0\]} \
+{/TESTBED/u_QUEEN/myself\[1:0\]} \
+{/TESTBED/u_QUEEN/col_back\[0:5\]} \
+{/TESTBED/u_QUEEN/row_back\[0:5\]} \
+{/TESTBED/u_QUEEN/backupup} \
+}
+wvAddSignal -win $_nWave1 -group {"G2" \
+}
+wvAddSignal -win $_nWave1 -group {"G3" \
+}
+wvSelectSignal -win $_nWave1 {( "G1" 29 )} 
+wvSetPosition -win $_nWave1 {("G1" 29)}
+wvGetSignalClose -win $_nWave1
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 23 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 22 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 23 )} 
+wvSetCursor -win $_nWave1 38702.485428 -snap {("G1" 7)}
+wvSetCursor -win $_nWave1 36009.469543 -snap {("G1" 1)}
+wvSetCursor -win $_nWave1 61169.932237 -snap {("G1" 7)}
+wvSetCursor -win $_nWave1 72095.882397 -snap {("G1" 1)}
+wvSetCursor -win $_nWave1 78097.460654 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 71865.052464 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 77251.084233 -snap {("G1" 11)}
+wvSelectSignal -win $_nWave1 {( "G1" 26 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 23 )} 
+wvSetCursor -win $_nWave1 84137.510567 -snap {("G1" 29)}
+wvSetCursor -win $_nWave1 67133.038838 -snap {("G1" 29)}
+wvSetCursor -win $_nWave1 81482.966338 -snap {("G1" 24)}
+wvSetCursor -win $_nWave1 81944.626204 -snap {("G1" 25)}
+wvSetCursor -win $_nWave1 81329.079716 -snap {("G1" 24)}
+wvSetCursor -win $_nWave1 81559.909649 -snap {("G1" 25)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSetCursor -win $_nWave1 80482.703294 -snap {("G1" 24)}
+wvSetCursor -win $_nWave1 84175.982222 -snap {("G1" 29)}
+wvSelectSignal -win $_nWave1 {( "G1" 24 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 25 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 24 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 22 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 23 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 26 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 16 )} 
+wvSetCursor -win $_nWave1 78020.517343 -snap {("G1" 11)}
+wvGetSignalOpen -win $_nWave1
+wvGetSignalClose -win $_nWave1
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSetCursor -win $_nWave1 84329.868844 -snap {("G1" 29)}
+wvSetCursor -win $_nWave1 83252.662490 -snap {("G1" 29)}
+wvSelectSignal -win $_nWave1 {( "G1" 22 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 23 )} 
+wvSetCursor -win $_nWave1 209670.522446 -snap {("G1" 11)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSetCursor -win $_nWave1 215864.458980 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 221712.150615 -snap {("G1" 10)}
+wvSetCursor -win $_nWave1 257952.450091 -snap {("G1" 11)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSetCursor -win $_nWave1 264030.971659 -snap {("G1" 15)}
+wvSelectSignal -win $_nWave1 {( "G1" 23 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 22 )} 
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 14 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 15 )} 
+wvSetCursor -win $_nWave1 270109.493227 -snap {("G1" 29)}
+wvSetCursor -win $_nWave1 84252.925533 -snap {("G1" 29)}
+wvSetCursor -win $_nWave1 78020.517343 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 83714.322356 -snap {("G1" 10)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvUnknownSaveResult -win $_nWave1 -clear
+wvSetCursor -win $_nWave1 59554.122706 -snap {("G1" 10)}
+wvSetCursor -win $_nWave1 210363.012245 -snap {("G1" 11)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSetCursor -win $_nWave1 233830.722097 -snap {("G1" 11)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSetCursor -win $_nWave1 239909.243665 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 238216.490823
+wvSetCursor -win $_nWave1 243217.806037
+wvSetCursor -win $_nWave1 247911.348008
+wvSetCursor -win $_nWave1 249757.987471
+wvSetCursor -win $_nWave1 245756.935300 -snap {("G1" 10)}
+wvSetCursor -win $_nWave1 377560.827025 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 455812.174301 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 444116.791031 -snap {("G1" 11)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSetCursor -win $_nWave1 233984.608719 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 239524.527110 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 246988.028276 -snap {("G3" 0)}
+wvSetCursor -win $_nWave1 407838.019899 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 557954.419639 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 540180.514801 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 528254.301597 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 551645.068138 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 534255.879855 -snap {("G1" 12)}
+wvSetCursor -win $_nWave1 528408.188219 -snap {("G1" 11)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSetCursor -win $_nWave1 559724.115792 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 683525.903174 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 719958.560927 -snap {("G3" 0)}
+wvSetCursor -win $_nWave1 810020.706440 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 690566.216129 -snap {("G1" 10)}
+wvSetCursor -win $_nWave1 720035.504238 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 726575.685672 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 731653.944198 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 743810.987334 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 767471.055463 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 810059.178096 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 936015.378185 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 1044197.673436 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 1139876.680651 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 1289646.835492 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 1416257.053725 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 1542367.140436 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 1575375.820850 -snap {("G3" 0)}
+wvSelectSignal -win $_nWave1 {( "G1" 26 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 27 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 26 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 25 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 26 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 27 )} 
+wvSetCursor -win $_nWave1 240140.073598 -snap {("G1" 10)}
+wvSetCursor -win $_nWave1 234369.325273 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 246564.840065 -snap {("G1" 10)}
+wvSetCursor -win $_nWave1 37240.562519 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 44627.120374 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 50474.812009 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 65632.644274 -snap {("G1" 12)}
+wvSelectSignal -win $_nWave1 {( "G1" 25 )} 
+wvSetCursor -win $_nWave1 72095.882397 -snap {("G1" 10)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSetCursor -win $_nWave1 240255.488564 -snap {("G1" 10)}
+wvSelectSignal -win $_nWave1 {( "G1" 14 )} 
+wvSetCursor -win $_nWave1 287691.039789 -snap {("G1" 21)}
+wvSetCursor -win $_nWave1 216095.288914 -snap {("G1" 15)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvGetSignalOpen -win $_nWave1
+wvSetPosition -win $_nWave1 {("G3" 2)}
+wvSetPosition -win $_nWave1 {("G3" 2)}
+wvAddSignal -win $_nWave1 -clear
+wvAddSignal -win $_nWave1 -group {"G1" \
+{/TESTBED/u_QUEEN/clk} \
+{/TESTBED/u_QUEEN/rst_n} \
+{/TESTBED/u_QUEEN/in_valid_num} \
+{/TESTBED/u_QUEEN/in_num\[2:0\]} \
+{/TESTBED/u_QUEEN/in_valid} \
+{/TESTBED/u_QUEEN/row\[3:0\]} \
+{/TESTBED/u_QUEEN/col\[3:0\]} \
+{/TESTBED/u_QUEEN/out\[3:0\]} \
+{/TESTBED/u_QUEEN/out_valid} \
+{/TESTBED/u_QUEEN/current_state\[2:0\]} \
+{/TESTBED/u_QUEEN/next_state\[2:0\]} \
+{/TESTBED/u_QUEEN/store_count\[3:0\]} \
+{/TESTBED/u_QUEEN/in_num_r\[2:0\]} \
+{/TESTBED/u_QUEEN/idx_c\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r\[3:0\]} \
+{/TESTBED/u_QUEEN/curr_col\[11:0\]} \
+{/TESTBED/u_QUEEN/given} \
+{/TESTBED/u_QUEEN/given_r} \
+{/TESTBED/u_QUEEN/flags\[0:11\]} \
+{/TESTBED/u_QUEEN/pos\[0:11\]} \
+{/TESTBED/u_QUEEN/idx_c_ori\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r_ori\[3:0\]} \
+{/TESTBED/u_QUEEN/my_col\[3:0\]} \
+{/TESTBED/u_QUEEN/my_row\[3:0\]} \
+{/TESTBED/u_QUEEN/myself\[1:0\]} \
+{/TESTBED/u_QUEEN/col_back\[0:5\]} \
+{/TESTBED/u_QUEEN/row_back\[0:5\]} \
+}
+wvAddSignal -win $_nWave1 -group {"G2" \
+}
+wvAddSignal -win $_nWave1 -group {"G3" \
+{/TESTBED/u_QUEEN/idx_c_t\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r_t\[3:0\]} \
+}
+wvAddSignal -win $_nWave1 -group {"G4" \
+}
+wvSelectSignal -win $_nWave1 {( "G3" 1 2 )} 
+wvSetPosition -win $_nWave1 {("G3" 2)}
+wvGetSignalClose -win $_nWave1
+wvSetPosition -win $_nWave1 {("G3" 1)}
+wvSetPosition -win $_nWave1 {("G3" 0)}
+wvSetPosition -win $_nWave1 {("G2" 0)}
+wvSetPosition -win $_nWave1 {("G1" 27)}
+wvMoveSelected -win $_nWave1
+wvSetPosition -win $_nWave1 {("G1" 27)}
+wvSetPosition -win $_nWave1 {("G1" 29)}
+wvSetCursor -win $_nWave1 234253.910307 -snap {("G1" 28)}
+wvSetCursor -win $_nWave1 356593.774780 -snap {("G1" 14)}
+wvSelectSignal -win $_nWave1 {( "G1" 14 )} 
+wvSetCursor -win $_nWave1 395950.278351 -snap {("G1" 14)}
+wvSetCursor -win $_nWave1 407645.661621 -snap {("G1" 14)}
+wvSetCursor -win $_nWave1 395026.958619 -snap {("G1" 14)}
+wvSetCursor -win $_nWave1 407030.115133 -snap {("G1" 14)}
+wvSetCursor -win $_nWave1 396334.994906 -snap {("G1" 1)}
+wvSetCursor -win $_nWave1 402259.629852 -snap {("G1" 1)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 21 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 22 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 21 )} 
+wvSetCursor -win $_nWave1 65863.474207 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 23775.483096 -snap {("G1" 21)}
+wvSetCursor -win $_nWave1 61785.478724
+wvSetCursor -win $_nWave1 65555.700963 -snap {("G1" 10)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 11 )} 
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSetCursor -win $_nWave1 77943.574032 -snap {("G1" 11)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSetCursor -win $_nWave1 233292.118920 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 215902.930636 -snap {("G1" 14)}
+wvSetCursor -win $_nWave1 205130.867098 -snap {("G1" 22)}
+wvSetCursor -win $_nWave1 66575.496575 -snap {("G1" 22)}
+wvSetCursor -win $_nWave1 234176.966996 -snap {("G1" 11)}
+wvSelectSignal -win $_nWave1 {( "G1" 22 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 21 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 22 )} 
+wvSetCursor -win $_nWave1 203938.245777 -snap {("G1" 10)}
+wvSetCursor -win $_nWave1 197782.780898 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 215941.402292 -snap {("G1" 11)}
+wvSelectSignal -win $_nWave1 {( "G1" 11 )} 
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 21 )} 
+wvSetCursor -win $_nWave1 432036.691205 -snap {("G1" 11)}
+wvSelectSignal -win $_nWave1 {( "G1" 14 )} 
+wvGetSignalOpen -win $_nWave1
+wvSetPosition -win $_nWave1 {("G1" 30)}
+wvSetPosition -win $_nWave1 {("G1" 30)}
+wvAddSignal -win $_nWave1 -clear
+wvAddSignal -win $_nWave1 -group {"G1" \
+{/TESTBED/u_QUEEN/clk} \
+{/TESTBED/u_QUEEN/rst_n} \
+{/TESTBED/u_QUEEN/in_valid_num} \
+{/TESTBED/u_QUEEN/in_num\[2:0\]} \
+{/TESTBED/u_QUEEN/in_valid} \
+{/TESTBED/u_QUEEN/row\[3:0\]} \
+{/TESTBED/u_QUEEN/col\[3:0\]} \
+{/TESTBED/u_QUEEN/out\[3:0\]} \
+{/TESTBED/u_QUEEN/out_valid} \
+{/TESTBED/u_QUEEN/current_state\[2:0\]} \
+{/TESTBED/u_QUEEN/next_state\[2:0\]} \
+{/TESTBED/u_QUEEN/store_count\[3:0\]} \
+{/TESTBED/u_QUEEN/in_num_r\[2:0\]} \
+{/TESTBED/u_QUEEN/idx_c\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r\[3:0\]} \
+{/TESTBED/u_QUEEN/curr_col\[11:0\]} \
+{/TESTBED/u_QUEEN/given} \
+{/TESTBED/u_QUEEN/given_r} \
+{/TESTBED/u_QUEEN/flags\[0:11\]} \
+{/TESTBED/u_QUEEN/pos\[0:11\]} \
+{/TESTBED/u_QUEEN/idx_c_ori\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r_ori\[3:0\]} \
+{/TESTBED/u_QUEEN/my_col\[3:0\]} \
+{/TESTBED/u_QUEEN/my_row\[3:0\]} \
+{/TESTBED/u_QUEEN/myself\[1:0\]} \
+{/TESTBED/u_QUEEN/col_back\[0:5\]} \
+{/TESTBED/u_QUEEN/row_back\[0:5\]} \
+{/TESTBED/u_QUEEN/idx_c_t\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r_t\[3:0\]} \
+{/TESTBED/u_QUEEN/last} \
+}
+wvAddSignal -win $_nWave1 -group {"G2" \
+}
+wvAddSignal -win $_nWave1 -group {"G3" \
+}
+wvAddSignal -win $_nWave1 -group {"G4" \
+}
+wvSelectSignal -win $_nWave1 {( "G1" 30 )} 
+wvSetPosition -win $_nWave1 {("G1" 30)}
+wvGetSignalClose -win $_nWave1
+wvSetCursor -win $_nWave1 408107.321488 -snap {("G1" 10)}
+wvSetCursor -win $_nWave1 401874.913298 -snap {("G1" 11)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 29 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 29 )} 
+wvSetRadix -win $_nWave1 -format UDec
+wvSetCursor -win $_nWave1 408184.264799 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 557608.174740 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 683602.846485 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 809482.103264 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 935823.019909 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 846261.005917 -snap {("G1" 12)}
+wvGetSignalOpen -win $_nWave1
+wvSetPosition -win $_nWave1 {("G1" 31)}
+wvSetPosition -win $_nWave1 {("G1" 31)}
+wvAddSignal -win $_nWave1 -clear
+wvAddSignal -win $_nWave1 -group {"G1" \
+{/TESTBED/u_QUEEN/clk} \
+{/TESTBED/u_QUEEN/rst_n} \
+{/TESTBED/u_QUEEN/in_valid_num} \
+{/TESTBED/u_QUEEN/in_num\[2:0\]} \
+{/TESTBED/u_QUEEN/in_valid} \
+{/TESTBED/u_QUEEN/row\[3:0\]} \
+{/TESTBED/u_QUEEN/col\[3:0\]} \
+{/TESTBED/u_QUEEN/out\[3:0\]} \
+{/TESTBED/u_QUEEN/out_valid} \
+{/TESTBED/u_QUEEN/current_state\[2:0\]} \
+{/TESTBED/u_QUEEN/next_state\[2:0\]} \
+{/TESTBED/u_QUEEN/store_count\[3:0\]} \
+{/TESTBED/u_QUEEN/in_num_r\[2:0\]} \
+{/TESTBED/u_QUEEN/idx_c\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r\[3:0\]} \
+{/TESTBED/u_QUEEN/curr_col\[11:0\]} \
+{/TESTBED/u_QUEEN/given} \
+{/TESTBED/u_QUEEN/given_r} \
+{/TESTBED/u_QUEEN/flags\[0:11\]} \
+{/TESTBED/u_QUEEN/pos\[0:11\]} \
+{/TESTBED/u_QUEEN/idx_c_ori\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r_ori\[3:0\]} \
+{/TESTBED/u_QUEEN/my_col\[3:0\]} \
+{/TESTBED/u_QUEEN/my_row\[3:0\]} \
+{/TESTBED/u_QUEEN/myself\[1:0\]} \
+{/TESTBED/u_QUEEN/col_back\[0:5\]} \
+{/TESTBED/u_QUEEN/row_back\[0:5\]} \
+{/TESTBED/u_QUEEN/idx_c_t\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r_t\[3:0\]} \
+{/TESTBED/u_QUEEN/last} \
+{/TESTBED/u_QUEEN/rows\[11:0\]} \
+}
+wvAddSignal -win $_nWave1 -group {"G2" \
+}
+wvAddSignal -win $_nWave1 -group {"G3" \
+}
+wvAddSignal -win $_nWave1 -group {"G4" \
+}
+wvSelectSignal -win $_nWave1 {( "G1" 31 )} 
+wvSetPosition -win $_nWave1 {("G1" 31)}
+wvGetSignalClose -win $_nWave1
+wvSetPosition -win $_nWave1 {("G1" 30)}
+wvSetPosition -win $_nWave1 {("G1" 28)}
+wvSetPosition -win $_nWave1 {("G1" 27)}
+wvSetPosition -win $_nWave1 {("G1" 26)}
+wvSetPosition -win $_nWave1 {("G1" 25)}
+wvSetPosition -win $_nWave1 {("G1" 24)}
+wvSetPosition -win $_nWave1 {("G1" 23)}
+wvSetPosition -win $_nWave1 {("G1" 22)}
+wvSetPosition -win $_nWave1 {("G1" 21)}
+wvSetPosition -win $_nWave1 {("G1" 20)}
+wvMoveSelected -win $_nWave1
+wvSetPosition -win $_nWave1 {("G1" 20)}
+wvSetPosition -win $_nWave1 {("G1" 21)}
+wvSelectSignal -win $_nWave1 {( "G1" 21 )} 
+wvSetRadix -win $_nWave1 -format Bin
+wvSelectSignal -win $_nWave1 {( "G1" 11 )} 
+wvSetCursor -win $_nWave1 810405.422996 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 814560.361789
+wvResizeWindow -win $_nWave1 0 23 1920 1017
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSetCursor -win $_nWave1 834214.793518 -snap {("G1" 30)}
+wvSetCursor -win $_nWave1 1074017.774917 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 1338469.152687 -snap {("G1" 30)}
+wvSelectSignal -win $_nWave1 {( "G1" 20 )} 
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvGetSignalOpen -win $_nWave1
+wvSetPosition -win $_nWave1 {("G1" 23)}
+wvSetPosition -win $_nWave1 {("G1" 23)}
+wvAddSignal -win $_nWave1 -clear
+wvAddSignal -win $_nWave1 -group {"G1" \
+{/TESTBED/u_QUEEN/clk} \
+{/TESTBED/u_QUEEN/rst_n} \
+{/TESTBED/u_QUEEN/in_valid_num} \
+{/TESTBED/u_QUEEN/in_num\[2:0\]} \
+{/TESTBED/u_QUEEN/in_valid} \
+{/TESTBED/u_QUEEN/row\[3:0\]} \
+{/TESTBED/u_QUEEN/col\[3:0\]} \
+{/TESTBED/u_QUEEN/out\[3:0\]} \
+{/TESTBED/u_QUEEN/out_valid} \
+{/TESTBED/u_QUEEN/current_state\[2:0\]} \
+{/TESTBED/u_QUEEN/next_state\[2:0\]} \
+{/TESTBED/u_QUEEN/store_count\[3:0\]} \
+{/TESTBED/u_QUEEN/in_num_r\[2:0\]} \
+{/TESTBED/u_QUEEN/idx_c\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r\[3:0\]} \
+{/TESTBED/u_QUEEN/curr_col\[11:0\]} \
+{/TESTBED/u_QUEEN/given} \
+{/TESTBED/u_QUEEN/given_r} \
+{/TESTBED/u_QUEEN/flags\[0:11\]} \
+{/TESTBED/u_QUEEN/pos\[0:11\]} \
+{/TESTBED/u_QUEEN/rows\[11:0\]} \
+{/TESTBED/u_QUEEN/c_ok\[11:0\]} \
+{/TESTBED/u_QUEEN/col_num\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_c_ori\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r_ori\[3:0\]} \
+{/TESTBED/u_QUEEN/my_col\[3:0\]} \
+{/TESTBED/u_QUEEN/my_row\[3:0\]} \
+{/TESTBED/u_QUEEN/myself\[1:0\]} \
+{/TESTBED/u_QUEEN/col_back\[0:5\]} \
+{/TESTBED/u_QUEEN/row_back\[0:5\]} \
+{/TESTBED/u_QUEEN/idx_c_t\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r_t\[3:0\]} \
+{/TESTBED/u_QUEEN/last} \
+}
+wvAddSignal -win $_nWave1 -group {"G2" \
+}
+wvAddSignal -win $_nWave1 -group {"G3" \
+}
+wvAddSignal -win $_nWave1 -group {"G4" \
+}
+wvSelectSignal -win $_nWave1 {( "G1" 22 23 )} 
+wvSetPosition -win $_nWave1 {("G1" 23)}
+wvGetSignalClose -win $_nWave1
+wvSetPosition -win $_nWave1 {("G1" 22)}
+wvSetPosition -win $_nWave1 {("G1" 23)}
+wvSetPosition -win $_nWave1 {("G1" 25)}
+wvSetPosition -win $_nWave1 {("G1" 26)}
+wvSetPosition -win $_nWave1 {("G1" 27)}
+wvSetPosition -win $_nWave1 {("G1" 28)}
+wvSetPosition -win $_nWave1 {("G1" 29)}
+wvSetPosition -win $_nWave1 {("G1" 30)}
+wvSetPosition -win $_nWave1 {("G1" 31)}
+wvSetPosition -win $_nWave1 {("G1" 32)}
+wvSetPosition -win $_nWave1 {("G1" 33)}
+wvMoveSelected -win $_nWave1
+wvSetPosition -win $_nWave1 {("G1" 33)}
+wvZoomOut -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 32 33 )} 
+wvSetRadix -win $_nWave1 -format Bin
+wvSelectSignal -win $_nWave1 {( "G1" 33 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 33 )} 
+wvSetRadix -win $_nWave1 -format UDec
+wvResizeWindow -win $_nWave1 0 23 1920 1017
+wvResizeWindow -win $_nWave1 0 23 1920 1017
+wvResizeWindow -win $_nWave1 0 23 1920 1017
+wvResizeWindow -win $_nWave1 0 23 1920 1017
+wvResizeWindow -win $_nWave1 0 23 1920 1017
+wvSelectSignal -win $_nWave1 {( "G1" 21 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 20 )} 
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSetCursor -win $_nWave1 20479.459189
+wvSearchNext -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchNext -win $_nWave1
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvUnknownSaveResult -win $_nWave1 -clear
+wvGetSignalOpen -win $_nWave1
+wvSetPosition -win $_nWave1 {("G4" 2)}
+wvSetPosition -win $_nWave1 {("G4" 2)}
+wvAddSignal -win $_nWave1 -clear
+wvAddSignal -win $_nWave1 -group {"G1" \
+{/TESTBED/u_QUEEN/clk} \
+{/TESTBED/u_QUEEN/rst_n} \
+{/TESTBED/u_QUEEN/in_valid_num} \
+{/TESTBED/u_QUEEN/in_num\[2:0\]} \
+{/TESTBED/u_QUEEN/in_valid} \
+{/TESTBED/u_QUEEN/row\[3:0\]} \
+{/TESTBED/u_QUEEN/col\[3:0\]} \
+{/TESTBED/u_QUEEN/out\[3:0\]} \
+{/TESTBED/u_QUEEN/out_valid} \
+{/TESTBED/u_QUEEN/current_state\[2:0\]} \
+{/TESTBED/u_QUEEN/next_state\[2:0\]} \
+{/TESTBED/u_QUEEN/store_count\[3:0\]} \
+{/TESTBED/u_QUEEN/in_num_r\[2:0\]} \
+{/TESTBED/u_QUEEN/idx_c\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r\[3:0\]} \
+{/TESTBED/u_QUEEN/curr_col\[11:0\]} \
+{/TESTBED/u_QUEEN/given} \
+{/TESTBED/u_QUEEN/given_r} \
+{/TESTBED/u_QUEEN/flags\[0:11\]} \
+{/TESTBED/u_QUEEN/pos\[0:11\]} \
+{/TESTBED/u_QUEEN/rows\[11:0\]} \
+{/TESTBED/u_QUEEN/idx_c_ori\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r_ori\[3:0\]} \
+{/TESTBED/u_QUEEN/my_col\[3:0\]} \
+{/TESTBED/u_QUEEN/my_row\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_c_t\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r_t\[3:0\]} \
+{/TESTBED/u_QUEEN/last} \
+{/TESTBED/u_QUEEN/c_ok\[11:0\]} \
+{/TESTBED/u_QUEEN/col_num\[3:0\]} \
+}
+wvAddSignal -win $_nWave1 -group {"G2" \
+}
+wvAddSignal -win $_nWave1 -group {"G3" \
+}
+wvAddSignal -win $_nWave1 -group {"G4" \
+{/TESTBED/u_QUEEN/myself} \
+{/TESTBED/u_QUEEN/total} \
+}
+wvAddSignal -win $_nWave1 -group {"G5" \
+}
+wvSelectSignal -win $_nWave1 {( "G4" 1 2 )} 
+wvSetPosition -win $_nWave1 {("G4" 2)}
+wvGetSignalClose -win $_nWave1
+wvSetPosition -win $_nWave1 {("G4" 1)}
+wvSetPosition -win $_nWave1 {("G3" 0)}
+wvSetPosition -win $_nWave1 {("G1" 30)}
+wvMoveSelected -win $_nWave1
+wvSetPosition -win $_nWave1 {("G1" 30)}
+wvSetPosition -win $_nWave1 {("G1" 32)}
+wvSetCursor -win $_nWave1 240295.007797 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 245838.320059 -snap {("G1" 10)}
+wvSetCursor -win $_nWave1 217659.816061 -snap {("G1" 29)}
+wvSetCursor -win $_nWave1 222125.262050 -snap {("G1" 29)}
+wvSetCursor -win $_nWave1 222279.242946
+wvSetCursor -win $_nWave1 234135.771950 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 220277.491296
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvGetSignalOpen -win $_nWave1
+wvSetPosition -win $_nWave1 {("G1" 34)}
+wvSetPosition -win $_nWave1 {("G1" 34)}
+wvAddSignal -win $_nWave1 -clear
+wvAddSignal -win $_nWave1 -group {"G1" \
+{/TESTBED/u_QUEEN/clk} \
+{/TESTBED/u_QUEEN/rst_n} \
+{/TESTBED/u_QUEEN/in_valid_num} \
+{/TESTBED/u_QUEEN/in_num\[2:0\]} \
+{/TESTBED/u_QUEEN/in_valid} \
+{/TESTBED/u_QUEEN/row\[3:0\]} \
+{/TESTBED/u_QUEEN/col\[3:0\]} \
+{/TESTBED/u_QUEEN/out\[3:0\]} \
+{/TESTBED/u_QUEEN/out_valid} \
+{/TESTBED/u_QUEEN/current_state\[2:0\]} \
+{/TESTBED/u_QUEEN/next_state\[2:0\]} \
+{/TESTBED/u_QUEEN/store_count\[3:0\]} \
+{/TESTBED/u_QUEEN/in_num_r\[2:0\]} \
+{/TESTBED/u_QUEEN/idx_c\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r\[3:0\]} \
+{/TESTBED/u_QUEEN/curr_col\[11:0\]} \
+{/TESTBED/u_QUEEN/given} \
+{/TESTBED/u_QUEEN/given_r} \
+{/TESTBED/u_QUEEN/flags\[0:11\]} \
+{/TESTBED/u_QUEEN/pos\[0:11\]} \
+{/TESTBED/u_QUEEN/rows\[11:0\]} \
+{/TESTBED/u_QUEEN/idx_c_ori\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r_ori\[3:0\]} \
+{/TESTBED/u_QUEEN/my_col\[3:0\]} \
+{/TESTBED/u_QUEEN/my_row\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_c_t\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r_t\[3:0\]} \
+{/TESTBED/u_QUEEN/last} \
+{/TESTBED/u_QUEEN/c_ok\[11:0\]} \
+{/TESTBED/u_QUEEN/col_num\[3:0\]} \
+{/TESTBED/u_QUEEN/myself} \
+{/TESTBED/u_QUEEN/total} \
+{/TESTBED/u_QUEEN/col_back\[0:11\]} \
+{/TESTBED/u_QUEEN/row_back\[0:11\]} \
+}
+wvAddSignal -win $_nWave1 -group {"G2" \
+}
+wvAddSignal -win $_nWave1 -group {"G3" \
+}
+wvAddSignal -win $_nWave1 -group {"G4" \
+}
+wvAddSignal -win $_nWave1 -group {"G5" \
+}
+wvSelectSignal -win $_nWave1 {( "G1" 33 34 )} 
+wvSetPosition -win $_nWave1 {("G1" 34)}
+wvGetSignalClose -win $_nWave1
+wvSetCursor -win $_nWave1 229208.383273 -snap {("G1" 1)}
+wvSetCursor -win $_nWave1 233827.810158 -snap {("G1" 1)}
+wvGetSignalOpen -win $_nWave1
+wvGetSignalSetScope -win $_nWave1 "/TESTBED"
+wvGetSignalSetScope -win $_nWave1 "/TESTBED/u_QUEEN"
+wvGetSignalSetScope -win $_nWave1 "/TESTBED/u_QUEEN"
+wvSetPosition -win $_nWave1 {("G1" 36)}
+wvSetPosition -win $_nWave1 {("G1" 36)}
+wvAddSignal -win $_nWave1 -clear
+wvAddSignal -win $_nWave1 -group {"G1" \
+{/TESTBED/u_QUEEN/clk} \
+{/TESTBED/u_QUEEN/rst_n} \
+{/TESTBED/u_QUEEN/in_valid_num} \
+{/TESTBED/u_QUEEN/in_num\[2:0\]} \
+{/TESTBED/u_QUEEN/in_valid} \
+{/TESTBED/u_QUEEN/row\[3:0\]} \
+{/TESTBED/u_QUEEN/col\[3:0\]} \
+{/TESTBED/u_QUEEN/out\[3:0\]} \
+{/TESTBED/u_QUEEN/out_valid} \
+{/TESTBED/u_QUEEN/current_state\[2:0\]} \
+{/TESTBED/u_QUEEN/next_state\[2:0\]} \
+{/TESTBED/u_QUEEN/store_count\[3:0\]} \
+{/TESTBED/u_QUEEN/in_num_r\[2:0\]} \
+{/TESTBED/u_QUEEN/idx_c\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r\[3:0\]} \
+{/TESTBED/u_QUEEN/curr_col\[11:0\]} \
+{/TESTBED/u_QUEEN/given} \
+{/TESTBED/u_QUEEN/given_r} \
+{/TESTBED/u_QUEEN/flags\[0:11\]} \
+{/TESTBED/u_QUEEN/pos\[0:11\]} \
+{/TESTBED/u_QUEEN/rows\[11:0\]} \
+{/TESTBED/u_QUEEN/idx_c_ori\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r_ori\[3:0\]} \
+{/TESTBED/u_QUEEN/my_col\[3:0\]} \
+{/TESTBED/u_QUEEN/my_row\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_c_t\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r_t\[3:0\]} \
+{/TESTBED/u_QUEEN/last} \
+{/TESTBED/u_QUEEN/c_ok\[11:0\]} \
+{/TESTBED/u_QUEEN/col_num\[3:0\]} \
+{/TESTBED/u_QUEEN/myself} \
+{/TESTBED/u_QUEEN/total} \
+{/TESTBED/u_QUEEN/col_back\[0:11\]} \
+{/TESTBED/u_QUEEN/row_back\[0:11\]} \
+{/TESTBED/u_QUEEN/rst_count1\[3:0\]} \
+{/TESTBED/u_QUEEN/rst_count\[3:0\]} \
+}
+wvAddSignal -win $_nWave1 -group {"G2" \
+}
+wvAddSignal -win $_nWave1 -group {"G3" \
+}
+wvAddSignal -win $_nWave1 -group {"G4" \
+}
+wvAddSignal -win $_nWave1 -group {"G5" \
+}
+wvSelectSignal -win $_nWave1 {( "G1" 35 36 )} 
+wvSetPosition -win $_nWave1 {("G1" 36)}
+wvGetSignalClose -win $_nWave1
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSetCursor -win $_nWave1 294188.321453 -snap {("G1" 33)}
+wvSelectSignal -win $_nWave1 {( "G1" 33 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 33 34 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 33 34 )} 
+wvSetRadix -win $_nWave1 -format UDec
+wvSelectSignal -win $_nWave1 {( "G1" 32 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 31 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 30 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 36 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 36 )} 
+wvSetRadix -win $_nWave1 -format UDec
+wvSetCursor -win $_nWave1 299177.302489 -snap {("G1" 36)}
+wvSaveSignal -win $_nWave1 \
+           "/RAID2/COURSE/iclab/iclab081/Lab02/Exercise/01_RTL/signal.rc"
+wvSelectSignal -win $_nWave1 {( "G1" 36 )} 
+wvSetCursor -win $_nWave1 201245.452530 -snap {("G2" 0)}
+wvSetCursor -win $_nWave1 207712.650169 -snap {("G5" 0)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSetCursor -win $_nWave1 305682.995351 -snap {("G1" 9)}
+wvSetCursor -win $_nWave1 564247.595892 -snap {("G1" 10)}
+wvSelectSignal -win $_nWave1 {( "G1" 10 )} 
+wvSetCursor -win $_nWave1 569790.908153 -snap {("G1" 10)}
+wvSetCursor -win $_nWave1 233858.486044 -snap {("G1" 32)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvUnknownSaveResult -win $_nWave1 -clear
+wvSetCursor -win $_nWave1 299400.454495 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 302326.091522
+wvSetCursor -win $_nWave1 306175.613926 -snap {("G1" 10)}
+wvGetSignalOpen -win $_nWave1
+wvSetPosition -win $_nWave1 {("G2" 1)}
+wvSetPosition -win $_nWave1 {("G2" 1)}
+wvAddSignal -win $_nWave1 -clear
+wvAddSignal -win $_nWave1 -group {"G1" \
+{/TESTBED/u_QUEEN/clk} \
+{/TESTBED/u_QUEEN/rst_n} \
+{/TESTBED/u_QUEEN/in_valid_num} \
+{/TESTBED/u_QUEEN/in_num\[2:0\]} \
+{/TESTBED/u_QUEEN/in_valid} \
+{/TESTBED/u_QUEEN/row\[3:0\]} \
+{/TESTBED/u_QUEEN/col\[3:0\]} \
+{/TESTBED/u_QUEEN/out\[3:0\]} \
+{/TESTBED/u_QUEEN/out_valid} \
+{/TESTBED/u_QUEEN/current_state\[2:0\]} \
+{/TESTBED/u_QUEEN/next_state\[2:0\]} \
+{/TESTBED/u_QUEEN/store_count\[3:0\]} \
+{/TESTBED/u_QUEEN/in_num_r\[2:0\]} \
+{/TESTBED/u_QUEEN/idx_c\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r\[3:0\]} \
+{/TESTBED/u_QUEEN/curr_col\[11:0\]} \
+{/TESTBED/u_QUEEN/given} \
+{/TESTBED/u_QUEEN/given_r} \
+{/TESTBED/u_QUEEN/flags\[0:11\]} \
+{/TESTBED/u_QUEEN/pos\[0:11\]} \
+{/TESTBED/u_QUEEN/rows\[11:0\]} \
+{/TESTBED/u_QUEEN/idx_c_ori\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r_ori\[3:0\]} \
+{/TESTBED/u_QUEEN/my_col\[3:0\]} \
+{/TESTBED/u_QUEEN/my_row\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_c_t\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r_t\[3:0\]} \
+{/TESTBED/u_QUEEN/last} \
+{/TESTBED/u_QUEEN/c_ok\[11:0\]} \
+{/TESTBED/u_QUEEN/col_num\[3:0\]} \
+{/TESTBED/u_QUEEN/myself\[1:0\]} \
+{/TESTBED/u_QUEEN/col_back\[0:11\]} \
+{/TESTBED/u_QUEEN/row_back\[0:11\]} \
+{/TESTBED/u_QUEEN/rst_count1\[3:0\]} \
+{/TESTBED/u_QUEEN/rst_count\[3:0\]} \
+}
+wvAddSignal -win $_nWave1 -group {"G2" \
+{/TESTBED/u_QUEEN/my_num\[3:0\]} \
+}
+wvAddSignal -win $_nWave1 -group {"G3" \
+}
+wvAddSignal -win $_nWave1 -group {"G4" \
+}
+wvAddSignal -win $_nWave1 -group {"G5" \
+}
+wvSelectSignal -win $_nWave1 {( "G2" 1 )} 
+wvSetPosition -win $_nWave1 {("G2" 1)}
+wvGetSignalClose -win $_nWave1
+wvSetPosition -win $_nWave1 {("G2" 0)}
+wvSetPosition -win $_nWave1 {("G1" 35)}
+wvMoveSelected -win $_nWave1
+wvSetPosition -win $_nWave1 {("G1" 35)}
+wvSetPosition -win $_nWave1 {("G1" 36)}
+wvSetCursor -win $_nWave1 293395.199545 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 299708.416287 -snap {("G1" 11)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 31 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 11 )} 
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSetCursor -win $_nWave1 366312.852921 -snap {("G1" 11)}
+wvSelectSignal -win $_nWave1 {( "G1" 26 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 27 )} 
+wvSetCursor -win $_nWave1 372780.050560 -snap {("G1" 11)}
+wvSelectSignal -win $_nWave1 {( "G1" 14 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 15 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 14 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 19 )} 
+wvSetCursor -win $_nWave1 304566.513561
+wvSetCursor -win $_nWave1 309493.902238
+wvSetCursor -win $_nWave1 315499.157188
+wvSetCursor -win $_nWave1 322120.335723
+wvSetCursor -win $_nWave1 329819.380531
+wvSetCursor -win $_nWave1 328433.552466
+wvSetCursor -win $_nWave1 305644.379834 -snap {("G1" 19)}
+wvSetCursor -win $_nWave1 303796.609080
+wvGetSignalOpen -win $_nWave1
+wvSetPosition -win $_nWave1 {("G1" 37)}
+wvSetPosition -win $_nWave1 {("G1" 37)}
+wvAddSignal -win $_nWave1 -clear
+wvAddSignal -win $_nWave1 -group {"G1" \
+{/TESTBED/u_QUEEN/clk} \
+{/TESTBED/u_QUEEN/rst_n} \
+{/TESTBED/u_QUEEN/in_valid_num} \
+{/TESTBED/u_QUEEN/in_num\[2:0\]} \
+{/TESTBED/u_QUEEN/in_valid} \
+{/TESTBED/u_QUEEN/row\[3:0\]} \
+{/TESTBED/u_QUEEN/col\[3:0\]} \
+{/TESTBED/u_QUEEN/out\[3:0\]} \
+{/TESTBED/u_QUEEN/out_valid} \
+{/TESTBED/u_QUEEN/current_state\[2:0\]} \
+{/TESTBED/u_QUEEN/next_state\[2:0\]} \
+{/TESTBED/u_QUEEN/store_count\[3:0\]} \
+{/TESTBED/u_QUEEN/in_num_r\[2:0\]} \
+{/TESTBED/u_QUEEN/idx_c\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r\[3:0\]} \
+{/TESTBED/u_QUEEN/curr_col\[11:0\]} \
+{/TESTBED/u_QUEEN/given} \
+{/TESTBED/u_QUEEN/given_r} \
+{/TESTBED/u_QUEEN/flags\[0:11\]} \
+{/TESTBED/u_QUEEN/pos\[0:11\]} \
+{/TESTBED/u_QUEEN/rows\[11:0\]} \
+{/TESTBED/u_QUEEN/idx_c_ori\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r_ori\[3:0\]} \
+{/TESTBED/u_QUEEN/my_col\[3:0\]} \
+{/TESTBED/u_QUEEN/my_row\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_c_t\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r_t\[3:0\]} \
+{/TESTBED/u_QUEEN/last} \
+{/TESTBED/u_QUEEN/c_ok\[11:0\]} \
+{/TESTBED/u_QUEEN/col_num\[3:0\]} \
+{/TESTBED/u_QUEEN/myself\[1:0\]} \
+{/TESTBED/u_QUEEN/col_back\[0:11\]} \
+{/TESTBED/u_QUEEN/row_back\[0:11\]} \
+{/TESTBED/u_QUEEN/rst_count1\[3:0\]} \
+{/TESTBED/u_QUEEN/rst_count\[3:0\]} \
+{/TESTBED/u_QUEEN/my_num\[3:0\]} \
+{/TESTBED/u_QUEEN/cross0\[11:0\]} \
+}
+wvAddSignal -win $_nWave1 -group {"G2" \
+}
+wvAddSignal -win $_nWave1 -group {"G3" \
+}
+wvAddSignal -win $_nWave1 -group {"G4" \
+}
+wvAddSignal -win $_nWave1 -group {"G5" \
+}
+wvSelectSignal -win $_nWave1 {( "G1" 37 )} 
+wvSetPosition -win $_nWave1 {("G1" 37)}
+wvGetSignalClose -win $_nWave1
+wvCut -win $_nWave1
+wvSetPosition -win $_nWave1 {("G2" 0)}
+wvSetPosition -win $_nWave1 {("G1" 36)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSetCursor -win $_nWave1 360615.559763 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 364927.024856 -snap {("G1" 11)}
+wvSelectSignal -win $_nWave1 {( "G1" 14 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 15 )} 
+wvSetCursor -win $_nWave1 360923.521556 -snap {("G1" 20)}
+wvSetCursor -win $_nWave1 365234.986648 -snap {("G1" 10)}
+wvSetCursor -win $_nWave1 359845.655283 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 306876.227003 -snap {("G1" 12)}
+wvSetCursor -win $_nWave1 312265.558369 -snap {("G1" 12)}
+wvSetCursor -win $_nWave1 304720.494457 -snap {("G1" 12)}
+wvSetCursor -win $_nWave1 311341.672992 -snap {("G1" 12)}
+wvSetCursor -win $_nWave1 316731.004358 -snap {("G1" 12)}
+wvSetCursor -win $_nWave1 322428.297515 -snap {("G1" 12)}
+wvSetCursor -win $_nWave1 328741.514258 -snap {("G1" 12)}
+wvSetCursor -win $_nWave1 335208.711897 -snap {("G1" 12)}
+wvSetCursor -win $_nWave1 340598.043262 -snap {("G1" 12)}
+wvSetCursor -win $_nWave1 348143.107174 -snap {("G1" 12)}
+wvSetCursor -win $_nWave1 353224.476748 -snap {("G1" 12)}
+wvSetCursor -win $_nWave1 359075.750802 -snap {("G1" 12)}
+wvSetCursor -win $_nWave1 35877.548805 -snap {("G1" 12)}
+wvSetCursor -win $_nWave1 42190.765548 -snap {("G1" 12)}
+wvSetCursor -win $_nWave1 47734.077810 -snap {("G1" 12)}
+wvSetCursor -win $_nWave1 53893.313656 -snap {("G1" 12)}
+wvSetCursor -win $_nWave1 60360.511295 -snap {("G1" 12)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSetCursor -win $_nWave1 187471.741076 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 251989.736567 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 256455.182556 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 311834.411860 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 318455.590395 -snap {("G1" 10)}
+wvSelectSignal -win $_nWave1 {( "G1" 20 )} 
+wvSetCursor -win $_nWave1 190836.223657 -snap {("G1" 10)}
+wvSelectSignal -win $_nWave1 {( "G1" 26 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 27 )} 
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSetCursor -win $_nWave1 330088.847100
+wvSetCursor -win $_nWave1 318232.318096 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 321927.859604
+wvSetCursor -win $_nWave1 317308.432719 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 323313.687669 -snap {("G1" 10)}
+wvGetSignalOpen -win $_nWave1
+wvGetSignalClose -win $_nWave1
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvGetSignalOpen -win $_nWave1
+wvSetPosition -win $_nWave1 {("G1" 37)}
+wvSetPosition -win $_nWave1 {("G1" 37)}
+wvAddSignal -win $_nWave1 -clear
+wvAddSignal -win $_nWave1 -group {"G1" \
+{/TESTBED/u_QUEEN/clk} \
+{/TESTBED/u_QUEEN/rst_n} \
+{/TESTBED/u_QUEEN/in_valid_num} \
+{/TESTBED/u_QUEEN/in_num\[2:0\]} \
+{/TESTBED/u_QUEEN/in_valid} \
+{/TESTBED/u_QUEEN/row\[3:0\]} \
+{/TESTBED/u_QUEEN/col\[3:0\]} \
+{/TESTBED/u_QUEEN/out\[3:0\]} \
+{/TESTBED/u_QUEEN/out_valid} \
+{/TESTBED/u_QUEEN/current_state\[2:0\]} \
+{/TESTBED/u_QUEEN/next_state\[2:0\]} \
+{/TESTBED/u_QUEEN/store_count\[3:0\]} \
+{/TESTBED/u_QUEEN/in_num_r\[2:0\]} \
+{/TESTBED/u_QUEEN/idx_c\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r\[3:0\]} \
+{/TESTBED/u_QUEEN/curr_col\[11:0\]} \
+{/TESTBED/u_QUEEN/given} \
+{/TESTBED/u_QUEEN/given_r} \
+{/TESTBED/u_QUEEN/flags\[0:11\]} \
+{/TESTBED/u_QUEEN/pos\[0:11\]} \
+{/TESTBED/u_QUEEN/rows\[11:0\]} \
+{/TESTBED/u_QUEEN/idx_c_ori\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r_ori\[3:0\]} \
+{/TESTBED/u_QUEEN/my_col\[3:0\]} \
+{/TESTBED/u_QUEEN/my_row\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_c_t\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r_t\[3:0\]} \
+{/TESTBED/u_QUEEN/last} \
+{/TESTBED/u_QUEEN/c_ok\[11:0\]} \
+{/TESTBED/u_QUEEN/col_num\[3:0\]} \
+{/TESTBED/u_QUEEN/myself\[1:0\]} \
+{/TESTBED/u_QUEEN/col_back\[0:11\]} \
+{/TESTBED/u_QUEEN/row_back\[0:11\]} \
+{/TESTBED/u_QUEEN/rst_count1\[3:0\]} \
+{/TESTBED/u_QUEEN/rst_count\[3:0\]} \
+{/TESTBED/u_QUEEN/my_num\[3:0\]} \
+{/TESTBED/u_QUEEN/GG} \
+}
+wvAddSignal -win $_nWave1 -group {"G2" \
+}
+wvAddSignal -win $_nWave1 -group {"G3" \
+}
+wvAddSignal -win $_nWave1 -group {"G4" \
+}
+wvAddSignal -win $_nWave1 -group {"G5" \
+}
+wvSelectSignal -win $_nWave1 {( "G1" 37 )} 
+wvSetPosition -win $_nWave1 {("G1" 37)}
+wvGetSignalClose -win $_nWave1
+wvSetCursor -win $_nWave1 137504.940272 -snap {("G1" 37)}
+wvSelectSignal -win $_nWave1 {( "G1" 26 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 27 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 22 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 23 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 26 )} 
+wvSetCursor -win $_nWave1 143040.553489
+wvSetCursor -win $_nWave1 210792.147799 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 214949.631996 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 221847.976144 -snap {("G1" 10)}
+wvSetCursor -win $_nWave1 258341.448534 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 261883.009145
+wvSetCursor -win $_nWave1 263576.799003 -snap {("G1" 11)}
+wvSelectSignal -win $_nWave1 {( "G1" 14 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 15 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 14 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 15 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 27 )} 
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 14 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 15 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 14 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 15 )} 
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 14 )} 
+wvSetCursor -win $_nWave1 269582.053953 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 282208.487438 -snap {("G1" 37)}
+wvSetCursor -win $_nWave1 276357.213384 -snap {("G1" 20)}
+wvSetCursor -win $_nWave1 281284.602062 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 270351.958434 -snap {("G1" 15)}
+wvSelectSignal -win $_nWave1 {( "G1" 16 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 27 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 11 )} 
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSetCursor -win $_nWave1 335947.820199 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 378123.187657 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 269951.608104 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 275340.939470 -snap {("G1" 10)}
+wvSetCursor -win $_nWave1 342784.571988 -snap {("G1" 20)}
+wvSetCursor -win $_nWave1 216589.528539 -snap {("G1" 36)}
+wvSetCursor -win $_nWave1 257856.408711 -snap {("G1" 11)}
+wvSelectSignal -win $_nWave1 {( "G1" 14 )} 
+wvSetCursor -win $_nWave1 264492.985335 -snap {("G1" 15)}
+wvSetCursor -win $_nWave1 269112.412220 -snap {("G1" 15)}
+wvSetCursor -win $_nWave1 341483.433416 -snap {("G1" 11)}
+wvSelectSignal -win $_nWave1 {( "G1" 22 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 23 )} 
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSetCursor -win $_nWave1 209906.757646 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 336840.909396 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 341306.355385 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 270167.181359 -snap {("G1" 11)}
+wvSelectSignal -win $_nWave1 {( "G1" 14 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 15 )} 
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvGetSignalOpen -win $_nWave1
+wvSetPosition -win $_nWave1 {("G1" 38)}
+wvSetPosition -win $_nWave1 {("G1" 38)}
+wvAddSignal -win $_nWave1 -clear
+wvAddSignal -win $_nWave1 -group {"G1" \
+{/TESTBED/u_QUEEN/clk} \
+{/TESTBED/u_QUEEN/rst_n} \
+{/TESTBED/u_QUEEN/in_valid_num} \
+{/TESTBED/u_QUEEN/in_num\[2:0\]} \
+{/TESTBED/u_QUEEN/in_valid} \
+{/TESTBED/u_QUEEN/row\[3:0\]} \
+{/TESTBED/u_QUEEN/col\[3:0\]} \
+{/TESTBED/u_QUEEN/out\[3:0\]} \
+{/TESTBED/u_QUEEN/out_valid} \
+{/TESTBED/u_QUEEN/current_state\[2:0\]} \
+{/TESTBED/u_QUEEN/next_state\[2:0\]} \
+{/TESTBED/u_QUEEN/store_count\[3:0\]} \
+{/TESTBED/u_QUEEN/in_num_r\[2:0\]} \
+{/TESTBED/u_QUEEN/idx_c\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r\[3:0\]} \
+{/TESTBED/u_QUEEN/curr_col\[11:0\]} \
+{/TESTBED/u_QUEEN/given} \
+{/TESTBED/u_QUEEN/given_r} \
+{/TESTBED/u_QUEEN/flags\[0:11\]} \
+{/TESTBED/u_QUEEN/pos\[0:11\]} \
+{/TESTBED/u_QUEEN/rows\[11:0\]} \
+{/TESTBED/u_QUEEN/idx_c_ori\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r_ori\[3:0\]} \
+{/TESTBED/u_QUEEN/my_col\[3:0\]} \
+{/TESTBED/u_QUEEN/my_row\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_c_t\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r_t\[3:0\]} \
+{/TESTBED/u_QUEEN/last} \
+{/TESTBED/u_QUEEN/c_ok\[11:0\]} \
+{/TESTBED/u_QUEEN/col_num\[3:0\]} \
+{/TESTBED/u_QUEEN/myself\[1:0\]} \
+{/TESTBED/u_QUEEN/col_back\[0:11\]} \
+{/TESTBED/u_QUEEN/row_back\[0:11\]} \
+{/TESTBED/u_QUEEN/rst_count1\[3:0\]} \
+{/TESTBED/u_QUEEN/rst_count\[3:0\]} \
+{/TESTBED/u_QUEEN/my_num\[3:0\]} \
+{/TESTBED/u_QUEEN/GG} \
+{/TESTBED/u_QUEEN/meGG} \
+}
+wvAddSignal -win $_nWave1 -group {"G2" \
+}
+wvAddSignal -win $_nWave1 -group {"G3" \
+}
+wvAddSignal -win $_nWave1 -group {"G4" \
+}
+wvAddSignal -win $_nWave1 -group {"G5" \
+}
+wvSelectSignal -win $_nWave1 {( "G1" 38 )} 
+wvSetPosition -win $_nWave1 {("G1" 38)}
+wvGetSignalClose -win $_nWave1
+wvSetCursor -win $_nWave1 276418.805742 -snap {("G1" 38)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSetCursor -win $_nWave1 282424.060693 -snap {("G1" 1)}
+wvSetCursor -win $_nWave1 275648.901262 -snap {("G1" 26)}
+wvSetCursor -win $_nWave1 265024.219427 -snap {("G1" 22)}
+wvSetCursor -win $_nWave1 137712.814481 -snap {("G1" 14)}
+wvSetCursor -win $_nWave1 258587.817968 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 215935.109731 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 138790.680754 -snap {("G1" 22)}
+wvSetCursor -win $_nWave1 149877.305278 -snap {("G1" 10)}
+wvSetCursor -win $_nWave1 138174.757170 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 276557.388550 -snap {("G1" 10)}
+wvSetCursor -win $_nWave1 263930.955064 -snap {("G1" 23)}
+wvSetCursor -win $_nWave1 138374.932335 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 145304.072662 -snap {("G1" 14)}
+wvSetCursor -win $_nWave1 144072.225493 -snap {("G1" 15)}
+wvSetCursor -win $_nWave1 216135.284896 -snap {("G1" 37)}
+wvSetCursor -win $_nWave1 138066.970543 -snap {("G1" 37)}
+wvSetCursor -win $_nWave1 143456.301908 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 138990.855920 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 143764.263701 -snap {("G1" 11)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSetCursor -win $_nWave1 221986.558950 -snap {("G1" 12)}
+wvSetCursor -win $_nWave1 215534.759401 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 275741.289800 -snap {("G1" 38)}
+wvSelectSignal -win $_nWave1 {( "G1" 14 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 15 )} 
+wvSetCursor -win $_nWave1 269428.073057 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 264192.722588 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 269274.092161 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 275433.328007 -snap {("G1" 10)}
+wvSetCursor -win $_nWave1 263884.760795 -snap {("G1" 11)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSetCursor -win $_nWave1 267580.302303
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSetCursor -win $_nWave1 270351.958434 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 275433.328007 -snap {("G1" 10)}
+wvSetCursor -win $_nWave1 209529.504451 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 270351.958434 -snap {("G1" 15)}
+wvSetCursor -win $_nWave1 275471.823231 -snap {("G1" 10)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSetCursor -win $_nWave1 282246.982663 -snap {("G1" 10)}
+wvSelectSignal -win $_nWave1 {( "G1" 11 )} 
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvGetSignalOpen -win $_nWave1
+wvSetPosition -win $_nWave1 {("G1" 39)}
+wvSetPosition -win $_nWave1 {("G1" 39)}
+wvAddSignal -win $_nWave1 -clear
+wvAddSignal -win $_nWave1 -group {"G1" \
+{/TESTBED/u_QUEEN/clk} \
+{/TESTBED/u_QUEEN/rst_n} \
+{/TESTBED/u_QUEEN/in_valid_num} \
+{/TESTBED/u_QUEEN/in_num\[2:0\]} \
+{/TESTBED/u_QUEEN/in_valid} \
+{/TESTBED/u_QUEEN/row\[3:0\]} \
+{/TESTBED/u_QUEEN/col\[3:0\]} \
+{/TESTBED/u_QUEEN/out\[3:0\]} \
+{/TESTBED/u_QUEEN/out_valid} \
+{/TESTBED/u_QUEEN/current_state\[2:0\]} \
+{/TESTBED/u_QUEEN/next_state\[2:0\]} \
+{/TESTBED/u_QUEEN/store_count\[3:0\]} \
+{/TESTBED/u_QUEEN/in_num_r\[2:0\]} \
+{/TESTBED/u_QUEEN/idx_c\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r\[3:0\]} \
+{/TESTBED/u_QUEEN/curr_col\[11:0\]} \
+{/TESTBED/u_QUEEN/given} \
+{/TESTBED/u_QUEEN/given_r} \
+{/TESTBED/u_QUEEN/flags\[0:11\]} \
+{/TESTBED/u_QUEEN/pos\[0:11\]} \
+{/TESTBED/u_QUEEN/rows\[11:0\]} \
+{/TESTBED/u_QUEEN/idx_c_ori\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r_ori\[3:0\]} \
+{/TESTBED/u_QUEEN/my_col\[3:0\]} \
+{/TESTBED/u_QUEEN/my_row\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_c_t\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r_t\[3:0\]} \
+{/TESTBED/u_QUEEN/last} \
+{/TESTBED/u_QUEEN/c_ok\[11:0\]} \
+{/TESTBED/u_QUEEN/col_num\[3:0\]} \
+{/TESTBED/u_QUEEN/myself\[1:0\]} \
+{/TESTBED/u_QUEEN/col_back\[0:11\]} \
+{/TESTBED/u_QUEEN/row_back\[0:11\]} \
+{/TESTBED/u_QUEEN/rst_count1\[3:0\]} \
+{/TESTBED/u_QUEEN/rst_count\[3:0\]} \
+{/TESTBED/u_QUEEN/my_num\[3:0\]} \
+{/TESTBED/u_QUEEN/GG} \
+{/TESTBED/u_QUEEN/meGG} \
+{/TESTBED/u_QUEEN/dont} \
+}
+wvAddSignal -win $_nWave1 -group {"G2" \
+}
+wvAddSignal -win $_nWave1 -group {"G3" \
+}
+wvAddSignal -win $_nWave1 -group {"G4" \
+}
+wvAddSignal -win $_nWave1 -group {"G5" \
+}
+wvSelectSignal -win $_nWave1 {( "G1" 39 )} 
+wvSetPosition -win $_nWave1 {("G1" 39)}
+wvGetSignalClose -win $_nWave1
+wvSetCursor -win $_nWave1 293179.626290 -snap {("G1" 39)}
+wvSetCursor -win $_nWave1 341991.570373 -snap {("G1" 10)}
+wvSetCursor -win $_nWave1 353540.137585 -snap {("G1" 10)}
+wvSetCursor -win $_nWave1 384490.297714 -snap {("G1" 11)}
+wvSelectSignal -win $_nWave1 {( "G1" 14 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 13 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 14 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 15 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 25 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 26 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 27 )} 
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 14 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 15 )} 
+wvSetCursor -win $_nWave1 389502.375884 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 385190.910791 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 389502.375884 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 395199.669041 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 389656.356780 -snap {("G1" 11)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSetCursor -win $_nWave1 396277.535315 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 258787.993133 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 389325.297853 -snap {("G1" 11)}
+wvSelectSignal -win $_nWave1 {( "G1" 31 )} 
+wvResizeWindow -win $_nWave1 0 23 1920 1017
+wvSelectSignal -win $_nWave1 {( "G1" 22 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 23 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 31 )} 
+wvSetCursor -win $_nWave1 264164.959349 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 389372.313449 -snap {("G1" 14)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSetCursor -win $_nWave1 349645.943950 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 379055.775633 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 390296.182507 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 395069.505974 -snap {("G1" 11)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSetCursor -win $_nWave1 389218.335272 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 395993.375032 -snap {("G1" 11)}
+wvSelectSignal -win $_nWave1 {( "G1" 22 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 23 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 22 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 23 )} 
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 31 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 14 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 15 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 31 )} 
+wvSetCursor -win $_nWave1 60051.488777 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 71907.808356 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 66518.572184 -snap {("G1" 10)}
+wvSetCursor -win $_nWave1 70983.939298 -snap {("G1" 11)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSetCursor -win $_nWave1 174149.317454 -snap {("G1" 11)}
+wvSelectSignal -win $_nWave1 {( "G1" 36 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 31 )} 
+wvSetCursor -win $_nWave1 36184.871443 -snap {("G1" 31)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSetCursor -win $_nWave1 162292.997875 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 54354.296252 -snap {("G1" 11)}
+wvSelectSignal -win $_nWave1 {( "G1" 14 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 14 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 13 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 14 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 15 )} 
+wvSetCursor -win $_nWave1 65748.681302 -snap {("G1" 14)}
+wvSetCursor -win $_nWave1 72369.742885 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 60051.488777 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 65286.746773 -snap {("G1" 10)}
+wvSetCursor -win $_nWave1 71291.895651 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 77297.044529 -snap {("G1" 11)}
+wvSelectSignal -win $_nWave1 {( "G1" 24 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 25 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 24 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 25 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 31 )} 
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSetCursor -win $_nWave1 149050.874708 -snap {("G1" 20)}
+wvSelectSignal -win $_nWave1 {( "G1" 20 )} 
+wvSetCursor -win $_nWave1 258290.691921 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 263371.971741 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 264234.249528 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 269007.572995 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 282249.696162 -snap {("G1" 10)}
+wvSetCursor -win $_nWave1 299803.208266 -snap {("G1" 14)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSetCursor -win $_nWave1 264080.271352 -snap {("G1" 12)}
+wvSetCursor -win $_nWave1 275474.656402 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 282095.717985 -snap {("G1" 10)}
+wvSetCursor -win $_nWave1 342301.184939 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 383505.744930 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 387817.133868
+wvSetCursor -win $_nWave1 390280.784690 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 395208.086333 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 401521.191563 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 407372.362265 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 413685.467495 -snap {("G1" 11)}
+wvSelectSignal -win $_nWave1 {( "G1" 14 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 15 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 14 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 15 )} 
+wvSetCursor -win $_nWave1 401513.492655 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 407364.663356 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 479988.470232 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 521986.017832 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 525527.515888
+wvSetCursor -win $_nWave1 533534.381059 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 539670.411386 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 546137.494793 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 617737.346796 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 661675.019418 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 743899.365590 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 780322.903206 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 785404.183026
+wvSetCursor -win $_nWave1 798492.328016 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 815737.883767 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 821589.054469 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 816353.796473 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 821589.054469 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 899717.581149 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 936518.365297 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 952955.535623 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 971586.894962 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 1098049.171199 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 1099434.974787
+wvSetCursor -win $_nWave1 1224865.597242 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 1229330.964356
+wvSetCursor -win $_nWave1 1132324.713255
+wvSetCursor -win $_nWave1 1247746.754248 -snap {("G1" 15)}
+wvSetCursor -win $_nWave1 1242018.766088 -snap {("G1" 14)}
+wvSetCursor -win $_nWave1 1256954.649194 -snap {("G1" 14)}
+wvSelectSignal -win $_nWave1 {( "G1" 14 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 15 )} 
+wvSetCursor -win $_nWave1 1255260.889254
+wvSetCursor -win $_nWave1 1344106.297009 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 3491362.761869 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 3495058.238102
+wvSetCursor -win $_nWave1 7907887.998531 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 7902652.740535 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 7904654.456828
+wvSetCursor -win $_nWave1 4300987.712036 -snap {("G1" 37)}
+wvSetCursor -win $_nWave1 4296368.366746 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 4301757.602918 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 4433378.148064 -snap {("G1" 11)}
+wvSelectSignal -win $_nWave1 {( "G1" 14 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 15 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 14 )} 
+wvSetCursor -win $_nWave1 4301611.323650 -snap {("G1" 14)}
+wvSetCursor -win $_nWave1 4308232.385233 -snap {("G1" 14)}
+wvSelectSignal -win $_nWave1 {( "G1" 26 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 27 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 22 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 23 )} 
+wvSetCursor -win $_nWave1 4302227.236356 -snap {("G1" 37)}
+wvSelectSignal -win $_nWave1 {( "G1" 37 )} 
+wvSetCursor -win $_nWave1 4307308.516175 -snap {("G1" 11)}
+wvSelectSignal -win $_nWave1 {( "G1" 14 )} 
+wvSetCursor -win $_nWave1 4302073.258179 -snap {("G1" 14)}
+wvSetCursor -win $_nWave1 4306692.603470 -snap {("G1" 14)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSetCursor -win $_nWave1 4519020.809749 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 4505162.773878 -snap {("G1" 11)}
+wvSelectSignal -win $_nWave1 {( "G1" 6 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 21 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 30 )} 
+wvSetCursor -win $_nWave1 4595701.941573 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 4505162.773878 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 4511475.879108 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 4517481.027986 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 4512553.726343 -snap {("G1" 11)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSetCursor -win $_nWave1 4518558.875221 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 4523024.242336 -snap {("G1" 11)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 8 )} 
+wvGetSignalOpen -win $_nWave1
+wvSetPosition -win $_nWave1 {("G1" 40)}
+wvSetPosition -win $_nWave1 {("G1" 40)}
+wvAddSignal -win $_nWave1 -clear
+wvAddSignal -win $_nWave1 -group {"G1" \
+{/TESTBED/u_QUEEN/clk} \
+{/TESTBED/u_QUEEN/rst_n} \
+{/TESTBED/u_QUEEN/in_valid_num} \
+{/TESTBED/u_QUEEN/in_num\[2:0\]} \
+{/TESTBED/u_QUEEN/in_valid} \
+{/TESTBED/u_QUEEN/row\[3:0\]} \
+{/TESTBED/u_QUEEN/col\[3:0\]} \
+{/TESTBED/u_QUEEN/out\[3:0\]} \
+{/TESTBED/u_QUEEN/out_valid} \
+{/TESTBED/u_QUEEN/current_state\[2:0\]} \
+{/TESTBED/u_QUEEN/next_state\[2:0\]} \
+{/TESTBED/u_QUEEN/store_count\[3:0\]} \
+{/TESTBED/u_QUEEN/in_num_r\[2:0\]} \
+{/TESTBED/u_QUEEN/idx_c\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r\[3:0\]} \
+{/TESTBED/u_QUEEN/curr_col\[11:0\]} \
+{/TESTBED/u_QUEEN/given} \
+{/TESTBED/u_QUEEN/given_r} \
+{/TESTBED/u_QUEEN/flags\[0:11\]} \
+{/TESTBED/u_QUEEN/pos\[0:11\]} \
+{/TESTBED/u_QUEEN/rows\[11:0\]} \
+{/TESTBED/u_QUEEN/idx_c_ori\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r_ori\[3:0\]} \
+{/TESTBED/u_QUEEN/my_col\[3:0\]} \
+{/TESTBED/u_QUEEN/my_row\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_c_t\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r_t\[3:0\]} \
+{/TESTBED/u_QUEEN/last} \
+{/TESTBED/u_QUEEN/c_ok\[11:0\]} \
+{/TESTBED/u_QUEEN/col_num\[3:0\]} \
+{/TESTBED/u_QUEEN/myself\[1:0\]} \
+{/TESTBED/u_QUEEN/col_back\[0:11\]} \
+{/TESTBED/u_QUEEN/row_back\[0:11\]} \
+{/TESTBED/u_QUEEN/rst_count1\[3:0\]} \
+{/TESTBED/u_QUEEN/rst_count\[3:0\]} \
+{/TESTBED/u_QUEEN/my_num\[3:0\]} \
+{/TESTBED/u_QUEEN/GG} \
+{/TESTBED/u_QUEEN/meGG} \
+{/TESTBED/u_QUEEN/dont} \
+{/TESTBED/u_QUEEN/out_count\[3:0\]} \
+}
+wvAddSignal -win $_nWave1 -group {"G2" \
+}
+wvAddSignal -win $_nWave1 -group {"G3" \
+}
+wvAddSignal -win $_nWave1 -group {"G4" \
+}
+wvAddSignal -win $_nWave1 -group {"G5" \
+}
+wvSelectSignal -win $_nWave1 {( "G1" 40 )} 
+wvSetPosition -win $_nWave1 {("G1" 40)}
+wvGetSignalClose -win $_nWave1
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 40 )} 
+wvSetPosition -win $_nWave1 {("G1" 37)}
+wvSetPosition -win $_nWave1 {("G1" 30)}
+wvSetPosition -win $_nWave1 {("G1" 29)}
+wvSetPosition -win $_nWave1 {("G1" 28)}
+wvSetPosition -win $_nWave1 {("G1" 27)}
+wvSetPosition -win $_nWave1 {("G1" 26)}
+wvSetPosition -win $_nWave1 {("G1" 25)}
+wvSetPosition -win $_nWave1 {("G1" 24)}
+wvSetPosition -win $_nWave1 {("G1" 23)}
+wvSetPosition -win $_nWave1 {("G1" 22)}
+wvSetPosition -win $_nWave1 {("G1" 21)}
+wvSetPosition -win $_nWave1 {("G1" 20)}
+wvSetPosition -win $_nWave1 {("G1" 19)}
+wvSetPosition -win $_nWave1 {("G1" 18)}
+wvSetPosition -win $_nWave1 {("G1" 17)}
+wvSetPosition -win $_nWave1 {("G1" 16)}
+wvSetPosition -win $_nWave1 {("G1" 15)}
+wvSetPosition -win $_nWave1 {("G1" 14)}
+wvSetPosition -win $_nWave1 {("G1" 13)}
+wvSetPosition -win $_nWave1 {("G1" 12)}
+wvSetPosition -win $_nWave1 {("G1" 11)}
+wvSetPosition -win $_nWave1 {("G1" 10)}
+wvSetPosition -win $_nWave1 {("G1" 9)}
+wvSetPosition -win $_nWave1 {("G1" 10)}
+wvSetPosition -win $_nWave1 {("G1" 11)}
+wvMoveSelected -win $_nWave1
+wvSetPosition -win $_nWave1 {("G1" 11)}
+wvSetPosition -win $_nWave1 {("G1" 12)}
+wvSetCursor -win $_nWave1 4589929.439394 -snap {("G1" 10)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSetCursor -win $_nWave1 4595598.160266 -snap {("G1" 9)}
+wvSelectSignal -win $_nWave1 {( "G1" 9 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 9 )} 
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 5 )} 
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSetCursor -win $_nWave1 64195691.560105 -snap {("G1" 11)}
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 12 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 11 )} 
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 11 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 12 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 9 )} 
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 21 )} 
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSetCursor -win $_nWave1 17006.162616
+wvSelectSignal -win $_nWave1 {( "G1" 21 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 21 )} 
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 9 )} 
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSetCursor -win $_nWave1 4623174.271656 -snap {("G1" 3)}
+wvSetCursor -win $_nWave1 4727762.171745 -snap {("G1" 11)}
+wvSelectSignal -win $_nWave1 {( "G1" 5 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 9 )} 
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 8 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 8 )} 
+wvSetRadix -win $_nWave1 -format UDec
+wvSetCursor -win $_nWave1 64129225.807881 -snap {("G1" 7)}
+wvSetCursor -win $_nWave1 64214823.493048 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 64247843.792128 -snap {("G1" 11)}
+wvScrollUp -win $_nWave1 1
+wvSetCursor -win $_nWave1 64149633.203020 -snap {("G1" 7)}
+wvSetCursor -win $_nWave1 64146657.124562 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 64150058.357085
+wvSelectSignal -win $_nWave1 {( "G1" 15 )} 
+wvSetCursor -win $_nWave1 64158278.002350 -snap {("G1" 11)}
+wvScrollDown -win $_nWave1 0
+wvSetCursor -win $_nWave1 64162812.979047 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 64157852.848284 -snap {("G1" 11)}
+wvSelectSignal -win $_nWave1 {( "G1" 17 )} 
+wvSetCursor -win $_nWave1 64325661.157896 -snap {("G1" 9)}
+wvSelectSignal -win $_nWave1 {( "G1" 9 )} 
+wvSearchNext -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 21 )} 
+wvSetCursor -win $_nWave1 64247758.761316 -snap {("G1" 15)}
+wvSelectSignal -win $_nWave1 {( "G1" 23 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 24 )} 
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 7 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 5 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 9 )} 
+wvSearchNext -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSetCursor -win $_nWave1 8503.081308
+wvSelectSignal -win $_nWave1 {( "G1" 9 )} 
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSetCursor -win $_nWave1 101645712.888403 -snap {("G1" 1)}
+wvSelectSignal -win $_nWave1 {( "G1" 12 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 12 )} 
+wvSetRadix -win $_nWave1 -format UDec
+wvSelectSignal -win $_nWave1 {( "G1" 5 )} 
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSetCursor -win $_nWave1 84071782.735864 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 84096370.812641
+wvSetCursor -win $_nWave1 84096512.530663
+wvSetCursor -win $_nWave1 84097079.402750
+wvSetCursor -win $_nWave1 84097362.838794
+wvSetCursor -win $_nWave1 84097362.838794
+wvSetCursor -win $_nWave1 84073001.510845 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 84077819.923587 -snap {("G1" 9)}
+wvSetCursor -win $_nWave1 83918511.978447 -snap {("G1" 9)}
+wvSetCursor -win $_nWave1 84059712.729464 -snap {("G1" 21)}
+wvSetCursor -win $_nWave1 84077710.918232 -snap {("G1" 10)}
+wvSelectSignal -win $_nWave1 {( "G1" 34 )} 
+wvGetSignalOpen -win $_nWave1
+wvGetSignalClose -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 35 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 36 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 35 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 21 )} 
+wvSetPosition -win $_nWave1 {("G1" 21)}
+wvSetPosition -win $_nWave1 {("G1" 23)}
+wvSetPosition -win $_nWave1 {("G1" 26)}
+wvSetPosition -win $_nWave1 {("G1" 27)}
+wvSetPosition -win $_nWave1 {("G1" 28)}
+wvSetPosition -win $_nWave1 {("G1" 29)}
+wvSetPosition -win $_nWave1 {("G1" 30)}
+wvSetPosition -win $_nWave1 {("G1" 31)}
+wvSetPosition -win $_nWave1 {("G1" 32)}
+wvMoveSelected -win $_nWave1
+wvSetPosition -win $_nWave1 {("G1" 32)}
+wvSelectSignal -win $_nWave1 {( "G1" 34 )} 
+wvSetCursor -win $_nWave1 84083804.793170 -snap {("G1" 36)}
+wvSetCursor -win $_nWave1 84090040.386129 -snap {("G1" 36)}
+wvSetCursor -win $_nWave1 84094858.798870 -snap {("G1" 36)}
+wvSetCursor -win $_nWave1 84100810.955786 -snap {("G1" 36)}
+wvSetCursor -win $_nWave1 84106763.112701 -snap {("G1" 36)}
+wvSetCursor -win $_nWave1 84112573.551595 -snap {("G1" 36)}
+wvSetCursor -win $_nWave1 84143184.644304 -snap {("G1" 36)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSetCursor -win $_nWave1 84102369.854025 -snap {("G1" 11)}
+wvSelectSignal -win $_nWave1 {( "G1" 9 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 9 )} 
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 32 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 5 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 5 )} 
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSetCursor -win $_nWave1 87511012.166207 -snap {("G1" 32)}
+wvSetCursor -win $_nWave1 87594009.325668 -snap {("G1" 36)}
+wvSetCursor -win $_nWave1 87636156.265357 -snap {("G1" 11)}
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 0
+wvScrollUp -win $_nWave1 1
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvSetCursor -win $_nWave1 88493762.874284 -snap {("G1" 32)}
+wvSelectSignal -win $_nWave1 {( "G1" 31 )} 
+wvSetCursor -win $_nWave1 35854.659516 -snap {("G1" 10)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvGetSignalOpen -win $_nWave1
+wvSetPosition -win $_nWave1 {("G1" 33)}
+wvSetPosition -win $_nWave1 {("G1" 33)}
+wvAddSignal -win $_nWave1 -clear
+wvAddSignal -win $_nWave1 -group {"G1" \
+{/TESTBED/u_QUEEN/clk} \
+{/TESTBED/u_QUEEN/rst_n} \
+{/TESTBED/u_QUEEN/in_valid_num} \
+{/TESTBED/u_QUEEN/in_num\[2:0\]} \
+{/TESTBED/u_QUEEN/in_valid} \
+{/TESTBED/u_QUEEN/row\[3:0\]} \
+{/TESTBED/u_QUEEN/col\[3:0\]} \
+{/TESTBED/u_QUEEN/out\[3:0\]} \
+{/TESTBED/u_QUEEN/out_valid} \
+{/TESTBED/u_QUEEN/current_state\[2:0\]} \
+{/TESTBED/u_QUEEN/next_state\[2:0\]} \
+{/TESTBED/u_QUEEN/out_count\[3:0\]} \
+{/TESTBED/u_QUEEN/store_count\[3:0\]} \
+{/TESTBED/u_QUEEN/in_num_r\[2:0\]} \
+{/TESTBED/u_QUEEN/idx_c\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r\[3:0\]} \
+{/TESTBED/u_QUEEN/curr_col\[11:0\]} \
+{/TESTBED/u_QUEEN/given} \
+{/TESTBED/u_QUEEN/given_r} \
+{/TESTBED/u_QUEEN/flags\[0:11\]} \
+{/TESTBED/u_QUEEN/rows\[11:0\]} \
+{/TESTBED/u_QUEEN/idx_c_ori\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r_ori\[3:0\]} \
+{/TESTBED/u_QUEEN/my_col\[3:0\]} \
+{/TESTBED/u_QUEEN/my_row\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_c_t\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r_t\[3:0\]} \
+{/TESTBED/u_QUEEN/last} \
+{/TESTBED/u_QUEEN/c_ok\[11:0\]} \
+{/TESTBED/u_QUEEN/col_num\[3:0\]} \
+{/TESTBED/u_QUEEN/myself\[1:0\]} \
+{/TESTBED/u_QUEEN/pos\[0:11\]} \
+{/TESTBED/u_QUEEN/in_map\[11:0\]} \
+{/TESTBED/u_QUEEN/col_back\[0:11\]} \
+{/TESTBED/u_QUEEN/row_back\[0:11\]} \
+{/TESTBED/u_QUEEN/rst_count1\[3:0\]} \
+{/TESTBED/u_QUEEN/rst_count\[3:0\]} \
+{/TESTBED/u_QUEEN/my_num\[3:0\]} \
+{/TESTBED/u_QUEEN/GG} \
+{/TESTBED/u_QUEEN/meGG} \
+{/TESTBED/u_QUEEN/dont} \
+}
+wvAddSignal -win $_nWave1 -group {"G2" \
+}
+wvAddSignal -win $_nWave1 -group {"G3" \
+}
+wvAddSignal -win $_nWave1 -group {"G4" \
+}
+wvAddSignal -win $_nWave1 -group {"G5" \
+}
+wvSelectSignal -win $_nWave1 {( "G1" 33 )} 
+wvSetPosition -win $_nWave1 {("G1" 33)}
+wvGetSignalClose -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 33 )} 
+wvSetRadix -win $_nWave1 -format Bin
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 9 )} 
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 5 )} 
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 15 )} 
+wvSetCursor -win $_nWave1 88445774.435256 -snap {("G1" 15)}
+wvSetCursor -win $_nWave1 88535949.612525 -snap {("G1" 11)}
+wvSelectSignal -win $_nWave1 {( "G1" 38 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 18 )} 
+wvSetCursor -win $_nWave1 87491232.699409 -snap {("G1" 18)}
+wvSelectSignal -win $_nWave1 {( "G1" 11 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 15 )} 
+wvSetCursor -win $_nWave1 88529395.154019 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 88535063.874891 -snap {("G1" 11)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvGetSignalOpen -win $_nWave1
+wvSetPosition -win $_nWave1 {("G1" 35)}
+wvSetPosition -win $_nWave1 {("G1" 35)}
+wvAddSignal -win $_nWave1 -clear
+wvAddSignal -win $_nWave1 -group {"G1" \
+{/TESTBED/u_QUEEN/clk} \
+{/TESTBED/u_QUEEN/rst_n} \
+{/TESTBED/u_QUEEN/in_valid_num} \
+{/TESTBED/u_QUEEN/in_num\[2:0\]} \
+{/TESTBED/u_QUEEN/in_valid} \
+{/TESTBED/u_QUEEN/row\[3:0\]} \
+{/TESTBED/u_QUEEN/col\[3:0\]} \
+{/TESTBED/u_QUEEN/out\[3:0\]} \
+{/TESTBED/u_QUEEN/out_valid} \
+{/TESTBED/u_QUEEN/current_state\[2:0\]} \
+{/TESTBED/u_QUEEN/next_state\[2:0\]} \
+{/TESTBED/u_QUEEN/out_count\[3:0\]} \
+{/TESTBED/u_QUEEN/store_count\[3:0\]} \
+{/TESTBED/u_QUEEN/in_num_r\[2:0\]} \
+{/TESTBED/u_QUEEN/idx_c\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r\[3:0\]} \
+{/TESTBED/u_QUEEN/curr_col\[11:0\]} \
+{/TESTBED/u_QUEEN/given} \
+{/TESTBED/u_QUEEN/given_r} \
+{/TESTBED/u_QUEEN/flags\[0:11\]} \
+{/TESTBED/u_QUEEN/rows\[11:0\]} \
+{/TESTBED/u_QUEEN/idx_c_ori\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r_ori\[3:0\]} \
+{/TESTBED/u_QUEEN/my_col\[3:0\]} \
+{/TESTBED/u_QUEEN/my_row\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_c_t\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r_t\[3:0\]} \
+{/TESTBED/u_QUEEN/last} \
+{/TESTBED/u_QUEEN/c_ok\[11:0\]} \
+{/TESTBED/u_QUEEN/col_num\[3:0\]} \
+{/TESTBED/u_QUEEN/myself\[1:0\]} \
+{/TESTBED/u_QUEEN/pos\[0:11\]} \
+{/TESTBED/u_QUEEN/in_map\[11:0\]} \
+{/TESTBED/u_QUEEN/mother} \
+{/TESTBED/u_QUEEN/mother_r} \
+{/TESTBED/u_QUEEN/col_back\[0:11\]} \
+{/TESTBED/u_QUEEN/row_back\[0:11\]} \
+{/TESTBED/u_QUEEN/rst_count1\[3:0\]} \
+{/TESTBED/u_QUEEN/rst_count\[3:0\]} \
+{/TESTBED/u_QUEEN/my_num\[3:0\]} \
+{/TESTBED/u_QUEEN/GG} \
+{/TESTBED/u_QUEEN/meGG} \
+{/TESTBED/u_QUEEN/dont} \
+}
+wvAddSignal -win $_nWave1 -group {"G2" \
+}
+wvAddSignal -win $_nWave1 -group {"G3" \
+}
+wvAddSignal -win $_nWave1 -group {"G4" \
+}
+wvAddSignal -win $_nWave1 -group {"G5" \
+}
+wvSelectSignal -win $_nWave1 {( "G1" 34 35 )} 
+wvSetPosition -win $_nWave1 {("G1" 35)}
+wvGetSignalClose -win $_nWave1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollDown -win $_nWave1 0
+wvSelectSignal -win $_nWave1 {( "G1" 33 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 15 )} 
+wvSetCursor -win $_nWave1 65898.880137 -snap {("G1" 15)}
+wvSelectSignal -win $_nWave1 {( "G1" 7 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 15 )} 
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 9 )} 
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 9 )} 
+wvSearchNext -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSetCursor -win $_nWave1 66777675.771425 -snap {("G1" 3)}
+wvSelectSignal -win $_nWave1 {( "G1" 5 )} 
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSetCursor -win $_nWave1 66889453.303305 -snap {("G1" 32)}
+wvSetCursor -win $_nWave1 67037307.715446 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 67343312.354015 -snap {("G1" 34)}
+wvSelectSignal -win $_nWave1 {( "G1" 33 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 15 )} 
+wvSetCursor -win $_nWave1 67351234.391435 -snap {("G1" 10)}
+wvSetCursor -win $_nWave1 67343439.900236 -snap {("G1" 11)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSetCursor -win $_nWave1 67348541.749020 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 67337757.007562 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 67170898.208699 -snap {("G1" 10)}
+wvSetCursor -win $_nWave1 67177303.863282 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 67169651.090105 -snap {("G1" 10)}
+wvSelectSignal -win $_nWave1 {( "G1" 5 )} 
+wvSearchPrev -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 15 )} 
+wvSetCursor -win $_nWave1 713572.509101 -snap {("G1" 15)}
+wvSetCursor -win $_nWave1 695149.166267 -snap {("G1" 10)}
+wvSelectSignal -win $_nWave1 {( "G1" 5 )} 
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvUnknownSaveResult -win $_nWave1 -clear
+wvSelectSignal -win $_nWave1 {( "G1" 3 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 9 )} 
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSetCursor -win $_nWave1 142726825.816622 -snap {("G1" 5)}
+wvSetCursor -win $_nWave1 87407086.824437 -snap {("G1" 9)}
+wvSetCursor -win $_nWave1 87422675.806835 -snap {("G1" 5)}
+wvSearchNext -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 4 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 5 )} 
+wvSearchNext -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvZoom -win $_nWave1 87500241.596551 87541056.386829
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 33 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 5 )} 
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 32 )} 
+wvSetCursor -win $_nWave1 87510297.916412 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 87636150.124104 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 87689645.237577 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 87828244.827873 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 88073779.778316 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 88121428.531246 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 88410350.914459 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 88446075.286533 -snap {("G1" 16)}
+wvSetCursor -win $_nWave1 88529808.093775 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 88535660.550633 -snap {("G1" 11)}
+wvSelectSignal -win $_nWave1 {( "G1" 33 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 34 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 33 34 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 34 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 33 )} 
+wvSetPosition -win $_nWave1 {("G1" 33)}
+wvSetPosition -win $_nWave1 {("G1" 34)}
+wvSetPosition -win $_nWave1 {("G1" 37)}
+wvSetPosition -win $_nWave1 {("G1" 38)}
+wvSetPosition -win $_nWave1 {("G1" 39)}
+wvSetPosition -win $_nWave1 {("G1" 40)}
+wvSetPosition -win $_nWave1 {("G1" 41)}
+wvMoveSelected -win $_nWave1
+wvSetPosition -win $_nWave1 {("G1" 41)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvGetSignalOpen -win $_nWave1
+wvSetPosition -win $_nWave1 {("G1" 42)}
+wvSetPosition -win $_nWave1 {("G1" 42)}
+wvAddSignal -win $_nWave1 -clear
+wvAddSignal -win $_nWave1 -group {"G1" \
+{/TESTBED/u_QUEEN/clk} \
+{/TESTBED/u_QUEEN/rst_n} \
+{/TESTBED/u_QUEEN/in_valid_num} \
+{/TESTBED/u_QUEEN/in_num\[2:0\]} \
+{/TESTBED/u_QUEEN/in_valid} \
+{/TESTBED/u_QUEEN/row\[3:0\]} \
+{/TESTBED/u_QUEEN/col\[3:0\]} \
+{/TESTBED/u_QUEEN/out\[3:0\]} \
+{/TESTBED/u_QUEEN/out_valid} \
+{/TESTBED/u_QUEEN/current_state\[2:0\]} \
+{/TESTBED/u_QUEEN/next_state\[2:0\]} \
+{/TESTBED/u_QUEEN/out_count\[3:0\]} \
+{/TESTBED/u_QUEEN/store_count\[3:0\]} \
+{/TESTBED/u_QUEEN/in_num_r\[2:0\]} \
+{/TESTBED/u_QUEEN/idx_c\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r\[3:0\]} \
+{/TESTBED/u_QUEEN/curr_col\[11:0\]} \
+{/TESTBED/u_QUEEN/given} \
+{/TESTBED/u_QUEEN/given_r} \
+{/TESTBED/u_QUEEN/flags\[0:11\]} \
+{/TESTBED/u_QUEEN/rows\[11:0\]} \
+{/TESTBED/u_QUEEN/idx_c_ori\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r_ori\[3:0\]} \
+{/TESTBED/u_QUEEN/my_col\[3:0\]} \
+{/TESTBED/u_QUEEN/my_row\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_c_t\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r_t\[3:0\]} \
+{/TESTBED/u_QUEEN/last} \
+{/TESTBED/u_QUEEN/c_ok\[11:0\]} \
+{/TESTBED/u_QUEEN/col_num\[3:0\]} \
+{/TESTBED/u_QUEEN/myself\[1:0\]} \
+{/TESTBED/u_QUEEN/pos\[0:11\]} \
+{/TESTBED/u_QUEEN/col_back\[0:11\]} \
+{/TESTBED/u_QUEEN/row_back\[0:11\]} \
+{/TESTBED/u_QUEEN/rst_count1\[3:0\]} \
+{/TESTBED/u_QUEEN/rst_count\[3:0\]} \
+{/TESTBED/u_QUEEN/my_num\[3:0\]} \
+{/TESTBED/u_QUEEN/GG} \
+{/TESTBED/u_QUEEN/meGG} \
+{/TESTBED/u_QUEEN/dont} \
+{/TESTBED/u_QUEEN/in_map\[11:0\]} \
+{/TESTBED/u_QUEEN/back} \
+}
+wvAddSignal -win $_nWave1 -group {"G2" \
+}
+wvAddSignal -win $_nWave1 -group {"G3" \
+}
+wvAddSignal -win $_nWave1 -group {"G4" \
+}
+wvAddSignal -win $_nWave1 -group {"G5" \
+}
+wvSelectSignal -win $_nWave1 {( "G1" 42 )} 
+wvSetPosition -win $_nWave1 {("G1" 42)}
+wvGetSignalClose -win $_nWave1
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 42 )} 
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSetCursor -win $_nWave1 88446063.613404 -snap {("G1" 42)}
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 42 )} 
+wvSearchPrev -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSetCursor -win $_nWave1 88529339.197453 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 88534825.875758 -snap {("G1" 11)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 42 )} 
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchNext -win $_nWave1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 5 )} 
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSetCursor -win $_nWave1 61450.797014 -snap {("G1" 42)}
+wvSelectSignal -win $_nWave1 {( "G1" 42 )} 
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 11 )} 
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvSelectSignal -win $_nWave1 {( "G1" 4 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 3 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 5 )} 
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 0
+wvSetCursor -win $_nWave1 87265683.508661 -snap {("G1" 42)}
+wvSelectSignal -win $_nWave1 {( "G1" 42 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 42 )} 
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchNext -win $_nWave1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 42 )} 
+wvSearchNext -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 42 )} 
+wvSetCursor -win $_nWave1 12314.544640
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 9 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 10 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 4 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 3 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 5 )} 
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 42 )} 
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSetCursor -win $_nWave1 88445941.687220 -snap {("G1" 15)}
+wvSetCursor -win $_nWave1 88529826.902191 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 88534947.801942 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 88530436.533114 -snap {("G1" 11)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 42 )} 
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSetCursor -win $_nWave1 1097.335661 -snap {("G1" 42)}
+wvSetCursor -win $_nWave1 4267.416459
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 42 )} 
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 11 )} 
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 42 )} 
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 5 )} 
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 42 )} 
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 5 )} 
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSetCursor -win $_nWave1 66899907.690333 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 66888568.555169 -snap {("G1" 11)}
+wvScrollDown -win $_nWave1 1
+wvSelectSignal -win $_nWave1 {( "G1" 42 )} 
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSetCursor -win $_nWave1 67337726.897798 -snap {("G1" 11)}
+wvSelectSignal -win $_nWave1 {( "G1" 42 )} 
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 42 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 42 )} 
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 5 )} 
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 42 )} 
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSetCursor -win $_nWave1 67289944.026073 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 67338226.795156 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 67289608.729064 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 67211856.401180 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 67200151.487463 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 67205272.387214 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 67211246.770258 -snap {("G1" 11)}
+wvSelectSignal -win $_nWave1 {( "G1" 15 )} 
+wvSetCursor -win $_nWave1 67073823.767652 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 67212197.794494 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 67295717.230912 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 67338342.625035 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 67217696.665419 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 67266223.286870 -snap {("G1" 15)}
+wvSetCursor -win $_nWave1 67338123.157896 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 67342756.352909 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 67338854.715003 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 67343853.688570 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 67349584.219244 -snap {("G1" 11)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 15 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 16 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 15 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 16 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 15 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 16 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 15 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 16 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 15 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 16 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 32 )} 
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvGetSignalOpen -win $_nWave1
+wvGetSignalClose -win $_nWave1
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvGetSignalOpen -win $_nWave1
+wvSetPosition -win $_nWave1 {("G1" 43)}
+wvSetPosition -win $_nWave1 {("G1" 43)}
+wvAddSignal -win $_nWave1 -clear
+wvAddSignal -win $_nWave1 -group {"G1" \
+{/TESTBED/u_QUEEN/clk} \
+{/TESTBED/u_QUEEN/rst_n} \
+{/TESTBED/u_QUEEN/in_valid_num} \
+{/TESTBED/u_QUEEN/in_num\[2:0\]} \
+{/TESTBED/u_QUEEN/in_valid} \
+{/TESTBED/u_QUEEN/row\[3:0\]} \
+{/TESTBED/u_QUEEN/col\[3:0\]} \
+{/TESTBED/u_QUEEN/out\[3:0\]} \
+{/TESTBED/u_QUEEN/out_valid} \
+{/TESTBED/u_QUEEN/current_state\[2:0\]} \
+{/TESTBED/u_QUEEN/next_state\[2:0\]} \
+{/TESTBED/u_QUEEN/out_count\[3:0\]} \
+{/TESTBED/u_QUEEN/store_count\[3:0\]} \
+{/TESTBED/u_QUEEN/in_num_r\[2:0\]} \
+{/TESTBED/u_QUEEN/idx_c\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r\[3:0\]} \
+{/TESTBED/u_QUEEN/curr_col\[11:0\]} \
+{/TESTBED/u_QUEEN/given} \
+{/TESTBED/u_QUEEN/given_r} \
+{/TESTBED/u_QUEEN/flags\[0:11\]} \
+{/TESTBED/u_QUEEN/rows\[11:0\]} \
+{/TESTBED/u_QUEEN/idx_c_ori\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r_ori\[3:0\]} \
+{/TESTBED/u_QUEEN/my_col\[3:0\]} \
+{/TESTBED/u_QUEEN/my_row\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_c_t\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r_t\[3:0\]} \
+{/TESTBED/u_QUEEN/last} \
+{/TESTBED/u_QUEEN/c_ok\[11:0\]} \
+{/TESTBED/u_QUEEN/col_num\[3:0\]} \
+{/TESTBED/u_QUEEN/myself\[1:0\]} \
+{/TESTBED/u_QUEEN/pos\[0:11\]} \
+{/TESTBED/u_QUEEN/col_back\[0:11\]} \
+{/TESTBED/u_QUEEN/row_back\[0:11\]} \
+{/TESTBED/u_QUEEN/rst_count1\[3:0\]} \
+{/TESTBED/u_QUEEN/rst_count\[3:0\]} \
+{/TESTBED/u_QUEEN/my_num\[3:0\]} \
+{/TESTBED/u_QUEEN/GG} \
+{/TESTBED/u_QUEEN/meGG} \
+{/TESTBED/u_QUEEN/dont} \
+{/TESTBED/u_QUEEN/in_map\[11:0\]} \
+{/TESTBED/u_QUEEN/back} \
+{/TESTBED/u_QUEEN/back_r} \
+}
+wvAddSignal -win $_nWave1 -group {"G2" \
+}
+wvAddSignal -win $_nWave1 -group {"G3" \
+}
+wvAddSignal -win $_nWave1 -group {"G4" \
+}
+wvAddSignal -win $_nWave1 -group {"G5" \
+}
+wvSelectSignal -win $_nWave1 {( "G1" 43 )} 
+wvSetPosition -win $_nWave1 {("G1" 43)}
+wvGetSignalClose -win $_nWave1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 15 )} 
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 15 )} 
+wvSetCursor -win $_nWave1 67355028.223383 -snap {("G1" 15)}
+wvSetCursor -win $_nWave1 67350151.176001 -snap {("G1" 15)}
+wvSetCursor -win $_nWave1 67355028.223383 -snap {("G1" 15)}
+wvSetCursor -win $_nWave1 67350760.806924 -snap {("G1" 15)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 15 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 32 )} 
+wvSetCursor -win $_nWave1 67512337.386690 -snap {("G1" 11)}
+wvSelectSignal -win $_nWave1 {( "G1" 15 )} 
+wvSetCursor -win $_nWave1 67494292.311377 -snap {("G1" 32)}
+wvSelectSignal -win $_nWave1 {( "G1" 32 )} 
+wvSetCursor -win $_nWave1 67289358.780390 -snap {("G1" 11)}
+wvSelectSignal -win $_nWave1 {( "G1" 15 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 16 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 32 )} 
+wvSetCursor -win $_nWave1 67265759.967371 -snap {("G1" 16)}
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSetCursor -win $_nWave1 67336135.761093 -snap {("G1" 32)}
+wvSetCursor -win $_nWave1 67295930.601736 -snap {("G1" 32)}
+wvSetCursor -win $_nWave1 67266424.465075 -snap {("G1" 17)}
+wvSelectSignal -win $_nWave1 {( "G1" 37 )} 
+wvGetSignalOpen -win $_nWave1
+wvGetSignalClose -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 30 )} 
+wvSetPosition -win $_nWave1 {("G1" 30)}
+wvSetPosition -win $_nWave1 {("G1" 32)}
+wvSetPosition -win $_nWave1 {("G1" 34)}
+wvSetPosition -win $_nWave1 {("G1" 35)}
+wvSetPosition -win $_nWave1 {("G1" 36)}
+wvSetPosition -win $_nWave1 {("G1" 37)}
+wvMoveSelected -win $_nWave1
+wvSetPosition -win $_nWave1 {("G1" 37)}
+wvSelectSignal -win $_nWave1 {( "G1" 33 )} 
+wvSetCursor -win $_nWave1 67296186.646725 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 67337641.549472 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 67342762.449223
+wvSetCursor -win $_nWave1 67338251.180394 -snap {("G1" 31)}
+wvSelectSignal -win $_nWave1 {( "G1" 31 )} 
+wvSetCursor -win $_nWave1 67302404.882137
+wvSetCursor -win $_nWave1 67308135.412811
+wvSetCursor -win $_nWave1 67314231.722038
+wvSetCursor -win $_nWave1 67319230.695605
+wvSetCursor -win $_nWave1 67316304.467175
+wvSetCursor -win $_nWave1 67323985.816802
+wvSetCursor -win $_nWave1 67329472.495107
+wvSetCursor -win $_nWave1 67334837.247227
+wvSetCursor -win $_nWave1 67341908.965931
+wvSetCursor -win $_nWave1 67264729.691111
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 31 )} 
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSetCursor -win $_nWave1 67265461.248218 -snap {("G1" 16)}
+wvSelectSignal -win $_nWave1 {( "G1" 39 )} 
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSetCursor -win $_nWave1 67200145.391158 -snap {("G1" 11)}
+wvSelectSignal -win $_nWave1 {( "G1" 31 )} 
+wvSetCursor -win $_nWave1 67338110.965285 -snap {("G1" 11)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSetCursor -win $_nWave1 67290102.530117 -snap {("G1" 11)}
+wvSelectSignal -win $_nWave1 {( "G1" 31 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 9 )} 
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSetCursor -win $_nWave1 245524466.131179 -snap {("G1" 4)}
+wvSetCursor -win $_nWave1 245528489.695269 -snap {("G1" 5)}
+wvSetCursor -win $_nWave1 245528245.842900 -snap {("G1" 4)}
+wvSetCursor -win $_nWave1 17923.149129 -snap {("G1" 9)}
+wvSetCursor -win $_nWave1 16825.813468 -snap {("G1" 9)}
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 5 )} 
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 31 )} 
+wvSetCursor -win $_nWave1 245952752.053163 -snap {("G1" 42)}
+wvSetCursor -win $_nWave1 246083621.523427 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 246036094.696612 -snap {("G1" 43)}
+wvSetCursor -win $_nWave1 246024286.145705 -snap {("G1" 11)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSetCursor -win $_nWave1 245956495.187095 -snap {("G1" 43)}
+wvSelectSignal -win $_nWave1 {( "G1" 43 )} 
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 5 )} 
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 42 )} 
+wvSearchNext -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSetCursor -win $_nWave1 9510.242395
+wvSelectSignal -win $_nWave1 {( "G1" 42 )} 
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 5 )} 
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 42 )} 
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSetCursor -win $_nWave1 4686743.936599 -snap {("G1" 31)}
+wvSelectSignal -win $_nWave1 {( "G1" 31 )} 
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvSelectSignal -win $_nWave1 {( "G1" 42 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 9 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 5 )} 
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 43 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 42 )} 
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSetCursor -win $_nWave1 4704709.759893 -snap {("G1" 42)}
+wvSelectSignal -win $_nWave1 {( "G1" 5 )} 
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 42 )} 
+wvSearchNext -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 31 )} 
+wvSetCursor -win $_nWave1 257400025.554621 -snap {("G1" 16)}
+wvSelectSignal -win $_nWave1 {( "G1" 32 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 31 )} 
+wvSetCursor -win $_nWave1 257478411.898657 -snap {("G1" 11)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvGetSignalOpen -win $_nWave1
+wvSetPosition -win $_nWave1 {("G1" 39)}
+wvSetPosition -win $_nWave1 {("G1" 39)}
+wvAddSignal -win $_nWave1 -clear
+wvAddSignal -win $_nWave1 -group {"G1" \
+{/TESTBED/u_QUEEN/clk} \
+{/TESTBED/u_QUEEN/rst_n} \
+{/TESTBED/u_QUEEN/in_valid_num} \
+{/TESTBED/u_QUEEN/in_num\[2:0\]} \
+{/TESTBED/u_QUEEN/in_valid} \
+{/TESTBED/u_QUEEN/row\[3:0\]} \
+{/TESTBED/u_QUEEN/col\[3:0\]} \
+{/TESTBED/u_QUEEN/out\[3:0\]} \
+{/TESTBED/u_QUEEN/out_valid} \
+{/TESTBED/u_QUEEN/current_state\[2:0\]} \
+{/TESTBED/u_QUEEN/next_state\[2:0\]} \
+{/TESTBED/u_QUEEN/out_count\[3:0\]} \
+{/TESTBED/u_QUEEN/store_count\[3:0\]} \
+{/TESTBED/u_QUEEN/in_num_r\[2:0\]} \
+{/TESTBED/u_QUEEN/idx_c\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r\[3:0\]} \
+{/TESTBED/u_QUEEN/curr_col\[11:0\]} \
+{/TESTBED/u_QUEEN/given} \
+{/TESTBED/u_QUEEN/given_r} \
+{/TESTBED/u_QUEEN/flags\[0:11\]} \
+{/TESTBED/u_QUEEN/rows\[11:0\]} \
+{/TESTBED/u_QUEEN/idx_c_ori\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r_ori\[3:0\]} \
+{/TESTBED/u_QUEEN/my_col\[3:0\]} \
+{/TESTBED/u_QUEEN/my_row\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_c_t\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r_t\[3:0\]} \
+{/TESTBED/u_QUEEN/last} \
+{/TESTBED/u_QUEEN/c_ok\[11:0\]} \
+{/TESTBED/u_QUEEN/myself\[1:0\]} \
+{/TESTBED/u_QUEEN/pos\[0:11\]} \
+{/TESTBED/u_QUEEN/col_back\[0:11\]} \
+{/TESTBED/u_QUEEN/row_back\[0:11\]} \
+{/TESTBED/u_QUEEN/rst_count1\[3:0\]} \
+{/TESTBED/u_QUEEN/rst_count\[3:0\]} \
+{/TESTBED/u_QUEEN/my_num\[3:0\]} \
+{/TESTBED/u_QUEEN/col_num\[3:0\]} \
+{/TESTBED/u_QUEEN/queen_1} \
+{/TESTBED/u_QUEEN/queen_2} \
+{/TESTBED/u_QUEEN/GG} \
+{/TESTBED/u_QUEEN/meGG} \
+{/TESTBED/u_QUEEN/dont} \
+{/TESTBED/u_QUEEN/in_map\[11:0\]} \
+{/TESTBED/u_QUEEN/back} \
+{/TESTBED/u_QUEEN/back_r} \
+}
+wvAddSignal -win $_nWave1 -group {"G2" \
+}
+wvAddSignal -win $_nWave1 -group {"G3" \
+}
+wvAddSignal -win $_nWave1 -group {"G4" \
+}
+wvAddSignal -win $_nWave1 -group {"G5" \
+}
+wvSelectSignal -win $_nWave1 {( "G1" 38 39 )} 
+wvSetPosition -win $_nWave1 {("G1" 39)}
+wvGetSignalClose -win $_nWave1
+wvSetPosition -win $_nWave1 {("G1" 38)}
+wvSetPosition -win $_nWave1 {("G1" 40)}
+wvSetPosition -win $_nWave1 {("G1" 43)}
+wvSetPosition -win $_nWave1 {("G1" 44)}
+wvSetPosition -win $_nWave1 {("G1" 45)}
+wvSetPosition -win $_nWave1 {("G2" 0)}
+wvSetPosition -win $_nWave1 {("G1" 45)}
+wvMoveSelected -win $_nWave1
+wvSetPosition -win $_nWave1 {("G1" 45)}
+wvSetCursor -win $_nWave1 257443784.862245
+wvSetCursor -win $_nWave1 257434274.619850
+wvSetCursor -win $_nWave1 257400135.288176 -snap {("G1" 45)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 15 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 16 )} 
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvScrollUp -win $_nWave1 6
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvSelectSignal -win $_nWave1 {( "G1" 5 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 3 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 5 )} 
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 5 )} 
+wvSearchNext -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 15 )} 
+wvSetCursor -win $_nWave1 245993714.324369 -snap {("G1" 16)}
+wvSetCursor -win $_nWave1 246071320.340779 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 246074124.643024
+wvSelectSignal -win $_nWave1 {( "G1" 15 )} 
+wvGetSignalOpen -win $_nWave1
+wvGetSignalClose -win $_nWave1
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvGetSignalOpen -win $_nWave1
+wvSetPosition -win $_nWave1 {("G1" 46)}
+wvSetPosition -win $_nWave1 {("G1" 46)}
+wvAddSignal -win $_nWave1 -clear
+wvAddSignal -win $_nWave1 -group {"G1" \
+{/TESTBED/u_QUEEN/clk} \
+{/TESTBED/u_QUEEN/rst_n} \
+{/TESTBED/u_QUEEN/in_valid_num} \
+{/TESTBED/u_QUEEN/in_num\[2:0\]} \
+{/TESTBED/u_QUEEN/in_valid} \
+{/TESTBED/u_QUEEN/row\[3:0\]} \
+{/TESTBED/u_QUEEN/col\[3:0\]} \
+{/TESTBED/u_QUEEN/out\[3:0\]} \
+{/TESTBED/u_QUEEN/out_valid} \
+{/TESTBED/u_QUEEN/current_state\[2:0\]} \
+{/TESTBED/u_QUEEN/next_state\[2:0\]} \
+{/TESTBED/u_QUEEN/out_count\[3:0\]} \
+{/TESTBED/u_QUEEN/store_count\[3:0\]} \
+{/TESTBED/u_QUEEN/in_num_r\[2:0\]} \
+{/TESTBED/u_QUEEN/idx_c\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r\[3:0\]} \
+{/TESTBED/u_QUEEN/curr_col\[11:0\]} \
+{/TESTBED/u_QUEEN/given} \
+{/TESTBED/u_QUEEN/given_r} \
+{/TESTBED/u_QUEEN/flags\[0:11\]} \
+{/TESTBED/u_QUEEN/rows\[11:0\]} \
+{/TESTBED/u_QUEEN/idx_c_ori\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r_ori\[3:0\]} \
+{/TESTBED/u_QUEEN/my_col\[3:0\]} \
+{/TESTBED/u_QUEEN/my_row\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_c_t\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r_t\[3:0\]} \
+{/TESTBED/u_QUEEN/last} \
+{/TESTBED/u_QUEEN/c_ok\[11:0\]} \
+{/TESTBED/u_QUEEN/myself\[1:0\]} \
+{/TESTBED/u_QUEEN/pos\[0:11\]} \
+{/TESTBED/u_QUEEN/col_back\[0:11\]} \
+{/TESTBED/u_QUEEN/row_back\[0:11\]} \
+{/TESTBED/u_QUEEN/rst_count1\[3:0\]} \
+{/TESTBED/u_QUEEN/rst_count\[3:0\]} \
+{/TESTBED/u_QUEEN/my_num\[3:0\]} \
+{/TESTBED/u_QUEEN/col_num\[3:0\]} \
+{/TESTBED/u_QUEEN/GG} \
+{/TESTBED/u_QUEEN/meGG} \
+{/TESTBED/u_QUEEN/dont} \
+{/TESTBED/u_QUEEN/in_map\[11:0\]} \
+{/TESTBED/u_QUEEN/back} \
+{/TESTBED/u_QUEEN/back_r} \
+{/TESTBED/u_QUEEN/queen_1} \
+{/TESTBED/u_QUEEN/queen_2} \
+{/TESTBED/u_QUEEN/backback} \
+}
+wvAddSignal -win $_nWave1 -group {"G2" \
+}
+wvAddSignal -win $_nWave1 -group {"G3" \
+}
+wvAddSignal -win $_nWave1 -group {"G4" \
+}
+wvAddSignal -win $_nWave1 -group {"G5" \
+}
+wvSelectSignal -win $_nWave1 {( "G1" 46 )} 
+wvSetPosition -win $_nWave1 {("G1" 46)}
+wvGetSignalClose -win $_nWave1
+wvSetCursor -win $_nWave1 246079019.979400 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 246083897.026782 -snap {("G1" 10)}
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvSetCursor -win $_nWave1 246089383.705087 -snap {("G1" 1)}
+wvSetCursor -win $_nWave1 246095967.719053 -snap {("G1" 1)}
+wvSetCursor -win $_nWave1 246084506.657705 -snap {("G1" 1)}
+wvSelectSignal -win $_nWave1 {( "G1" 11 )} 
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 0
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 0
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvSelectSignal -win $_nWave1 {( "G1" 9 )} 
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 0
+wvSelectSignal -win $_nWave1 {( "G1" 46 )} 
+wvSearchPrev -win $_nWave1
+wvSetCursor -win $_nWave1 246071885.152635 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 246090661.785056 -snap {("G1" 11)}
+wvSelectSignal -win $_nWave1 {( "G1" 24 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 22 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 11 )} 
+wvSetCursor -win $_nWave1 246095849.744208 -snap {("G1" 11)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 15 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 31 )} 
+wvSetCursor -win $_nWave1 245974002.811700 -snap {("G3" 0)}
+wvSelectSignal -win $_nWave1 {( "G1" 41 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 31 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 9 )} 
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvScrollUp -win $_nWave1 7
+wvSelectSignal -win $_nWave1 {( "G1" 3 )} 
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 31 )} 
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvSetCursor -win $_nWave1 250677380.310007 -snap {("G1" 46)}
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvSelectSignal -win $_nWave1 {( "G1" 3 )} 
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 42 )} 
+wvScrollDown -win $_nWave1 6
+wvSelectSignal -win $_nWave1 {( "G1" 45 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 46 )} 
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvSearchNext -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 31 )} 
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 1
+wvSetCursor -win $_nWave1 254255366.966372 -snap {("G1" 15)}
+wvSetCursor -win $_nWave1 254244149.757394 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 254250124.140437 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 254256098.523480 -snap {("G1" 10)}
+wvSelectSignal -win $_nWave1 {( "G1" 15 )} 
+wvSetCursor -win $_nWave1 254280239.908021 -snap {("G1" 16)}
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvSetCursor -win $_nWave1 254369812.979511 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 254312751.525141
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 0
+wvSetCursor -win $_nWave1 254369203.348588 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 254291780.221399 -snap {("G1" 32)}
+wvSetCursor -win $_nWave1 254274588.629377 -snap {("G1" 40)}
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvSetCursor -win $_nWave1 254280075.307682 -snap {("G1" 1)}
+wvSetCursor -win $_nWave1 254273978.998454 -snap {("G1" 40)}
+wvSetCursor -win $_nWave1 254279465.676759 -snap {("G1" 1)}
+wvSetCursor -win $_nWave1 254285927.764540 -snap {("G1" 1)}
+wvScrollDown -win $_nWave1 1
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 3 )} 
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvSelectSignal -win $_nWave1 {( "G1" 46 )} 
+wvSearchNext -win $_nWave1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSetCursor -win $_nWave1 558880812.451376 -snap {("G1" 3)}
+wvSelectSignal -win $_nWave1 {( "G1" 3 )} 
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSetCursor -win $_nWave1 526961881.090856 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 527057715.071913 -snap {("G1" 29)}
+wvSelectSignal -win $_nWave1 {( "G1" 9 )} 
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvSelectSignal -win $_nWave1 {( "G1" 44 )} 
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 46 )} 
+wvSearchNext -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 31 )} 
+wvSetCursor -win $_nWave1 558882263.372974 -snap {("G1" 42)}
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvSelectSignal -win $_nWave1 {( "G1" 30 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 4 )} 
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvScrollUp -win $_nWave1 4
+wvSelectSignal -win $_nWave1 {( "G1" 3 )} 
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G1" 31 )} 
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvScrollDown -win $_nWave1 3
+wvScrollUp -win $_nWave1 4
+wvSelectSignal -win $_nWave1 {( "G1" 9 )} 
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvSetCursor -win $_nWave1 129210297.176998
+wvSetCursor -win $_nWave1 2550203.233757 -snap {("G1" 9)}
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomOut -win $_nWave1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvSetCursor -win $_nWave1 551693966.235997 -snap {("G1" 8)}
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomOut -win $_nWave1
+wvScrollDown -win $_nWave1 1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvScrollDown -win $_nWave1 0
+wvScrollUp -win $_nWave1 1
+wvScrollDown -win $_nWave1 0
+wvSelectSignal -win $_nWave1 {( "G1" 31 )} 
+wvSetCursor -win $_nWave1 563409060.972057
+wvSetCursor -win $_nWave1 555698417.866462
+wvSetCursor -win $_nWave1 555233208.298629
+wvSelectSignal -win $_nWave1 {( "G1" 31 )} 
+wvSetPosition -win $_nWave1 {("G1" 31)}
+wvExpandBus -win $_nWave1 {("G1" 31)}
+wvSetPosition -win $_nWave1 {("G1" 58)}
+wvSelectSignal -win $_nWave1 {( "G1" 31 )} 
+wvSetPosition -win $_nWave1 {("G1" 31)}
+wvCollapseBus -win $_nWave1 {("G1" 31)}
+wvSetPosition -win $_nWave1 {("G1" 31)}
+wvSetPosition -win $_nWave1 {("G1" 46)}
+wvSetCursor -win $_nWave1 555192112.047053 -snap {("G1" 31)}
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvSetCursor -win $_nWave1 553100672.434074 -snap {("G1" 31)}
+wvSetCursor -win $_nWave1 558573665.737582 -snap {("G1" 31)}
+wvSetCursor -win $_nWave1 558583426.097331 -snap {("G1" 31)}
+wvSetCursor -win $_nWave1 558590206.978841 -snap {("G1" 31)}
+wvSetCursor -win $_nWave1 558585789.131797 -snap {("G1" 31)}
+wvSetCursor -win $_nWave1 558582090.469155 -snap {("G1" 31)}
+wvSetCursor -win $_nWave1 558840205.751284 -snap {("G1" 31)}
+wvSelectSignal -win $_nWave1 {( "G1" 15 )} 
+wvSetCursor -win $_nWave1 558864658.020972 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 558840103.010655 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 558834760.497950 -snap {("G1" 11)}
+wvSelectSignal -win $_nWave1 {( "G1" 22 )} 
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvSetCursor -win $_nWave1 528742137.132188 -snap {("G1" 9)}
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvSetCursor -win $_nWave1 562577272.840173 -snap {("G1" 9)}
+wvSelectSignal -win $_nWave1 {( "G1" 9 )} 
+wvScrollUp -win $_nWave1 5
+wvSelectSignal -win $_nWave1 {( "G1" 4 )} 
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomIn -win $_nWave1
+wvSetCursor -win $_nWave1 558880826.928250 -snap {("G1" 11)}
+wvSelectSignal -win $_nWave1 {( "G1" 10 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 11 )} 
+wvSetCursor -win $_nWave1 558840578.286801 -snap {("G1" 17)}
+wvSelectSignal -win $_nWave1 {( "G1" 40 )} 
+wvSetCursor -win $_nWave1 558767971.484375 -snap {("G1" 9)}
+wvSelectSignal -win $_nWave1 {( "G1" 34 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 35 )} 
+wvSetCursor -win $_nWave1 526986313.886200 -snap {("G1" 40)}
+wvSelectSignal -win $_nWave1 {( "G1" 11 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 44 )} 
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvSetCursor -win $_nWave1 558796663.485568 -snap {("G1" 44)}
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvScrollUp -win $_nWave1 1
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvSetCursor -win $_nWave1 558840147.789469 -snap {("G1" 31)}
+wvSetCursor -win $_nWave1 558816722.926071
+wvSetCursor -win $_nWave1 558796483.022170 -snap {("G1" 31)}
+wvSetCursor -win $_nWave1 558780044.521540 -snap {("G1" 40)}
+wvSetCursor -win $_nWave1 558767818.386696 -snap {("G1" 10)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSetCursor -win $_nWave1 558863957.930288 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 558869300.442993 -snap {("G1" 11)}
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollDown -win $_nWave1 0
+wvSetCursor -win $_nWave1 558875773.102616 -snap {("G1" 11)}
+wvSelectSignal -win $_nWave1 {( "G1" 15 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 16 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 17 )} 
+wvSetCursor -win $_nWave1 558846389.282740 -snap {("G1" 13)}
+wvSetCursor -win $_nWave1 558843307.063872
+wvSetCursor -win $_nWave1 558846594.763998 -snap {("G1" 19)}
+wvSelectSignal -win $_nWave1 {( "G1" 42 )} 
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSearchPrev -win $_nWave1
+wvSetCursor -win $_nWave1 558842011.532171
+wvSetCursor -win $_nWave1 558850025.301228
+wvSetCursor -win $_nWave1 558855573.295191
+wvSetCursor -win $_nWave1 558857114.404625
+wvSetCursor -win $_nWave1 558857628.107770
+wvSetCursor -win $_nWave1 558858244.551543
+wvSetCursor -win $_nWave1 558863998.026764
+wvSetCursor -win $_nWave1 558867696.689406
+wvSelectSignal -win $_nWave1 {( "G1" 15 )} 
+wvSetCursor -win $_nWave1 558875710.458463 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 558869854.242613 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 558875504.977205 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 558844169.085379
+wvSetCursor -win $_nWave1 558852080.113807
+wvSetCursor -win $_nWave1 558851360.929405
+wvSetCursor -win $_nWave1 558850744.485631
+wvSetCursor -win $_nWave1 558843449.900976
+wvGetSignalOpen -win $_nWave1
+wvSetPosition -win $_nWave1 {("G1" 47)}
+wvSetPosition -win $_nWave1 {("G1" 47)}
+wvAddSignal -win $_nWave1 -clear
+wvAddSignal -win $_nWave1 -group {"G1" \
+{/TESTBED/u_QUEEN/clk} \
+{/TESTBED/u_QUEEN/rst_n} \
+{/TESTBED/u_QUEEN/in_valid_num} \
+{/TESTBED/u_QUEEN/in_num\[2:0\]} \
+{/TESTBED/u_QUEEN/in_valid} \
+{/TESTBED/u_QUEEN/row\[3:0\]} \
+{/TESTBED/u_QUEEN/col\[3:0\]} \
+{/TESTBED/u_QUEEN/out\[3:0\]} \
+{/TESTBED/u_QUEEN/out_valid} \
+{/TESTBED/u_QUEEN/current_state\[2:0\]} \
+{/TESTBED/u_QUEEN/next_state\[2:0\]} \
+{/TESTBED/u_QUEEN/out_count\[3:0\]} \
+{/TESTBED/u_QUEEN/store_count\[3:0\]} \
+{/TESTBED/u_QUEEN/in_num_r\[2:0\]} \
+{/TESTBED/u_QUEEN/idx_c\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r\[3:0\]} \
+{/TESTBED/u_QUEEN/curr_col\[11:0\]} \
+{/TESTBED/u_QUEEN/given} \
+{/TESTBED/u_QUEEN/given_r} \
+{/TESTBED/u_QUEEN/flags\[0:11\]} \
+{/TESTBED/u_QUEEN/rows\[11:0\]} \
+{/TESTBED/u_QUEEN/idx_c_ori\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r_ori\[3:0\]} \
+{/TESTBED/u_QUEEN/my_col\[3:0\]} \
+{/TESTBED/u_QUEEN/my_row\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_c_t\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r_t\[3:0\]} \
+{/TESTBED/u_QUEEN/last} \
+{/TESTBED/u_QUEEN/c_ok\[11:0\]} \
+{/TESTBED/u_QUEEN/myself\[1:0\]} \
+{/TESTBED/u_QUEEN/pos\[0:11\]} \
+{/TESTBED/u_QUEEN/col_back\[0:11\]} \
+{/TESTBED/u_QUEEN/row_back\[0:11\]} \
+{/TESTBED/u_QUEEN/rst_count1\[3:0\]} \
+{/TESTBED/u_QUEEN/rst_count\[3:0\]} \
+{/TESTBED/u_QUEEN/my_num\[3:0\]} \
+{/TESTBED/u_QUEEN/col_num\[3:0\]} \
+{/TESTBED/u_QUEEN/GG} \
+{/TESTBED/u_QUEEN/meGG} \
+{/TESTBED/u_QUEEN/dont} \
+{/TESTBED/u_QUEEN/in_map\[11:0\]} \
+{/TESTBED/u_QUEEN/back} \
+{/TESTBED/u_QUEEN/back_r} \
+{/TESTBED/u_QUEEN/queen_1} \
+{/TESTBED/u_QUEEN/queen_2} \
+{/TESTBED/u_QUEEN/backback} \
+{/TESTBED/u_QUEEN/cross0\[11:0\]} \
+}
+wvAddSignal -win $_nWave1 -group {"G2" \
+}
+wvAddSignal -win $_nWave1 -group {"G3" \
+}
+wvAddSignal -win $_nWave1 -group {"G4" \
+}
+wvAddSignal -win $_nWave1 -group {"G5" \
+}
+wvSelectSignal -win $_nWave1 {( "G1" 47 )} 
+wvSetPosition -win $_nWave1 {("G1" 47)}
+wvGetSignalClose -win $_nWave1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvSetCursor -win $_nWave1 558847456.785505
+wvSetCursor -win $_nWave1 558846223.897958
+wvSetCursor -win $_nWave1 558850436.263744
+wvSetCursor -win $_nWave1 558855984.257707
+wvSetCursor -win $_nWave1 558859991.142235
+wvSetCursor -win $_nWave1 558862456.917330
+wvSetCursor -win $_nWave1 558862867.879846
+wvSetCursor -win $_nWave1 558863484.323619
+wvSetCursor -win $_nWave1 558863998.026764
+wvSetCursor -win $_nWave1 558870470.686387
+wvSetCursor -win $_nWave1 558870059.723871
+wvSetCursor -win $_nWave1 558875915.939721 -snap {("G1" 11)}
+wvSetCursor -win $_nWave1 558866669.283116
+wvScrollDown -win $_nWave1 5
+wvSelectSignal -win $_nWave1 {( "G1" 47 )} 
+wvSetRadix -win $_nWave1 -format Bin
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvSetCursor -win $_nWave1 558863998.026764 -snap {("G1" 11)}
+wvSaveSignal -win $_nWave1 \
+           "/RAID2/COURSE/iclab/iclab081/Lab02/Exercise/01_RTL/signal.rc"
+wvGetSignalOpen -win $_nWave1
+wvGetSignalSetScope -win $_nWave1 "/TESTBED"
+wvGetSignalSetScope -win $_nWave1 "/TESTBED/u_QUEEN"
+wvGetSignalSetScope -win $_nWave1 "/TESTBED/u_QUEEN"
+wvGetSignalSetScope -win $_nWave1 "/TESTBED/u_PATTERN"
+wvGetSignalSetScope -win $_nWave1 "/TESTBED/u_QUEEN"
+wvSetPosition -win $_nWave1 {("G1" 108)}
+wvSetPosition -win $_nWave1 {("G1" 108)}
+wvAddSignal -win $_nWave1 -clear
+wvAddSignal -win $_nWave1 -group {"G1" \
+{/TESTBED/u_QUEEN/clk} \
+{/TESTBED/u_QUEEN/rst_n} \
+{/TESTBED/u_QUEEN/in_valid_num} \
+{/TESTBED/u_QUEEN/in_num\[2:0\]} \
+{/TESTBED/u_QUEEN/in_valid} \
+{/TESTBED/u_QUEEN/row\[3:0\]} \
+{/TESTBED/u_QUEEN/col\[3:0\]} \
+{/TESTBED/u_QUEEN/out\[3:0\]} \
+{/TESTBED/u_QUEEN/out_valid} \
+{/TESTBED/u_QUEEN/current_state\[2:0\]} \
+{/TESTBED/u_QUEEN/next_state\[2:0\]} \
+{/TESTBED/u_QUEEN/out_count\[3:0\]} \
+{/TESTBED/u_QUEEN/store_count\[3:0\]} \
+{/TESTBED/u_QUEEN/in_num_r\[2:0\]} \
+{/TESTBED/u_QUEEN/idx_c\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r\[3:0\]} \
+{/TESTBED/u_QUEEN/curr_col\[11:0\]} \
+{/TESTBED/u_QUEEN/given} \
+{/TESTBED/u_QUEEN/given_r} \
+{/TESTBED/u_QUEEN/flags\[0:11\]} \
+{/TESTBED/u_QUEEN/rows\[11:0\]} \
+{/TESTBED/u_QUEEN/idx_c_ori\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r_ori\[3:0\]} \
+{/TESTBED/u_QUEEN/my_col\[3:0\]} \
+{/TESTBED/u_QUEEN/my_row\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_c_t\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r_t\[3:0\]} \
+{/TESTBED/u_QUEEN/last} \
+{/TESTBED/u_QUEEN/c_ok\[11:0\]} \
+{/TESTBED/u_QUEEN/myself\[1:0\]} \
+{/TESTBED/u_QUEEN/pos\[0:11\]} \
+{/TESTBED/u_QUEEN/col_back\[0:11\]} \
+{/TESTBED/u_QUEEN/row_back\[0:11\]} \
+{/TESTBED/u_QUEEN/rst_count1\[3:0\]} \
+{/TESTBED/u_QUEEN/rst_count\[3:0\]} \
+{/TESTBED/u_QUEEN/my_num\[3:0\]} \
+{/TESTBED/u_QUEEN/col_num\[3:0\]} \
+{/TESTBED/u_QUEEN/GG} \
+{/TESTBED/u_QUEEN/meGG} \
+{/TESTBED/u_QUEEN/dont} \
+{/TESTBED/u_QUEEN/in_map\[11:0\]} \
+{/TESTBED/u_QUEEN/back} \
+{/TESTBED/u_QUEEN/back_r} \
+{/TESTBED/u_QUEEN/queen_1} \
+{/TESTBED/u_QUEEN/queen_2} \
+{/TESTBED/u_QUEEN/backback} \
+{/TESTBED/u_QUEEN/cross0\[11:0\]} \
+{/TESTBED/u_QUEEN/GG} \
+{/TESTBED/u_QUEEN/back} \
+{/TESTBED/u_QUEEN/back_r} \
+{/TESTBED/u_QUEEN/backback} \
+{/TESTBED/u_QUEEN/c_ok\[11:0\]} \
+{/TESTBED/u_QUEEN/clk} \
+{/TESTBED/u_QUEEN/col\[3:0\]} \
+{/TESTBED/u_QUEEN/col_back\[0:11\]} \
+{/TESTBED/u_QUEEN/col_num\[3:0\]} \
+{/TESTBED/u_QUEEN/cross0\[11:0\]} \
+{/TESTBED/u_QUEEN/cross1\[11:0\]} \
+{/TESTBED/u_QUEEN/cross2\[11:0\]} \
+{/TESTBED/u_QUEEN/cross3\[11:0\]} \
+{/TESTBED/u_QUEEN/cross4\[11:0\]} \
+{/TESTBED/u_QUEEN/cross5\[11:0\]} \
+{/TESTBED/u_QUEEN/cross6\[11:0\]} \
+{/TESTBED/u_QUEEN/cross7\[11:0\]} \
+{/TESTBED/u_QUEEN/cross8\[11:0\]} \
+{/TESTBED/u_QUEEN/cross9\[11:0\]} \
+{/TESTBED/u_QUEEN/cross10\[11:0\]} \
+{/TESTBED/u_QUEEN/cross11\[11:0\]} \
+{/TESTBED/u_QUEEN/curr_col\[11:0\]} \
+{/TESTBED/u_QUEEN/current_state\[2:0\]} \
+{/TESTBED/u_QUEEN/dont} \
+{/TESTBED/u_QUEEN/flags\[0:11\]} \
+{/TESTBED/u_QUEEN/flags_back\[0:11\]} \
+{/TESTBED/u_QUEEN/given} \
+{/TESTBED/u_QUEEN/given_r} \
+{/TESTBED/u_QUEEN/i\[31:0\]} \
+{/TESTBED/u_QUEEN/idx_c\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_c_ori\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_c_t\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r_ori\[3:0\]} \
+{/TESTBED/u_QUEEN/idx_r_t\[3:0\]} \
+{/TESTBED/u_QUEEN/in_map\[11:0\]} \
+{/TESTBED/u_QUEEN/in_num\[2:0\]} \
+{/TESTBED/u_QUEEN/in_num_r\[2:0\]} \
+{/TESTBED/u_QUEEN/in_valid} \
+{/TESTBED/u_QUEEN/in_valid_num} \
+{/TESTBED/u_QUEEN/last} \
+{/TESTBED/u_QUEEN/meGG} \
+{/TESTBED/u_QUEEN/my_col\[3:0\]} \
+{/TESTBED/u_QUEEN/my_num\[3:0\]} \
+{/TESTBED/u_QUEEN/my_row\[3:0\]} \
+{/TESTBED/u_QUEEN/myself\[1:0\]} \
+{/TESTBED/u_QUEEN/next_state\[2:0\]} \
+{/TESTBED/u_QUEEN/out\[3:0\]} \
+{/TESTBED/u_QUEEN/out_count\[3:0\]} \
+{/TESTBED/u_QUEEN/out_valid} \
+{/TESTBED/u_QUEEN/pos\[0:11\]} \
+{/TESTBED/u_QUEEN/queen_1} \
+{/TESTBED/u_QUEEN/queen_2} \
+{/TESTBED/u_QUEEN/rac\[4:0\]} \
+{/TESTBED/u_QUEEN/row\[3:0\]} \
+{/TESTBED/u_QUEEN/row_back\[0:11\]} \
+{/TESTBED/u_QUEEN/rows\[11:0\]} \
+{/TESTBED/u_QUEEN/rst_count1\[3:0\]} \
+{/TESTBED/u_QUEEN/rst_count\[3:0\]} \
+{/TESTBED/u_QUEEN/rst_n} \
+{/TESTBED/u_QUEEN/store_count\[3:0\]} \
+}
+wvAddSignal -win $_nWave1 -group {"G2" \
+}
+wvAddSignal -win $_nWave1 -group {"G3" \
+}
+wvAddSignal -win $_nWave1 -group {"G4" \
+}
+wvAddSignal -win $_nWave1 -group {"G5" \
+}
+wvSelectSignal -win $_nWave1 {( "G1" 48 49 50 51 52 53 54 55 56 57 58 59 60 61 \
+           62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 \
+           84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104 \
+           105 106 107 108 )} 
+wvSetPosition -win $_nWave1 {("G1" 108)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomIn -win $_nWave1
+wvSetCursor -win $_nWave1 6575.400252 -snap {("G1" 2)}
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvGetSignalOpen -win $_nWave1
+wvGetSignalClose -win $_nWave1
+wvRestoreSignal -win $_nWave1 \
+           "/RAID2/COURSE/iclab/iclab081/Lab02/Exercise/01_RTL/signal.rc" \
+           -overWriteAutoAlias on -appendSignals on
+wvScrollDown -win $_nWave1 65
+wvResizeWindow -win $_nWave1 0 23 1920 1017
+wvScrollDown -win $_nWave1 45
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvSelectSignal -win $_nWave1 {( "G1" 48 )} 
+wvScrollDown -win $_nWave1 25
+wvScrollDown -win $_nWave1 81
+wvSelectSignal -win $_nWave1 {( "G1" 48 49 50 51 52 53 54 55 56 57 58 59 60 61 \
+           62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 \
+           84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104 \
+           105 106 107 108 109 110 111 112 113 114 115 116 117 118 119 120 121 \
+           122 123 124 125 126 127 128 129 130 131 132 133 134 135 136 137 138 \
+           139 140 141 142 143 144 145 146 147 148 149 150 151 152 153 154 155 \
+           )} 
+wvCut -win $_nWave1
+wvSetPosition -win $_nWave1 {("G1" 47)}
+wvScrollUp -win $_nWave1 8
+wvResizeWindow -win $_nWave1 0 23 1920 1017
+wvSelectSignal -win $_nWave1 {( "G1" 3 )} 
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSetCursor -win $_nWave1 12083.459103 -snap {("G1" 2)}
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvSetCursor -win $_nWave1 5864.031624 -snap {("G1" 2)}
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvSelectSignal -win $_nWave1 {( "G1" 34 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 35 )} 
+wvScrollDown -win $_nWave1 4
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 5
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvResizeWindow -win $_nWave1 54 237 960 332
+wvResizeWindow -win $_nWave1 1 31 958 1008
+wvExit

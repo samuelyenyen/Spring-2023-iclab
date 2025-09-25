@@ -1,0 +1,30 @@
+ 
+****************************************
+Report : area
+Design : SNN
+Version: T-2022.03
+Date   : Mon Apr 24 19:12:35 2023
+****************************************
+
+Library(s) Used:
+
+    slow (File: /RAID2/COURSE/iclab/iclabta01/umc018/Synthesis/slow.db)
+
+Number of ports:                           67
+Number of nets:                         19405
+Number of cells:                        18493
+Number of combinational cells:          17317
+Number of sequential cells:              1169
+Number of macros/black boxes:               0
+Number of buf/inv:                       2164
+Number of references:                     119
+
+Combinational area:             327863.298466
+Buf/Inv area:                    21970.872770
+Noncombinational area:           62529.667957
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (No wire load specified)
+
+Total cell area:                390392.966423
+Total area:                 undefined
+1

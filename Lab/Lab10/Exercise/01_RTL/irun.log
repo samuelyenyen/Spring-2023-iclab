@@ -1,0 +1,184 @@
+irun(64): 15.20-s084: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+TOOL:	irun(64)	15.20-s084: Started on May 09, 2023 at 13:24:59 CST
+irun
+	TESTBED.sv
+	-define RTL
+	-debug
+	-coverage U
+	-covoverwrite
+	-notimingchecks
+	-loadpli1 debpli:novas_pli_boot
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		usertype
+		$unit_0x08175a18
+		TESTBED
+ncelab: *W,DSEMEL: This SystemVerilog design will be simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+ncelab: *W,DSEMEL: This SystemVerilog design will be simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+			Shop_Info_array[user_ID].level      = $random(SEED_DRAM)%'d4;
+			                                                        |
+ncelab: *W,ENUMERR (./PATTERN.sv,147|59): This assignment is a violation of SystemVerilog strong typing rules for enumeration datatypes.
+			Shop_Info_array[user_ID].level      = $random(SEED_DRAM)%'d4;
+			                                                        |
+ncelab: *W,ENUMERR (./PATTERN.sv,168|59): This assignment is a violation of SystemVerilog strong typing rules for enumeration datatypes.
+			Shop_Info_array[user_ID].level      = $random(SEED_DRAM)%'d4;
+			                                                        |
+ncelab: *W,ENUMERR (./PATTERN.sv,189|59): This assignment is a violation of SystemVerilog strong typing rules for enumeration datatypes.
+			Shop_Info_array[user_ID].level      = $random(SEED_DRAM)%'d4;
+			                                                        |
+ncelab: *W,ENUMERR (./PATTERN.sv,210|59): This assignment is a violation of SystemVerilog strong typing rules for enumeration datatypes.
+			Shop_Info_array[user_ID].level      = $random(SEED_DRAM)%'d4;
+			                                                        |
+ncelab: *W,ENUMERR (./PATTERN.sv,231|59): This assignment is a violation of SystemVerilog strong typing rules for enumeration datatypes.
+			Shop_Info_array[user_ID].level      = $random(SEED_DRAM)%'d4;
+			                                                        |
+ncelab: *W,ENUMERR (./PATTERN.sv,252|59): This assignment is a violation of SystemVerilog strong typing rules for enumeration datatypes.
+			Shop_Info_array[user_ID].level      = $random(SEED_DRAM)%'d4;
+			                                                        |
+ncelab: *W,ENUMERR (./PATTERN.sv,273|59): This assignment is a violation of SystemVerilog strong typing rules for enumeration datatypes.
+			Shop_Info_array[user_ID].level      = $random(SEED_DRAM)%'d4;
+			                                                        |
+ncelab: *W,ENUMERR (./PATTERN.sv,294|59): This assignment is a violation of SystemVerilog strong typing rules for enumeration datatypes.
+			Shop_Info_array[user_ID].level      = $random(SEED_DRAM)%'d4;
+			                                                        |
+ncelab: *W,ENUMERR (./PATTERN.sv,315|59): This assignment is a violation of SystemVerilog strong typing rules for enumeration datatypes.
+	$readmemh("../00_TESTBED/DRAM/dram.dat", golden_DRAM);
+	                                                   |
+ncelab: *W,MEMODR (./PATTERN.sv,338|52): $readmem default memory order incompatible with IEEE1364.
+	    ran_act = $random(SEED)%'d4;
+	                           |
+ncelab: *W,ENUMERR (./PATTERN.sv,661|28): This assignment is a violation of SystemVerilog strong typing rules for enumeration datatypes.
+	    		err_msg_golden  = Wrong_act;
+	    		                          |
+ncelab: *W,ENUMERR (./PATTERN.sv,777|33): This assignment is a violation of SystemVerilog strong typing rules for enumeration datatypes.
+    			err_msg_golden  = Wrong_ID;
+    			                         |
+ncelab: *W,ENUMERR (./PATTERN.sv,782|32): This assignment is a violation of SystemVerilog strong typing rules for enumeration datatypes.
+    			err_msg_golden  = Wrong_Num;
+    			                          |
+ncelab: *W,ENUMERR (./PATTERN.sv,787|33): This assignment is a violation of SystemVerilog strong typing rules for enumeration datatypes.
+    			err_msg_golden  = Wrong_Item;
+    			                           |
+ncelab: *W,ENUMERR (./PATTERN.sv,792|34): This assignment is a violation of SystemVerilog strong typing rules for enumeration datatypes.
+	    		err_msg_golden  = No_Err;
+	    		                       |
+ncelab: *W,ENUMERR (./PATTERN.sv,796|30): This assignment is a violation of SystemVerilog strong typing rules for enumeration datatypes.
+    		err_msg_golden  = No_Err;
+    		                       |
+ncelab: *W,ENUMERR (./PATTERN.sv,835|29): This assignment is a violation of SystemVerilog strong typing rules for enumeration datatypes.
+    			err_msg_golden  = Wallet_is_Full;
+    			                               |
+ncelab: *W,ENUMERR (./PATTERN.sv,849|38): This assignment is a violation of SystemVerilog strong typing rules for enumeration datatypes.
+    			err_msg_golden  = No_Err;
+    			                       |
+ncelab: *W,ENUMERR (./PATTERN.sv,854|30): This assignment is a violation of SystemVerilog strong typing rules for enumeration datatypes.
+	    			err_msg_golden  = INV_Full;
+	    			                         |
+ncelab: *W,ENUMERR (./PATTERN.sv,877|33): This assignment is a violation of SystemVerilog strong typing rules for enumeration datatypes.
+	    			err_msg_golden  = INV_Not_Enough;
+	    			                               |
+ncelab: *W,ENUMERR (./PATTERN.sv,882|39): This assignment is a violation of SystemVerilog strong typing rules for enumeration datatypes.
+	    			err_msg_golden  = Out_of_money;
+	    			                             |
+ncelab: *W,ENUMERR (./PATTERN.sv,887|37): This assignment is a violation of SystemVerilog strong typing rules for enumeration datatypes.
+	    			err_msg_golden  = No_Err;
+	    			                       |
+ncelab: *W,ENUMERR (./PATTERN.sv,900|31): This assignment is a violation of SystemVerilog strong typing rules for enumeration datatypes.
+	    			err_msg_golden  = INV_Full;
+	    			                         |
+ncelab: *W,ENUMERR (./PATTERN.sv,949|33): This assignment is a violation of SystemVerilog strong typing rules for enumeration datatypes.
+	    			err_msg_golden  = INV_Not_Enough;
+	    			                               |
+ncelab: *W,ENUMERR (./PATTERN.sv,954|39): This assignment is a violation of SystemVerilog strong typing rules for enumeration datatypes.
+	    			err_msg_golden  = Out_of_money;
+	    			                             |
+ncelab: *W,ENUMERR (./PATTERN.sv,959|37): This assignment is a violation of SystemVerilog strong typing rules for enumeration datatypes.
+	    			err_msg_golden  = No_Err;
+	    			                       |
+ncelab: *W,ENUMERR (./PATTERN.sv,972|31): This assignment is a violation of SystemVerilog strong typing rules for enumeration datatypes.
+	    			err_msg_golden  = INV_Full;
+	    			                         |
+ncelab: *W,ENUMERR (./PATTERN.sv,1021|33): This assignment is a violation of SystemVerilog strong typing rules for enumeration datatypes.
+	    			err_msg_golden  = INV_Not_Enough;
+	    			                               |
+ncelab: *W,ENUMERR (./PATTERN.sv,1026|39): This assignment is a violation of SystemVerilog strong typing rules for enumeration datatypes.
+	    			err_msg_golden  = Out_of_money;
+	    			                             |
+ncelab: *W,ENUMERR (./PATTERN.sv,1031|37): This assignment is a violation of SystemVerilog strong typing rules for enumeration datatypes.
+	    			err_msg_golden  = No_Err;
+	    			                       |
+ncelab: *W,ENUMERR (./PATTERN.sv,1044|31): This assignment is a violation of SystemVerilog strong typing rules for enumeration datatypes.
+ncelab: *W,MEMODR (./TESTBED.sv): warning within protected source code.
+	Building instance overlay tables: .................... Done
+	Enabling instrumentation for coverage types: functional
+	Generating native compiled code:
+		worklib.Checker:sv <0x26293997>
+			streams: 178, words: 172132
+		worklib.PATTERN:sv <0x00facd75>
+			streams:  22, words: 177640
+		worklib.TESTBED:sv <0x0d5ff55c>
+			streams:   3, words:  1918
+		worklib.pseudo_DRAM:sv <0x07efa532>
+			streams:   5, words: 19218
+	Building instance specific data structures.
+ncelab: *W,CGPIDF: Covergroup "per_instance" option , by default, is set as 0.
+ncelab: *N,COVCGN: Coverage configuration file command "set_covergroup -new_instance_reporting" can be specified to improve the scoping and naming of covergroup instances. It may be noted that subsequent merging of a coverage database saved with this command and a coverage database saved without this command is not allowed.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                     Instances  Unique
+		Modules:                     5       5
+		Interfaces:                  1       1
+		Programs:                    1       1
+		Verilog packages:            1       1
+		Registers:                 275     276
+		Scalar wires:                5       -
+		Vectored wires:             13       -
+		Named events:               34      34
+		Always blocks:             147     147
+		Initial blocks:             54      54
+		Cont. assignments:          13      13
+		Pseudo assignments:          1       1
+		Assertions:                 35      35
+		Covergroup Instances:        0       6
+		Compilation units:           1       1
+		SV Class declarations:       1       1
+		SV Class specializations:    1       1
+		Simulation timescale:      1ps
+	Writing initial simulation snapshot: worklib.TESTBED:sv
+Loading snapshot worklib.TESTBED:sv .................... Done
+SVSEED default: 1
+ncsim: *W,DSEM2009: This SystemVerilog design is simulated as per IEEE 1800-2009 SystemVerilog simulation semantics. Use -disable_sem2009 option for turning off SV 2009 simulation semantics.
+*Verdi* Loading libsscore_ius152.so
+ncsim> source /usr/cad/cadence/INCISIV/INCISIVE_15.20.084/tools/inca/files/ncsimrc
+ncsim> run
+FSDB Dumper for IUS, Release Verdi_P-2019.06, Linux x86_64/64bit, 05/26/2019
+(C) 1996 - 2019 by Synopsys, Inc.
+*Verdi* FSDB WARNING: The FSDB file already exists. Overwriting the FSDB file may crash the programs that are using this file.
+*Verdi* : Create FSDB file 'OSB.fsdb'
+*Verdi* : Begin traversing the scopes, layer (0).
+*Verdi* : Enable +all dumping.
+*Verdi* : End of traversing.
+*Verdi* : Begin traversing the SVA assertions, layer (0).
+*Verdi* : End of traversing the SVA assertions.
+Simulation complete via implicit call to $finish(1) at time 15108 NS + 2
+./PATTERN.sv:5 program automatic PATTERN(input clk, INF.PATTERN inf);
+ncsim> exit
+ncsim: *N,COVCGN: Coverage configuration file command "set_covergroup -new_instance_reporting" can be specified to improve the scoping and naming of covergroup instances. It may be noted that subsequent merging of a coverage database saved with this command and a coverage database saved without this command is not allowed.
+ncsim: *W,CGPIZE: Instance coverage for covergroup instance "cov_1" will not be dumped to database as per_instance option value is set to 0:./CHECKER.sv, 81.
+ncsim: *W,CGPIZE: Instance coverage for covergroup instance "cov_2" will not be dumped to database as per_instance option value is set to 0:./CHECKER.sv, 82.
+ncsim: *W,CGPIZE: Instance coverage for covergroup instance "cov_3" will not be dumped to database as per_instance option value is set to 0:./CHECKER.sv, 83.
+ncsim: *W,CGPIZE: Instance coverage for covergroup instance "cov_4" will not be dumped to database as per_instance option value is set to 0:./CHECKER.sv, 84.
+ncsim: *W,CGPIZE: Instance coverage for covergroup instance "cov_5" will not be dumped to database as per_instance option value is set to 0:./CHECKER.sv, 85.
+ncsim: *W,CGPIZE: Instance coverage for covergroup instance "cov_6" will not be dumped to database as per_instance option value is set to 0:./CHECKER.sv, 86.
+
+coverage setup:
+  workdir  :  ./cov_work
+  dutinst  :  TESTBED(TESTBED)
+  scope    :  scope
+  testname :  test
+
+coverage files:
+  model(design data) :  ./cov_work/scope/icc_00000000_5ead448e.ucm
+  data               :  ./cov_work/scope/test/icc_00000000_5ead448e.ucd
+TOOL:	irun(64)	15.20-s084: Exiting on May 09, 2023 at 13:25:00 CST  (total: 00:00:01)

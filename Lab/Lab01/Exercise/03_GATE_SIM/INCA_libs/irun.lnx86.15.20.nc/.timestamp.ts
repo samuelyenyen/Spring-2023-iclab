@@ -1,0 +1,2 @@
+1674996242 /RAID2/COURSE/iclab/iclabta01/umc018/Verilog/umc18_neg.v
+1676997750 /RAID2/COURSE/iclab/iclab081/Lab01/Exercise/00_TESTBED/TESTBED.v

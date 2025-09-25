@@ -1,0 +1,116 @@
+Information: Updating design information... (UID-85)
+Warning: Design 'NN' contains 1 high-fanout nets. A fanout number of 1000 will be used for delay calculations involving these nets. (TIM-134)
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : NN
+Version: R-2020.09
+Date   : Sun Mar 19 00:16:51 2023
+****************************************
+
+ # A fanout number of 1000 was used for high fanout net computations.
+
+Operating Conditions: slow   Library: slow
+Wire Load Model Mode: top
+
+  Startpoint: mac3_in1_reg[19]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: acc_Vh_reg[28]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  mac3_in1_reg[19]/CK (DFFHQX1)            0.00 #     0.00 r
+  mac3_in1_reg[19]/Q (DFFHQX1)             1.40       1.40 r
+  U10524/Y (INVXL)                         0.34       1.73 f
+  U15647/Y (XOR2X2)                        0.67       2.40 r
+  U33892/Y (NAND2X4)                       0.26       2.66 f
+  U33934/Y (OAI22XL)                       0.25       2.91 r
+  U34006/S (ADDFX1)                        0.60       3.51 r
+  U34009/CO (ADDFX1)                       0.58       4.10 r
+  U34080/S (ADDFX1)                        0.37       4.47 r
+  U34079/CO (ADDFX1)                       0.59       5.06 r
+  U34186/CO (ADDFX1)                       0.57       5.63 r
+  U10144/Y (XOR2XL)                        0.53       6.17 r
+  U34268/Y (NAND2XL)                       0.13       6.29 f
+  U34270/Y (OAI21XL)                       0.29       6.58 r
+  U18231/Y (AOI21XL)                       0.15       6.73 f
+  U34274/Y (OAI21X1)                       0.16       6.88 r
+  U34483/Y (AOI21X1)                       0.14       7.02 f
+  U18190/Y (XOR2X1)                        0.31       7.33 f
+  U19995/Y (NOR2X4)                        0.18       7.51 r
+  U8795/Y (INVX2)                          0.10       7.61 f
+  U10367/Y (AOI2BB1X1)                     0.30       7.91 f
+  U8737/Y (NOR2X1)                         0.31       8.22 r
+  U8587/Y (NAND3X1)                        0.32       8.55 f
+  U15225/Y (NOR2X1)                        0.25       8.79 r
+  U15199/Y (NOR2BX1)                       0.10       8.90 f
+  U13334/Y (NOR2X1)                        0.14       9.04 r
+  U13332/Y (OAI21X1)                       0.12       9.16 f
+  U8451/Y (AOI21X1)                        0.31       9.48 r
+  U8433/Y (OAI21X1)                        0.29       9.76 f
+  U8405/Y (INVX2)                          0.25      10.02 r
+  U20265/Y (OAI2BB1X4)                     0.27      10.29 r
+  U15005/Y (INVX4)                         0.17      10.46 f
+  U10244/Y (INVXL)                         0.48      10.94 r
+  U14720/Y (MXI2XL)                        0.38      11.32 f
+  U35592/Y (OAI211XL)                      0.27      11.59 r
+  U35593/Y (NAND2XL)                       0.10      11.70 f
+  U35595/Y (NOR2X1)                        0.20      11.89 r
+  U40207/Y (XOR2XL)                        0.39      12.28 r
+  U40208/Y (NAND2XL)                       0.09      12.37 f
+  U8145/Y (NOR2X1)                         0.13      12.50 r
+  U12730/Y (AOI21XL)                       0.15      12.66 f
+  U14334/Y (OAI21X1)                       0.24      12.90 r
+  U14327/Y (INVXL)                         0.16      13.06 f
+  U14304/Y (OAI21XL)                       0.27      13.33 r
+  U16939/Y (XOR2X1)                        0.45      13.77 r
+  U14285/Y (OAI22XL)                       0.18      13.95 f
+  U12660/Y (OR2XL)                         0.26      14.21 f
+  U12650/Y (NAND2XL)                       0.15      14.36 r
+  U10811/Y (OAI21X1)                       0.12      14.47 f
+  U10804/Y (OAI22X1)                       0.22      14.69 r
+  U10800/Y (OAI21X1)                       0.10      14.79 f
+  U14177/Y (INVX1)                         0.12      14.92 r
+  U16693/Y (OAI2BB1X2)                     0.08      15.00 f
+  U14132/Y (NAND2X1)                       0.16      15.16 r
+  U10780/Y (NOR2X2)                        0.08      15.24 f
+  U16588/Y (AOI21XL)                       0.15      15.39 r
+  U22816/Y (AOI2BB1XL)                     0.23      15.62 r
+  U12536/Y (INVX1)                         0.08      15.70 f
+  U40446/CO (ADDFX1)                       0.50      16.20 f
+  U18691/CO (ADDFHX1)                      0.28      16.47 f
+  U10739/CO (ADDFHX1)                      0.26      16.73 f
+  U21033/CO (ADDFHX1)                      0.30      17.04 f
+  U13992/Y (NOR2X1)                        0.18      17.22 r
+  U10458/Y (XNOR2XL)                       0.39      17.61 r
+  U16320/Y (NAND2X1)                       0.11      17.72 f
+  U12444/Y (OAI21X2)                       0.20      17.92 r
+  U40913/Y (NAND2X1)                       0.08      18.01 f
+  U7764/Y (NAND2X1)                        0.24      18.24 r
+  U16215/Y (OAI21XL)                       0.14      18.39 f
+  U16176/Y (NAND2XL)                       0.11      18.50 r
+  U40971/Y (OAI21XL)                       0.10      18.60 f
+  acc_Vh_reg[28]/D (DFFHQX1)               0.00      18.60 f
+  data arrival time                                  18.60
+
+  clock clk (rise edge)                   19.00      19.00
+  clock network delay (ideal)              0.00      19.00
+  acc_Vh_reg[28]/CK (DFFHQX1)              0.00      19.00 r
+  library setup time                      -0.40      18.60
+  data required time                                 18.60
+  -----------------------------------------------------------
+  data required time                                 18.60
+  data arrival time                                 -18.60
+  -----------------------------------------------------------
+  slack (MET)                                         0.00
+
+
+1

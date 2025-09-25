@@ -1,0 +1,59 @@
+ 
+****************************************
+Report : area
+Design : CC
+Version: R-2020.09
+Date   : Tue Feb 28 14:15:05 2023
+****************************************
+
+Library(s) Used:
+
+    slow (File: /RAID2/COURSE/iclab/iclabta01/umc018/Synthesis/slow.db)
+
+Number of ports:                           60
+Number of nets:                          1289
+Number of cells:                         1182
+Number of combinational cells:           1182
+Number of sequential cells:                 0
+Number of macros/black boxes:               0
+Number of buf/inv:                        193
+Number of references:                      51
+
+Combinational area:              22286.880466
+Buf/Inv area:                     1925.985670
+Noncombinational area:               0.000000
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (No wire load specified)
+
+Total cell area:                 22286.880466
+Total area:                 undefined
+
+Area of detected synthetic parts
+--------------------------------
+  No DW parts to report!
+
+Estimated area of ungrouped synthetic parts
+-------------------------------------------
+                                        Estimated  Perc. of
+  Module               Implem.  Count        Area cell area
+  -------------------- -------  ----- ----------- ---------
+  DP_OP_712J1_125_3999     str      1   1104.0270      5.0%
+  DP_OP_736J1_128_7823     str      1   1104.0270      5.0%
+  DP_OP_760J1_131_9509     str      1   1104.0270      5.0%
+  DP_OP_784J1_134_3350     str      1   1104.0270      5.0%
+  DP_OP_823J1_135_5317     str      1    998.4080      4.5%
+  DP_OP_844J1_138_4549     str      1    998.4080      4.5%
+  DP_OP_848J1_122_3983     str      1   1589.0489      7.1%
+  DP_OP_865J1_141_982      str      1    998.4080      4.5%
+  DW01_add             apparch      6    229.5216      1.0%
+  DW01_sub             apparch      2    299.3760      1.3%
+  DW_cmp               apparch     97   5262.3654     23.6%
+  DW_div_tc                cla      1   1773.9465      8.0%
+  -------------------- -------  ----- ----------- ---------
+  DP_OP Subtotal:                   8   9000.3811     40.4%
+  Total:                          114  16565.5906     74.3%
+
+Subtotal of datapath(DP_OP) cell area:  9000.3811  40.4%  (estimated)
+Total synthetic cell area:              16565.5906  74.3%  (estimated)
+
+1

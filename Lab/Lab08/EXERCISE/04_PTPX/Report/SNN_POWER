@@ -1,0 +1,53 @@
+Information: Running time_based power analysis... (PWR-601)
+Information: Reading vcd file '/RAID2/COURSE/iclab/iclab081/Lab08/EXERCISE/04_PTPX/SNN_SYN.fsdb'
+Information: The waveform options are:
+		File name:	vcd.out
+		File format:	out
+		Time interval:	1ns
+		Hierarchical level:	all
+
+Information: Power analysis is running, please wait ...
+
+Information: analysis is done for time window (0ns - 12172.5ns)
+
+Information: Total simulation time = 12172.500000 ns
+****************************************
+Report : Time Based Power
+Design : SNN
+Version: P-2019.03-SP5-1
+Date   : Tue Apr 25 13:06:35 2023
+****************************************
+
+
+
+  Attributes
+  ----------
+      i  -  Including register clock pin internal power
+      u  -  User defined power group
+
+                        Internal  Switching  Leakage    Total
+Power Group             Power     Power      Power      Power   (     %)  Attrs
+--------------------------------------------------------------------------------
+clock_network           7.353e-06 5.725e-04 1.689e-08 5.798e-04 ( 4.49%)  
+register                6.364e-03 8.560e-05 5.971e-06 6.456e-03 (50.04%)  i
+combinational           2.898e-03 2.945e-03 2.207e-05 5.865e-03 (45.46%)  
+sequential                 0.0000    0.0000    0.0000    0.0000 ( 0.00%)  
+memory                     0.0000    0.0000    0.0000    0.0000 ( 0.00%)  
+io_pad                     0.0000    0.0000    0.0000    0.0000 ( 0.00%)  
+black_box                  0.0000    0.0000    0.0000    0.0000 ( 0.00%)  
+
+  Net Switching Power  = 3.603e-03   (27.93%)
+  Cell Internal Power  = 9.269e-03   (71.85%)
+  Cell Leakage Power   = 2.806e-05   ( 0.22%)
+    Intrinsic Leakage  = 2.806e-05
+    Gate Leakage       =    0.0000
+                         ---------
+Total Power            =    0.0129  (100.00%)
+
+X Transition Power     = 2.086e-06
+Glitching Power        =    0.0000
+
+Peak Power             =    0.0830
+Peak Time              =      6442
+
+1

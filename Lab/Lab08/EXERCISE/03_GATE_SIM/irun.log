@@ -1,0 +1,1132 @@
+irun(64): 15.20-s084: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+TOOL:	irun(64)	15.20-s084: Started on Apr 25, 2023 at 13:08:19 CST
+irun
+	TESTBED.v
+	-define GATE+CG
+	-debug
+	-loadpli1 debpli:novas_pli_boot
+	-v /RAID2/COURSE/iclab/iclabta01/umc018/Verilog/umc18_neg.v
+	-nontcglitch
+file: TESTBED.v
+	module worklib.PATTERN:v
+		errors: 0, warnings: 0
+	module worklib.SNN:v
+		errors: 0, warnings: 0
+	module worklib.GATED_OR:v
+		errors: 0, warnings: 0
+	module worklib.TESTBED:v
+		errors: 0, warnings: 0
+		Caching library 'umc18_neg' ....... Done
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+  TLATRX1 latch_or_sleep_reg ( .G(CLOCK), .D(SLEEP_CTRL), .RN(RST_N), .Q(
+                           |
+ncelab: *W,CUVWSP (./SNN_SYN.v,31073|27): 1 output port was not connected:
+ncelab: (/RAID2/COURSE/iclab/iclabta01/umc018/Verilog/umc18_neg.v,25937): QN
+
+  DFFSX1 out_valid_reg ( .D(n27251), .CK(clk), .SN(rst_n), .QN(out_valid) );
+                     |
+ncelab: *W,CUVWSP (./SNN_SYN.v,4839|21): 1 output port was not connected:
+ncelab: (/RAID2/COURSE/iclab/iclabta01/umc018/Verilog/umc18_neg.v,8262): Q
+
+	Top level design units:
+		TESTBED
+	Reading SDF file from location "SNN_SYN.sdf"
+	Annotating SDF timing data:
+		Compiled SDF file:     SNN_SYN.sdf.X
+		Log file:              
+		Backannotation scope:  TESTBED.I_SNN
+		Configuration file:    
+		MTM control:           
+		Scale factors:         
+		Scale type:            
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U28625 of module CMPR42X1 <./SNN_SYN.sdf, line 52907>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U28625 of module CMPR42X1 <./SNN_SYN.sdf, line 52908>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U28625 of module CMPR42X1 <./SNN_SYN.sdf, line 52911>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U28625 of module CMPR42X1 <./SNN_SYN.sdf, line 52912>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) S) of instance TESTBED.I_SNN.U28625 of module CMPR42X1 <./SNN_SYN.sdf, line 52915>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge C) S) of instance TESTBED.I_SNN.U28625 of module CMPR42X1 <./SNN_SYN.sdf, line 52916>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge D) S) of instance TESTBED.I_SNN.U28625 of module CMPR42X1 <./SNN_SYN.sdf, line 52919>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge D) S) of instance TESTBED.I_SNN.U28625 of module CMPR42X1 <./SNN_SYN.sdf, line 52920>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge ICI) S) of instance TESTBED.I_SNN.U28625 of module CMPR42X1 <./SNN_SYN.sdf, line 52923>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge ICI) S) of instance TESTBED.I_SNN.U28625 of module CMPR42X1 <./SNN_SYN.sdf, line 52924>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) CO) of instance TESTBED.I_SNN.U28625 of module CMPR42X1 <./SNN_SYN.sdf, line 52934>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) CO) of instance TESTBED.I_SNN.U28625 of module CMPR42X1 <./SNN_SYN.sdf, line 52935>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) CO) of instance TESTBED.I_SNN.U28625 of module CMPR42X1 <./SNN_SYN.sdf, line 52938>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) CO) of instance TESTBED.I_SNN.U28625 of module CMPR42X1 <./SNN_SYN.sdf, line 52939>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) CO) of instance TESTBED.I_SNN.U28625 of module CMPR42X1 <./SNN_SYN.sdf, line 52942>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge C) CO) of instance TESTBED.I_SNN.U28625 of module CMPR42X1 <./SNN_SYN.sdf, line 52943>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U28624 of module CMPR42X1 <./SNN_SYN.sdf, line 52956>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U28624 of module CMPR42X1 <./SNN_SYN.sdf, line 52957>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U28624 of module CMPR42X1 <./SNN_SYN.sdf, line 52960>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U28624 of module CMPR42X1 <./SNN_SYN.sdf, line 52961>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) S) of instance TESTBED.I_SNN.U28624 of module CMPR42X1 <./SNN_SYN.sdf, line 52964>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge C) S) of instance TESTBED.I_SNN.U28624 of module CMPR42X1 <./SNN_SYN.sdf, line 52965>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge D) S) of instance TESTBED.I_SNN.U28624 of module CMPR42X1 <./SNN_SYN.sdf, line 52968>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge D) S) of instance TESTBED.I_SNN.U28624 of module CMPR42X1 <./SNN_SYN.sdf, line 52969>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge ICI) S) of instance TESTBED.I_SNN.U28624 of module CMPR42X1 <./SNN_SYN.sdf, line 52972>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge ICI) S) of instance TESTBED.I_SNN.U28624 of module CMPR42X1 <./SNN_SYN.sdf, line 52973>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) CO) of instance TESTBED.I_SNN.U28624 of module CMPR42X1 <./SNN_SYN.sdf, line 52983>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) CO) of instance TESTBED.I_SNN.U28624 of module CMPR42X1 <./SNN_SYN.sdf, line 52984>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) CO) of instance TESTBED.I_SNN.U28624 of module CMPR42X1 <./SNN_SYN.sdf, line 52987>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) CO) of instance TESTBED.I_SNN.U28624 of module CMPR42X1 <./SNN_SYN.sdf, line 52988>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) CO) of instance TESTBED.I_SNN.U28624 of module CMPR42X1 <./SNN_SYN.sdf, line 52991>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge C) CO) of instance TESTBED.I_SNN.U28624 of module CMPR42X1 <./SNN_SYN.sdf, line 52992>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U28623 of module CMPR42X1 <./SNN_SYN.sdf, line 53005>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U28623 of module CMPR42X1 <./SNN_SYN.sdf, line 53006>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U28623 of module CMPR42X1 <./SNN_SYN.sdf, line 53009>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U28623 of module CMPR42X1 <./SNN_SYN.sdf, line 53010>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) S) of instance TESTBED.I_SNN.U28623 of module CMPR42X1 <./SNN_SYN.sdf, line 53013>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge C) S) of instance TESTBED.I_SNN.U28623 of module CMPR42X1 <./SNN_SYN.sdf, line 53014>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge D) S) of instance TESTBED.I_SNN.U28623 of module CMPR42X1 <./SNN_SYN.sdf, line 53017>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge D) S) of instance TESTBED.I_SNN.U28623 of module CMPR42X1 <./SNN_SYN.sdf, line 53018>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge ICI) S) of instance TESTBED.I_SNN.U28623 of module CMPR42X1 <./SNN_SYN.sdf, line 53021>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge ICI) S) of instance TESTBED.I_SNN.U28623 of module CMPR42X1 <./SNN_SYN.sdf, line 53022>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) CO) of instance TESTBED.I_SNN.U28623 of module CMPR42X1 <./SNN_SYN.sdf, line 53032>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) CO) of instance TESTBED.I_SNN.U28623 of module CMPR42X1 <./SNN_SYN.sdf, line 53033>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) CO) of instance TESTBED.I_SNN.U28623 of module CMPR42X1 <./SNN_SYN.sdf, line 53036>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) CO) of instance TESTBED.I_SNN.U28623 of module CMPR42X1 <./SNN_SYN.sdf, line 53037>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) CO) of instance TESTBED.I_SNN.U28623 of module CMPR42X1 <./SNN_SYN.sdf, line 53040>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge C) CO) of instance TESTBED.I_SNN.U28623 of module CMPR42X1 <./SNN_SYN.sdf, line 53041>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U28622 of module CMPR42X1 <./SNN_SYN.sdf, line 53054>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U28622 of module CMPR42X1 <./SNN_SYN.sdf, line 53055>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U28622 of module CMPR42X1 <./SNN_SYN.sdf, line 53058>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U28622 of module CMPR42X1 <./SNN_SYN.sdf, line 53059>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) S) of instance TESTBED.I_SNN.U28622 of module CMPR42X1 <./SNN_SYN.sdf, line 53062>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge C) S) of instance TESTBED.I_SNN.U28622 of module CMPR42X1 <./SNN_SYN.sdf, line 53063>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge D) S) of instance TESTBED.I_SNN.U28622 of module CMPR42X1 <./SNN_SYN.sdf, line 53066>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge D) S) of instance TESTBED.I_SNN.U28622 of module CMPR42X1 <./SNN_SYN.sdf, line 53067>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge ICI) S) of instance TESTBED.I_SNN.U28622 of module CMPR42X1 <./SNN_SYN.sdf, line 53070>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge ICI) S) of instance TESTBED.I_SNN.U28622 of module CMPR42X1 <./SNN_SYN.sdf, line 53071>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) CO) of instance TESTBED.I_SNN.U28622 of module CMPR42X1 <./SNN_SYN.sdf, line 53081>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) CO) of instance TESTBED.I_SNN.U28622 of module CMPR42X1 <./SNN_SYN.sdf, line 53082>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) CO) of instance TESTBED.I_SNN.U28622 of module CMPR42X1 <./SNN_SYN.sdf, line 53085>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) CO) of instance TESTBED.I_SNN.U28622 of module CMPR42X1 <./SNN_SYN.sdf, line 53086>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) CO) of instance TESTBED.I_SNN.U28622 of module CMPR42X1 <./SNN_SYN.sdf, line 53089>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge C) CO) of instance TESTBED.I_SNN.U28622 of module CMPR42X1 <./SNN_SYN.sdf, line 53090>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U28620 of module ADDFXL <./SNN_SYN.sdf, line 53122>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U28620 of module ADDFXL <./SNN_SYN.sdf, line 53123>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U28620 of module ADDFXL <./SNN_SYN.sdf, line 53128>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U28620 of module ADDFXL <./SNN_SYN.sdf, line 53129>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U28620 of module ADDFXL <./SNN_SYN.sdf, line 53132>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U28620 of module ADDFXL <./SNN_SYN.sdf, line 53133>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U28619 of module MXI2XL <./SNN_SYN.sdf, line 53146>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U28619 of module MXI2XL <./SNN_SYN.sdf, line 53147>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U28617 of module MXI2XL <./SNN_SYN.sdf, line 53169>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U28617 of module MXI2XL <./SNN_SYN.sdf, line 53170>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U28614 of module MXI2XL <./SNN_SYN.sdf, line 53203>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U28614 of module MXI2XL <./SNN_SYN.sdf, line 53204>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U28572 of module MXI2XL <./SNN_SYN.sdf, line 53645>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U28572 of module MXI2XL <./SNN_SYN.sdf, line 53646>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U28501 of module MXI2XL <./SNN_SYN.sdf, line 54394>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U28501 of module MXI2XL <./SNN_SYN.sdf, line 54395>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U28458 of module MXI2XL <./SNN_SYN.sdf, line 54851>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U28458 of module MXI2XL <./SNN_SYN.sdf, line 54852>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U28382 of module MXI2X1 <./SNN_SYN.sdf, line 55657>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U28382 of module MXI2X1 <./SNN_SYN.sdf, line 55658>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U28380 of module MXI2X1 <./SNN_SYN.sdf, line 55682>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U28380 of module MXI2X1 <./SNN_SYN.sdf, line 55683>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U28373 of module MXI2XL <./SNN_SYN.sdf, line 55759>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U28373 of module MXI2XL <./SNN_SYN.sdf, line 55760>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U28366 of module MXI2XL <./SNN_SYN.sdf, line 55836>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U28366 of module MXI2XL <./SNN_SYN.sdf, line 55837>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U28359 of module MXI2XL <./SNN_SYN.sdf, line 55913>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U28359 of module MXI2XL <./SNN_SYN.sdf, line 55914>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U28352 of module MXI2XL <./SNN_SYN.sdf, line 55990>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U28352 of module MXI2XL <./SNN_SYN.sdf, line 55991>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U28344 of module MXI2XL <./SNN_SYN.sdf, line 56076>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U28344 of module MXI2XL <./SNN_SYN.sdf, line 56077>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U28337 of module MXI2XL <./SNN_SYN.sdf, line 56153>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U28337 of module MXI2XL <./SNN_SYN.sdf, line 56154>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U28330 of module MXI2XL <./SNN_SYN.sdf, line 56230>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U28330 of module MXI2XL <./SNN_SYN.sdf, line 56231>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U28323 of module MXI2XL <./SNN_SYN.sdf, line 56307>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U28323 of module MXI2XL <./SNN_SYN.sdf, line 56308>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U28316 of module MXI2XL <./SNN_SYN.sdf, line 56384>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U28316 of module MXI2XL <./SNN_SYN.sdf, line 56385>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U28304 of module MXI2XL <./SNN_SYN.sdf, line 56521>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U28304 of module MXI2XL <./SNN_SYN.sdf, line 56522>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U28290 of module MXI2XL <./SNN_SYN.sdf, line 56679>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U28290 of module MXI2XL <./SNN_SYN.sdf, line 56680>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U28283 of module MXI2XL <./SNN_SYN.sdf, line 56756>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U28283 of module MXI2XL <./SNN_SYN.sdf, line 56757>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U28276 of module MXI2XL <./SNN_SYN.sdf, line 56833>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U28276 of module MXI2XL <./SNN_SYN.sdf, line 56834>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U28269 of module MXI2XL <./SNN_SYN.sdf, line 56910>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U28269 of module MXI2XL <./SNN_SYN.sdf, line 56911>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U28261 of module MXI2XL <./SNN_SYN.sdf, line 56996>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U28261 of module MXI2XL <./SNN_SYN.sdf, line 56997>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U28254 of module MXI2XL <./SNN_SYN.sdf, line 57073>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U28254 of module MXI2XL <./SNN_SYN.sdf, line 57074>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U28247 of module MXI2XL <./SNN_SYN.sdf, line 57150>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U28247 of module MXI2XL <./SNN_SYN.sdf, line 57151>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U28240 of module MXI2XL <./SNN_SYN.sdf, line 57227>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U28240 of module MXI2XL <./SNN_SYN.sdf, line 57228>.
+ncelab: *W,SDFNDP: Annotation resulted in a negative delay value or pulse limit to specify path or interconnect delay ((IOPATH B Y)), setting to 0 <./SNN_SYN.sdf, line 57305>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U28215 of module MXI2XL <./SNN_SYN.sdf, line 57505>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U28215 of module MXI2XL <./SNN_SYN.sdf, line 57506>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U28203 of module MXI2XL <./SNN_SYN.sdf, line 57638>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U28203 of module MXI2XL <./SNN_SYN.sdf, line 57639>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U28190 of module MXI2XL <./SNN_SYN.sdf, line 57786>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U28190 of module MXI2XL <./SNN_SYN.sdf, line 57787>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U28177 of module MXI2XL <./SNN_SYN.sdf, line 57934>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U28177 of module MXI2XL <./SNN_SYN.sdf, line 57935>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U28163 of module MXI2XL <./SNN_SYN.sdf, line 58091>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U28163 of module MXI2XL <./SNN_SYN.sdf, line 58092>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U28155 of module MXI2XL <./SNN_SYN.sdf, line 58177>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U28155 of module MXI2XL <./SNN_SYN.sdf, line 58178>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U28148 of module MXI2XL <./SNN_SYN.sdf, line 58254>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U28148 of module MXI2XL <./SNN_SYN.sdf, line 58255>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U28141 of module MXI2XL <./SNN_SYN.sdf, line 58331>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U28141 of module MXI2XL <./SNN_SYN.sdf, line 58332>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U28127 of module MXI2XL <./SNN_SYN.sdf, line 58488>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U28127 of module MXI2XL <./SNN_SYN.sdf, line 58489>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U28114 of module MXI2XL <./SNN_SYN.sdf, line 58636>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U28114 of module MXI2XL <./SNN_SYN.sdf, line 58637>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U28101 of module MXI2XL <./SNN_SYN.sdf, line 58784>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U28101 of module MXI2XL <./SNN_SYN.sdf, line 58785>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U28084 of module MXI2XL <./SNN_SYN.sdf, line 58968>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U28084 of module MXI2XL <./SNN_SYN.sdf, line 58969>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U28077 of module MXI2XL <./SNN_SYN.sdf, line 59045>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U28077 of module MXI2XL <./SNN_SYN.sdf, line 59046>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U28070 of module MXI2XL <./SNN_SYN.sdf, line 59122>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U28070 of module MXI2XL <./SNN_SYN.sdf, line 59123>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U28063 of module MXI2XL <./SNN_SYN.sdf, line 59199>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U28063 of module MXI2XL <./SNN_SYN.sdf, line 59200>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U28056 of module MXI2XL <./SNN_SYN.sdf, line 59276>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U28056 of module MXI2XL <./SNN_SYN.sdf, line 59277>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U28048 of module MXI2XL <./SNN_SYN.sdf, line 59362>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U28048 of module MXI2XL <./SNN_SYN.sdf, line 59363>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U28041 of module MXI2XL <./SNN_SYN.sdf, line 59439>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U28041 of module MXI2XL <./SNN_SYN.sdf, line 59440>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U28034 of module MXI2XL <./SNN_SYN.sdf, line 59516>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U28034 of module MXI2XL <./SNN_SYN.sdf, line 59517>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U28011 of module MXI2XL <./SNN_SYN.sdf, line 59771>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U28011 of module MXI2XL <./SNN_SYN.sdf, line 59772>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U27998 of module MXI2XL <./SNN_SYN.sdf, line 59916>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U27998 of module MXI2XL <./SNN_SYN.sdf, line 59917>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U27991 of module MXI2XL <./SNN_SYN.sdf, line 59993>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U27991 of module MXI2XL <./SNN_SYN.sdf, line 59994>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U27983 of module MXI2XL <./SNN_SYN.sdf, line 60079>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U27983 of module MXI2XL <./SNN_SYN.sdf, line 60080>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U27975 of module MXI2XL <./SNN_SYN.sdf, line 60165>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U27975 of module MXI2XL <./SNN_SYN.sdf, line 60166>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U27968 of module MXI2XL <./SNN_SYN.sdf, line 60242>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U27968 of module MXI2XL <./SNN_SYN.sdf, line 60243>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U27961 of module MXI2XL <./SNN_SYN.sdf, line 60319>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U27961 of module MXI2XL <./SNN_SYN.sdf, line 60320>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U27954 of module MXI2XL <./SNN_SYN.sdf, line 60396>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U27954 of module MXI2XL <./SNN_SYN.sdf, line 60397>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U27947 of module MXI2XL <./SNN_SYN.sdf, line 60473>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U27947 of module MXI2XL <./SNN_SYN.sdf, line 60474>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U27940 of module MXI2XL <./SNN_SYN.sdf, line 60550>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U27940 of module MXI2XL <./SNN_SYN.sdf, line 60551>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U27933 of module MXI2XL <./SNN_SYN.sdf, line 60627>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U27933 of module MXI2XL <./SNN_SYN.sdf, line 60628>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U27926 of module MXI2XL <./SNN_SYN.sdf, line 60704>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U27926 of module MXI2XL <./SNN_SYN.sdf, line 60705>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U27919 of module MXI2XL <./SNN_SYN.sdf, line 60781>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U27919 of module MXI2XL <./SNN_SYN.sdf, line 60782>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U27912 of module MXI2XL <./SNN_SYN.sdf, line 60858>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U27912 of module MXI2XL <./SNN_SYN.sdf, line 60859>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U27904 of module MXI2XL <./SNN_SYN.sdf, line 60944>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U27904 of module MXI2XL <./SNN_SYN.sdf, line 60945>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U27897 of module MXI2XL <./SNN_SYN.sdf, line 61021>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U27897 of module MXI2XL <./SNN_SYN.sdf, line 61022>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U27890 of module MXI2XL <./SNN_SYN.sdf, line 61098>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U27890 of module MXI2XL <./SNN_SYN.sdf, line 61099>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U27883 of module MXI2XL <./SNN_SYN.sdf, line 61175>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U27883 of module MXI2XL <./SNN_SYN.sdf, line 61176>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U27876 of module MXI2XL <./SNN_SYN.sdf, line 61252>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U27876 of module MXI2XL <./SNN_SYN.sdf, line 61253>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U27869 of module MXI2XL <./SNN_SYN.sdf, line 61329>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U27869 of module MXI2XL <./SNN_SYN.sdf, line 61330>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U27862 of module MXI2XL <./SNN_SYN.sdf, line 61406>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U27862 of module MXI2XL <./SNN_SYN.sdf, line 61407>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U27855 of module MXI2XL <./SNN_SYN.sdf, line 61483>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U27855 of module MXI2XL <./SNN_SYN.sdf, line 61484>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U27848 of module MXI2XL <./SNN_SYN.sdf, line 61560>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U27848 of module MXI2XL <./SNN_SYN.sdf, line 61561>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U27841 of module MXI2XL <./SNN_SYN.sdf, line 61637>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U27841 of module MXI2XL <./SNN_SYN.sdf, line 61638>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U27834 of module MXI2XL <./SNN_SYN.sdf, line 61714>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U27834 of module MXI2XL <./SNN_SYN.sdf, line 61715>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U27827 of module MXI2XL <./SNN_SYN.sdf, line 61791>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U27827 of module MXI2XL <./SNN_SYN.sdf, line 61792>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U27820 of module MXI2XL <./SNN_SYN.sdf, line 61868>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U27820 of module MXI2XL <./SNN_SYN.sdf, line 61869>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U27813 of module MXI2XL <./SNN_SYN.sdf, line 61945>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U27813 of module MXI2XL <./SNN_SYN.sdf, line 61946>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U27806 of module MXI2XL <./SNN_SYN.sdf, line 62022>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U27806 of module MXI2XL <./SNN_SYN.sdf, line 62023>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U27799 of module MXI2XL <./SNN_SYN.sdf, line 62099>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U27799 of module MXI2XL <./SNN_SYN.sdf, line 62100>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U27792 of module MXI2XL <./SNN_SYN.sdf, line 62176>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U27792 of module MXI2XL <./SNN_SYN.sdf, line 62177>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U27785 of module MXI2XL <./SNN_SYN.sdf, line 62253>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U27785 of module MXI2XL <./SNN_SYN.sdf, line 62254>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U27778 of module MXI2XL <./SNN_SYN.sdf, line 62330>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U27778 of module MXI2XL <./SNN_SYN.sdf, line 62331>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U27771 of module MXI2XL <./SNN_SYN.sdf, line 62407>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U27771 of module MXI2XL <./SNN_SYN.sdf, line 62408>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U27764 of module MXI2XL <./SNN_SYN.sdf, line 62484>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U27764 of module MXI2XL <./SNN_SYN.sdf, line 62485>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U27757 of module MXI2XL <./SNN_SYN.sdf, line 62561>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U27757 of module MXI2XL <./SNN_SYN.sdf, line 62562>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U27750 of module MXI2XL <./SNN_SYN.sdf, line 62638>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U27750 of module MXI2XL <./SNN_SYN.sdf, line 62639>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U27729 of module MXI2XL <./SNN_SYN.sdf, line 62871>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U27729 of module MXI2XL <./SNN_SYN.sdf, line 62872>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U27717 of module MXI2XL <./SNN_SYN.sdf, line 63004>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U27717 of module MXI2XL <./SNN_SYN.sdf, line 63005>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U27710 of module MXI2XL <./SNN_SYN.sdf, line 63081>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U27710 of module MXI2XL <./SNN_SYN.sdf, line 63082>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U27488 of module ADDFX1 <./SNN_SYN.sdf, line 65680>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U27488 of module ADDFX1 <./SNN_SYN.sdf, line 65681>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U27488 of module ADDFX1 <./SNN_SYN.sdf, line 65686>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U27488 of module ADDFX1 <./SNN_SYN.sdf, line 65687>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U27488 of module ADDFX1 <./SNN_SYN.sdf, line 65690>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U27488 of module ADDFX1 <./SNN_SYN.sdf, line 65691>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U27487 of module ADDFX1 <./SNN_SYN.sdf, line 65711>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U27487 of module ADDFX1 <./SNN_SYN.sdf, line 65712>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U27487 of module ADDFX1 <./SNN_SYN.sdf, line 65717>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U27487 of module ADDFX1 <./SNN_SYN.sdf, line 65718>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U27487 of module ADDFX1 <./SNN_SYN.sdf, line 65721>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U27487 of module ADDFX1 <./SNN_SYN.sdf, line 65722>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U27485 of module ADDFX1 <./SNN_SYN.sdf, line 65754>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U27485 of module ADDFX1 <./SNN_SYN.sdf, line 65755>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U27485 of module ADDFX1 <./SNN_SYN.sdf, line 65760>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U27485 of module ADDFX1 <./SNN_SYN.sdf, line 65761>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U27485 of module ADDFX1 <./SNN_SYN.sdf, line 65764>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U27485 of module ADDFX1 <./SNN_SYN.sdf, line 65765>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U27392 of module ADDFX1 <./SNN_SYN.sdf, line 66865>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U27392 of module ADDFX1 <./SNN_SYN.sdf, line 66866>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U27392 of module ADDFX1 <./SNN_SYN.sdf, line 66871>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U27392 of module ADDFX1 <./SNN_SYN.sdf, line 66872>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U27392 of module ADDFX1 <./SNN_SYN.sdf, line 66875>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U27392 of module ADDFX1 <./SNN_SYN.sdf, line 66876>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U27391 of module ADDFX1 <./SNN_SYN.sdf, line 66896>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U27391 of module ADDFX1 <./SNN_SYN.sdf, line 66897>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U27391 of module ADDFX1 <./SNN_SYN.sdf, line 66902>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U27391 of module ADDFX1 <./SNN_SYN.sdf, line 66903>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U27391 of module ADDFX1 <./SNN_SYN.sdf, line 66906>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U27391 of module ADDFX1 <./SNN_SYN.sdf, line 66907>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U27389 of module ADDFX1 <./SNN_SYN.sdf, line 66939>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U27389 of module ADDFX1 <./SNN_SYN.sdf, line 66940>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U27389 of module ADDFX1 <./SNN_SYN.sdf, line 66945>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U27389 of module ADDFX1 <./SNN_SYN.sdf, line 66946>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U27389 of module ADDFX1 <./SNN_SYN.sdf, line 66949>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U27389 of module ADDFX1 <./SNN_SYN.sdf, line 66950>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U27305 of module ADDFX1 <./SNN_SYN.sdf, line 67951>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U27305 of module ADDFX1 <./SNN_SYN.sdf, line 67952>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U27305 of module ADDFX1 <./SNN_SYN.sdf, line 67957>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U27305 of module ADDFX1 <./SNN_SYN.sdf, line 67958>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U27305 of module ADDFX1 <./SNN_SYN.sdf, line 67961>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U27305 of module ADDFX1 <./SNN_SYN.sdf, line 67962>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U27304 of module ADDFX1 <./SNN_SYN.sdf, line 67982>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U27304 of module ADDFX1 <./SNN_SYN.sdf, line 67983>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U27304 of module ADDFX1 <./SNN_SYN.sdf, line 67988>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U27304 of module ADDFX1 <./SNN_SYN.sdf, line 67989>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U27304 of module ADDFX1 <./SNN_SYN.sdf, line 67992>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U27304 of module ADDFX1 <./SNN_SYN.sdf, line 67993>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U27222 of module ADDFX1 <./SNN_SYN.sdf, line 68972>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U27222 of module ADDFX1 <./SNN_SYN.sdf, line 68973>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U27222 of module ADDFX1 <./SNN_SYN.sdf, line 68978>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U27222 of module ADDFX1 <./SNN_SYN.sdf, line 68979>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U27222 of module ADDFX1 <./SNN_SYN.sdf, line 68982>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U27222 of module ADDFX1 <./SNN_SYN.sdf, line 68983>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U27221 of module ADDFX1 <./SNN_SYN.sdf, line 69003>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U27221 of module ADDFX1 <./SNN_SYN.sdf, line 69004>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U27221 of module ADDFX1 <./SNN_SYN.sdf, line 69009>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U27221 of module ADDFX1 <./SNN_SYN.sdf, line 69010>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U27221 of module ADDFX1 <./SNN_SYN.sdf, line 69013>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U27221 of module ADDFX1 <./SNN_SYN.sdf, line 69014>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U27143 of module ADDFX1 <./SNN_SYN.sdf, line 69950>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U27143 of module ADDFX1 <./SNN_SYN.sdf, line 69951>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U27143 of module ADDFX1 <./SNN_SYN.sdf, line 69956>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U27143 of module ADDFX1 <./SNN_SYN.sdf, line 69957>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U27143 of module ADDFX1 <./SNN_SYN.sdf, line 69960>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U27143 of module ADDFX1 <./SNN_SYN.sdf, line 69961>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U27142 of module ADDFX1 <./SNN_SYN.sdf, line 69981>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U27142 of module ADDFX1 <./SNN_SYN.sdf, line 69982>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U27142 of module ADDFX1 <./SNN_SYN.sdf, line 69987>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U27142 of module ADDFX1 <./SNN_SYN.sdf, line 69988>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U27142 of module ADDFX1 <./SNN_SYN.sdf, line 69991>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U27142 of module ADDFX1 <./SNN_SYN.sdf, line 69992>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U27119 of module MXI2XL <./SNN_SYN.sdf, line 70241>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U27119 of module MXI2XL <./SNN_SYN.sdf, line 70242>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U27117 of module MXI2XL <./SNN_SYN.sdf, line 70266>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U27117 of module MXI2XL <./SNN_SYN.sdf, line 70267>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U27114 of module MXI2XL <./SNN_SYN.sdf, line 70302>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U27114 of module MXI2XL <./SNN_SYN.sdf, line 70303>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U27112 of module MXI2XL <./SNN_SYN.sdf, line 70327>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U27112 of module MXI2XL <./SNN_SYN.sdf, line 70328>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U27110 of module MXI2XL <./SNN_SYN.sdf, line 70352>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U27110 of module MXI2XL <./SNN_SYN.sdf, line 70353>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) Y) of instance TESTBED.I_SNN.U27085 of module XOR2XL <./SNN_SYN.sdf, line 70638>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) Y) of instance TESTBED.I_SNN.U27085 of module XOR2XL <./SNN_SYN.sdf, line 70639>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) Y) of instance TESTBED.I_SNN.U27085 of module XOR2XL <./SNN_SYN.sdf, line 70642>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) Y) of instance TESTBED.I_SNN.U27085 of module XOR2XL <./SNN_SYN.sdf, line 70643>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) Y) of instance TESTBED.I_SNN.U27082 of module XNOR2XL <./SNN_SYN.sdf, line 70673>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) Y) of instance TESTBED.I_SNN.U27082 of module XNOR2XL <./SNN_SYN.sdf, line 70674>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) Y) of instance TESTBED.I_SNN.U27082 of module XNOR2XL <./SNN_SYN.sdf, line 70677>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) Y) of instance TESTBED.I_SNN.U27082 of module XNOR2XL <./SNN_SYN.sdf, line 70678>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U27077 of module MXI2XL <./SNN_SYN.sdf, line 70732>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U27077 of module MXI2XL <./SNN_SYN.sdf, line 70733>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U27075 of module MXI2XL <./SNN_SYN.sdf, line 70757>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U27075 of module MXI2XL <./SNN_SYN.sdf, line 70758>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S0) Y) of instance TESTBED.I_SNN.U27072 of module MXI2XL <./SNN_SYN.sdf, line 70793>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S0) Y) of instance TESTBED.I_SNN.U27072 of module MXI2XL <./SNN_SYN.sdf, line 70794>.
+ncelab: *W,SDFNDP: Annotation resulted in a negative delay value or pulse limit to specify path or interconnect delay ((IOPATH B Y)), setting to 0 <./SNN_SYN.sdf, line 71481>.
+ncelab: *W,SDFNDP: Annotation resulted in a negative delay value or pulse limit to specify path or interconnect delay ((IOPATH B Y)), setting to 0 <./SNN_SYN.sdf, line 73135>.
+ncelab: *W,SDFNDP: Annotation resulted in a negative delay value or pulse limit to specify path or interconnect delay ((IOPATH B Y)), setting to 0 <./SNN_SYN.sdf, line 73355>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) Y) of instance TESTBED.I_SNN.U26838 of module XOR2XL <./SNN_SYN.sdf, line 73492>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) Y) of instance TESTBED.I_SNN.U26838 of module XOR2XL <./SNN_SYN.sdf, line 73493>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) Y) of instance TESTBED.I_SNN.U26838 of module XOR2XL <./SNN_SYN.sdf, line 73496>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) Y) of instance TESTBED.I_SNN.U26838 of module XOR2XL <./SNN_SYN.sdf, line 73497>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) Y) of instance TESTBED.I_SNN.U26824 of module XOR2X1 <./SNN_SYN.sdf, line 73658>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) Y) of instance TESTBED.I_SNN.U26824 of module XOR2X1 <./SNN_SYN.sdf, line 73659>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) Y) of instance TESTBED.I_SNN.U26824 of module XOR2X1 <./SNN_SYN.sdf, line 73662>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) Y) of instance TESTBED.I_SNN.U26824 of module XOR2X1 <./SNN_SYN.sdf, line 73663>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U26799 of module ADDHXL <./SNN_SYN.sdf, line 73953>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U26799 of module ADDHXL <./SNN_SYN.sdf, line 73954>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U26799 of module ADDHXL <./SNN_SYN.sdf, line 73957>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U26799 of module ADDHXL <./SNN_SYN.sdf, line 73958>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U26787 of module ADDHXL <./SNN_SYN.sdf, line 74098>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U26787 of module ADDHXL <./SNN_SYN.sdf, line 74099>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U26787 of module ADDHXL <./SNN_SYN.sdf, line 74102>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U26787 of module ADDHXL <./SNN_SYN.sdf, line 74103>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U26777 of module ADDHXL <./SNN_SYN.sdf, line 74222>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U26777 of module ADDHXL <./SNN_SYN.sdf, line 74223>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U26777 of module ADDHXL <./SNN_SYN.sdf, line 74226>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U26777 of module ADDHXL <./SNN_SYN.sdf, line 74227>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) Y) of instance TESTBED.I_SNN.U26776 of module XOR2X2 <./SNN_SYN.sdf, line 74238>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) Y) of instance TESTBED.I_SNN.U26776 of module XOR2X2 <./SNN_SYN.sdf, line 74239>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) Y) of instance TESTBED.I_SNN.U26776 of module XOR2X2 <./SNN_SYN.sdf, line 74242>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) Y) of instance TESTBED.I_SNN.U26776 of module XOR2X2 <./SNN_SYN.sdf, line 74243>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U26764 of module ADDHXL <./SNN_SYN.sdf, line 74382>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U26764 of module ADDHXL <./SNN_SYN.sdf, line 74383>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U26764 of module ADDHXL <./SNN_SYN.sdf, line 74386>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U26764 of module ADDHXL <./SNN_SYN.sdf, line 74387>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U26763 of module ADDHXL <./SNN_SYN.sdf, line 74400>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U26763 of module ADDHXL <./SNN_SYN.sdf, line 74401>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U26763 of module ADDHXL <./SNN_SYN.sdf, line 74404>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U26763 of module ADDHXL <./SNN_SYN.sdf, line 74405>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) Y) of instance TESTBED.I_SNN.U26752 of module XOR2XL <./SNN_SYN.sdf, line 74533>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) Y) of instance TESTBED.I_SNN.U26752 of module XOR2XL <./SNN_SYN.sdf, line 74534>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) Y) of instance TESTBED.I_SNN.U26752 of module XOR2XL <./SNN_SYN.sdf, line 74537>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) Y) of instance TESTBED.I_SNN.U26752 of module XOR2XL <./SNN_SYN.sdf, line 74538>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) Y) of instance TESTBED.I_SNN.U26737 of module XOR2XL <./SNN_SYN.sdf, line 74702>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) Y) of instance TESTBED.I_SNN.U26737 of module XOR2XL <./SNN_SYN.sdf, line 74703>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) Y) of instance TESTBED.I_SNN.U26737 of module XOR2XL <./SNN_SYN.sdf, line 74706>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) Y) of instance TESTBED.I_SNN.U26737 of module XOR2XL <./SNN_SYN.sdf, line 74707>.
+ncelab: *W,SDFNDP: Annotation resulted in a negative delay value or pulse limit to specify path or interconnect delay ((IOPATH B Y)), setting to 0 <./SNN_SYN.sdf, line 76228>.
+ncelab: *W,SDFNDP: Annotation resulted in a negative delay value or pulse limit to specify path or interconnect delay ((IOPATH B Y)), setting to 0 <./SNN_SYN.sdf, line 76332>.
+ncelab: *W,SDFNDP: Annotation resulted in a negative delay value or pulse limit to specify path or interconnect delay ((IOPATH B Y)), setting to 0 <./SNN_SYN.sdf, line 76528>.
+ncelab: *W,SDFNDP: Annotation resulted in a negative delay value or pulse limit to specify path or interconnect delay ((IOPATH B Y)), setting to 0 <./SNN_SYN.sdf, line 76746>.
+ncelab: *W,SDFNDP: Annotation resulted in a negative delay value or pulse limit to specify path or interconnect delay ((IOPATH B Y)), setting to 0 <./SNN_SYN.sdf, line 76801>.
+ncelab: *W,SDFNDP: Annotation resulted in a negative delay value or pulse limit to specify path or interconnect delay ((IOPATH B Y)), setting to 0 <./SNN_SYN.sdf, line 78224>.
+ncelab: *W,SDFNDP: Annotation resulted in a negative delay value or pulse limit to specify path or interconnect delay ((IOPATH B Y)), setting to 0 <./SNN_SYN.sdf, line 78583>.
+ncelab: *W,SDFNDP: Annotation resulted in a negative delay value or pulse limit to specify path or interconnect delay ((IOPATH B Y)), setting to 0 <./SNN_SYN.sdf, line 78665>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U26387 of module ADDHXL <./SNN_SYN.sdf, line 78738>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U26387 of module ADDHXL <./SNN_SYN.sdf, line 78739>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U26387 of module ADDHXL <./SNN_SYN.sdf, line 78742>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U26387 of module ADDHXL <./SNN_SYN.sdf, line 78743>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U26385 of module ADDHXL <./SNN_SYN.sdf, line 78766>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U26385 of module ADDHXL <./SNN_SYN.sdf, line 78767>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U26385 of module ADDHXL <./SNN_SYN.sdf, line 78770>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U26385 of module ADDHXL <./SNN_SYN.sdf, line 78771>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U26384 of module ADDFX2 <./SNN_SYN.sdf, line 78791>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U26384 of module ADDFX2 <./SNN_SYN.sdf, line 78792>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U26384 of module ADDFX2 <./SNN_SYN.sdf, line 78797>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U26384 of module ADDFX2 <./SNN_SYN.sdf, line 78798>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U26384 of module ADDFX2 <./SNN_SYN.sdf, line 78801>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U26384 of module ADDFX2 <./SNN_SYN.sdf, line 78802>.
+ncelab: *W,SDFNDP: Annotation resulted in a negative delay value or pulse limit to specify path or interconnect delay ((IOPATH B Y)), setting to 0 <./SNN_SYN.sdf, line 78846>.
+ncelab: *W,SDFNDP: Annotation resulted in a negative delay value or pulse limit to specify path or interconnect delay ((IOPATH B Y)), setting to 0 <./SNN_SYN.sdf, line 98075>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U24611 of module ADDFX1 <./SNN_SYN.sdf, line 99665>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U24611 of module ADDFX1 <./SNN_SYN.sdf, line 99666>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U24611 of module ADDFX1 <./SNN_SYN.sdf, line 99671>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U24611 of module ADDFX1 <./SNN_SYN.sdf, line 99672>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U24611 of module ADDFX1 <./SNN_SYN.sdf, line 99675>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U24611 of module ADDFX1 <./SNN_SYN.sdf, line 99676>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U24415 of module ADDFX1 <./SNN_SYN.sdf, line 101987>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U24415 of module ADDFX1 <./SNN_SYN.sdf, line 101988>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U24415 of module ADDFX1 <./SNN_SYN.sdf, line 101993>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U24415 of module ADDFX1 <./SNN_SYN.sdf, line 101994>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U24415 of module ADDFX1 <./SNN_SYN.sdf, line 101997>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U24415 of module ADDFX1 <./SNN_SYN.sdf, line 101998>.
+ncelab: *W,SDFNDP: Annotation resulted in a negative delay value or pulse limit to specify path or interconnect delay ((IOPATH B Y)), setting to 0 <./SNN_SYN.sdf, line 104014>.
+ncelab: *W,SDFNDP: Annotation resulted in a negative delay value or pulse limit to specify path or interconnect delay ((IOPATH B Y)), setting to 0 <./SNN_SYN.sdf, line 104323>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U24183 of module ADDHXL <./SNN_SYN.sdf, line 104673>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U24183 of module ADDHXL <./SNN_SYN.sdf, line 104674>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U24183 of module ADDHXL <./SNN_SYN.sdf, line 104677>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U24183 of module ADDHXL <./SNN_SYN.sdf, line 104678>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U24177 of module ADDFXL <./SNN_SYN.sdf, line 104752>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U24177 of module ADDFXL <./SNN_SYN.sdf, line 104753>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U24177 of module ADDFXL <./SNN_SYN.sdf, line 104758>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U24177 of module ADDFXL <./SNN_SYN.sdf, line 104759>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U24177 of module ADDFXL <./SNN_SYN.sdf, line 104762>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U24177 of module ADDFXL <./SNN_SYN.sdf, line 104763>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U24175 of module ADDFXL <./SNN_SYN.sdf, line 104795>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U24175 of module ADDFXL <./SNN_SYN.sdf, line 104796>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U24175 of module ADDFXL <./SNN_SYN.sdf, line 104801>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U24175 of module ADDFXL <./SNN_SYN.sdf, line 104802>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U24175 of module ADDFXL <./SNN_SYN.sdf, line 104805>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U24175 of module ADDFXL <./SNN_SYN.sdf, line 104806>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U24173 of module ADDFX1 <./SNN_SYN.sdf, line 104838>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U24173 of module ADDFX1 <./SNN_SYN.sdf, line 104839>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U24173 of module ADDFX1 <./SNN_SYN.sdf, line 104844>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U24173 of module ADDFX1 <./SNN_SYN.sdf, line 104845>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U24173 of module ADDFX1 <./SNN_SYN.sdf, line 104848>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U24173 of module ADDFX1 <./SNN_SYN.sdf, line 104849>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U24172 of module ADDFXL <./SNN_SYN.sdf, line 104869>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U24172 of module ADDFXL <./SNN_SYN.sdf, line 104870>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U24172 of module ADDFXL <./SNN_SYN.sdf, line 104875>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U24172 of module ADDFXL <./SNN_SYN.sdf, line 104876>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U24172 of module ADDFXL <./SNN_SYN.sdf, line 104879>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U24172 of module ADDFXL <./SNN_SYN.sdf, line 104880>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U24169 of module ADDFXL <./SNN_SYN.sdf, line 104924>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U24169 of module ADDFXL <./SNN_SYN.sdf, line 104925>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U24169 of module ADDFXL <./SNN_SYN.sdf, line 104930>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U24169 of module ADDFXL <./SNN_SYN.sdf, line 104931>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U24169 of module ADDFXL <./SNN_SYN.sdf, line 104934>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U24169 of module ADDFXL <./SNN_SYN.sdf, line 104935>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U24168 of module ADDFX1 <./SNN_SYN.sdf, line 104955>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U24168 of module ADDFX1 <./SNN_SYN.sdf, line 104956>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U24168 of module ADDFX1 <./SNN_SYN.sdf, line 104961>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U24168 of module ADDFX1 <./SNN_SYN.sdf, line 104962>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U24168 of module ADDFX1 <./SNN_SYN.sdf, line 104965>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U24168 of module ADDFX1 <./SNN_SYN.sdf, line 104966>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U24167 of module ADDFXL <./SNN_SYN.sdf, line 104986>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U24167 of module ADDFXL <./SNN_SYN.sdf, line 104987>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U24167 of module ADDFXL <./SNN_SYN.sdf, line 104992>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U24167 of module ADDFXL <./SNN_SYN.sdf, line 104993>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U24167 of module ADDFXL <./SNN_SYN.sdf, line 104996>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U24167 of module ADDFXL <./SNN_SYN.sdf, line 104997>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U24158 of module ADDFXL <./SNN_SYN.sdf, line 105113>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U24158 of module ADDFXL <./SNN_SYN.sdf, line 105114>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U24158 of module ADDFXL <./SNN_SYN.sdf, line 105119>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U24158 of module ADDFXL <./SNN_SYN.sdf, line 105120>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U24158 of module ADDFXL <./SNN_SYN.sdf, line 105123>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U24158 of module ADDFXL <./SNN_SYN.sdf, line 105124>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U24156 of module ADDFXL <./SNN_SYN.sdf, line 105156>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U24156 of module ADDFXL <./SNN_SYN.sdf, line 105157>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U24156 of module ADDFXL <./SNN_SYN.sdf, line 105162>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U24156 of module ADDFXL <./SNN_SYN.sdf, line 105163>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U24156 of module ADDFXL <./SNN_SYN.sdf, line 105166>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U24156 of module ADDFXL <./SNN_SYN.sdf, line 105167>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U24154 of module ADDFXL <./SNN_SYN.sdf, line 105199>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U24154 of module ADDFXL <./SNN_SYN.sdf, line 105200>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U24154 of module ADDFXL <./SNN_SYN.sdf, line 105205>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U24154 of module ADDFXL <./SNN_SYN.sdf, line 105206>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U24154 of module ADDFXL <./SNN_SYN.sdf, line 105209>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U24154 of module ADDFXL <./SNN_SYN.sdf, line 105210>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U24151 of module ADDFX1 <./SNN_SYN.sdf, line 105254>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U24151 of module ADDFX1 <./SNN_SYN.sdf, line 105255>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U24151 of module ADDFX1 <./SNN_SYN.sdf, line 105260>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U24151 of module ADDFX1 <./SNN_SYN.sdf, line 105261>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U24151 of module ADDFX1 <./SNN_SYN.sdf, line 105264>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U24151 of module ADDFX1 <./SNN_SYN.sdf, line 105265>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U24150 of module ADDFX1 <./SNN_SYN.sdf, line 105285>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U24150 of module ADDFX1 <./SNN_SYN.sdf, line 105286>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U24150 of module ADDFX1 <./SNN_SYN.sdf, line 105291>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U24150 of module ADDFX1 <./SNN_SYN.sdf, line 105292>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U24150 of module ADDFX1 <./SNN_SYN.sdf, line 105295>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U24150 of module ADDFX1 <./SNN_SYN.sdf, line 105296>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U24149 of module ADDFXL <./SNN_SYN.sdf, line 105316>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U24149 of module ADDFXL <./SNN_SYN.sdf, line 105317>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U24149 of module ADDFXL <./SNN_SYN.sdf, line 105322>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U24149 of module ADDFXL <./SNN_SYN.sdf, line 105323>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U24149 of module ADDFXL <./SNN_SYN.sdf, line 105326>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U24149 of module ADDFXL <./SNN_SYN.sdf, line 105327>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U24084 of module ADDFX1 <./SNN_SYN.sdf, line 106092>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U24084 of module ADDFX1 <./SNN_SYN.sdf, line 106093>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U24084 of module ADDFX1 <./SNN_SYN.sdf, line 106098>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U24084 of module ADDFX1 <./SNN_SYN.sdf, line 106099>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U24084 of module ADDFX1 <./SNN_SYN.sdf, line 106102>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U24084 of module ADDFX1 <./SNN_SYN.sdf, line 106103>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U24082 of module ADDFX1 <./SNN_SYN.sdf, line 106135>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U24082 of module ADDFX1 <./SNN_SYN.sdf, line 106136>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U24082 of module ADDFX1 <./SNN_SYN.sdf, line 106141>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U24082 of module ADDFX1 <./SNN_SYN.sdf, line 106142>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U24082 of module ADDFX1 <./SNN_SYN.sdf, line 106145>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U24082 of module ADDFX1 <./SNN_SYN.sdf, line 106146>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U24075 of module ADDFX1 <./SNN_SYN.sdf, line 106233>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U24075 of module ADDFX1 <./SNN_SYN.sdf, line 106234>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U24075 of module ADDFX1 <./SNN_SYN.sdf, line 106239>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U24075 of module ADDFX1 <./SNN_SYN.sdf, line 106240>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U24075 of module ADDFX1 <./SNN_SYN.sdf, line 106243>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U24075 of module ADDFX1 <./SNN_SYN.sdf, line 106244>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U24073 of module ADDFX1 <./SNN_SYN.sdf, line 106276>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U24073 of module ADDFX1 <./SNN_SYN.sdf, line 106277>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U24073 of module ADDFX1 <./SNN_SYN.sdf, line 106282>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U24073 of module ADDFX1 <./SNN_SYN.sdf, line 106283>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U24073 of module ADDFX1 <./SNN_SYN.sdf, line 106286>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U24073 of module ADDFX1 <./SNN_SYN.sdf, line 106287>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U24071 of module ADDFXL <./SNN_SYN.sdf, line 106316>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U24071 of module ADDFXL <./SNN_SYN.sdf, line 106317>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U24071 of module ADDFXL <./SNN_SYN.sdf, line 106322>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U24071 of module ADDFXL <./SNN_SYN.sdf, line 106323>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U24071 of module ADDFXL <./SNN_SYN.sdf, line 106326>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U24071 of module ADDFXL <./SNN_SYN.sdf, line 106327>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U24067 of module ADDFX1 <./SNN_SYN.sdf, line 106380>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U24067 of module ADDFX1 <./SNN_SYN.sdf, line 106381>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U24067 of module ADDFX1 <./SNN_SYN.sdf, line 106386>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U24067 of module ADDFX1 <./SNN_SYN.sdf, line 106387>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U24067 of module ADDFX1 <./SNN_SYN.sdf, line 106390>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U24067 of module ADDFX1 <./SNN_SYN.sdf, line 106391>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U24063 of module ADDFX1 <./SNN_SYN.sdf, line 106445>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U24063 of module ADDFX1 <./SNN_SYN.sdf, line 106446>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U24063 of module ADDFX1 <./SNN_SYN.sdf, line 106451>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U24063 of module ADDFX1 <./SNN_SYN.sdf, line 106452>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U24063 of module ADDFX1 <./SNN_SYN.sdf, line 106455>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U24063 of module ADDFX1 <./SNN_SYN.sdf, line 106456>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U24061 of module ADDFX1 <./SNN_SYN.sdf, line 106488>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U24061 of module ADDFX1 <./SNN_SYN.sdf, line 106489>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U24061 of module ADDFX1 <./SNN_SYN.sdf, line 106494>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U24061 of module ADDFX1 <./SNN_SYN.sdf, line 106495>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U24061 of module ADDFX1 <./SNN_SYN.sdf, line 106498>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U24061 of module ADDFX1 <./SNN_SYN.sdf, line 106499>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U24054 of module ADDFX1 <./SNN_SYN.sdf, line 106586>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U24054 of module ADDFX1 <./SNN_SYN.sdf, line 106587>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U24054 of module ADDFX1 <./SNN_SYN.sdf, line 106592>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U24054 of module ADDFX1 <./SNN_SYN.sdf, line 106593>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U24054 of module ADDFX1 <./SNN_SYN.sdf, line 106596>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U24054 of module ADDFX1 <./SNN_SYN.sdf, line 106597>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U24052 of module ADDFX1 <./SNN_SYN.sdf, line 106629>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U24052 of module ADDFX1 <./SNN_SYN.sdf, line 106630>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U24052 of module ADDFX1 <./SNN_SYN.sdf, line 106635>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U24052 of module ADDFX1 <./SNN_SYN.sdf, line 106636>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U24052 of module ADDFX1 <./SNN_SYN.sdf, line 106639>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U24052 of module ADDFX1 <./SNN_SYN.sdf, line 106640>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U24050 of module ADDFXL <./SNN_SYN.sdf, line 106669>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U24050 of module ADDFXL <./SNN_SYN.sdf, line 106670>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U24050 of module ADDFXL <./SNN_SYN.sdf, line 106675>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U24050 of module ADDFXL <./SNN_SYN.sdf, line 106676>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U24050 of module ADDFXL <./SNN_SYN.sdf, line 106679>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U24050 of module ADDFXL <./SNN_SYN.sdf, line 106680>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U24047 of module ADDFXL <./SNN_SYN.sdf, line 106723>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U24047 of module ADDFXL <./SNN_SYN.sdf, line 106724>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U24047 of module ADDFXL <./SNN_SYN.sdf, line 106729>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U24047 of module ADDFXL <./SNN_SYN.sdf, line 106730>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U24047 of module ADDFXL <./SNN_SYN.sdf, line 106733>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U24047 of module ADDFXL <./SNN_SYN.sdf, line 106734>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U24041 of module ADDFX1 <./SNN_SYN.sdf, line 106810>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U24041 of module ADDFX1 <./SNN_SYN.sdf, line 106811>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U24041 of module ADDFX1 <./SNN_SYN.sdf, line 106816>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U24041 of module ADDFX1 <./SNN_SYN.sdf, line 106817>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U24041 of module ADDFX1 <./SNN_SYN.sdf, line 106820>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U24041 of module ADDFX1 <./SNN_SYN.sdf, line 106821>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U24039 of module ADDFXL <./SNN_SYN.sdf, line 106850>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U24039 of module ADDFXL <./SNN_SYN.sdf, line 106851>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U24039 of module ADDFXL <./SNN_SYN.sdf, line 106856>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U24039 of module ADDFXL <./SNN_SYN.sdf, line 106857>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U24039 of module ADDFXL <./SNN_SYN.sdf, line 106860>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U24039 of module ADDFXL <./SNN_SYN.sdf, line 106861>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U24036 of module ADDFXL <./SNN_SYN.sdf, line 106904>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U24036 of module ADDFXL <./SNN_SYN.sdf, line 106905>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U24036 of module ADDFXL <./SNN_SYN.sdf, line 106910>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U24036 of module ADDFXL <./SNN_SYN.sdf, line 106911>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U24036 of module ADDFXL <./SNN_SYN.sdf, line 106914>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U24036 of module ADDFXL <./SNN_SYN.sdf, line 106915>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U24034 of module ADDFX1 <./SNN_SYN.sdf, line 106945>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U24034 of module ADDFX1 <./SNN_SYN.sdf, line 106946>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U24034 of module ADDFX1 <./SNN_SYN.sdf, line 106951>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U24034 of module ADDFX1 <./SNN_SYN.sdf, line 106952>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U24034 of module ADDFX1 <./SNN_SYN.sdf, line 106955>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U24034 of module ADDFX1 <./SNN_SYN.sdf, line 106956>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U24001 of module ADDFX1 <./SNN_SYN.sdf, line 107345>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U24001 of module ADDFX1 <./SNN_SYN.sdf, line 107346>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U24001 of module ADDFX1 <./SNN_SYN.sdf, line 107351>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U24001 of module ADDFX1 <./SNN_SYN.sdf, line 107352>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U24001 of module ADDFX1 <./SNN_SYN.sdf, line 107355>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U24001 of module ADDFX1 <./SNN_SYN.sdf, line 107356>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U23999 of module ADDFX1 <./SNN_SYN.sdf, line 107388>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U23999 of module ADDFX1 <./SNN_SYN.sdf, line 107389>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U23999 of module ADDFX1 <./SNN_SYN.sdf, line 107394>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U23999 of module ADDFX1 <./SNN_SYN.sdf, line 107395>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U23999 of module ADDFX1 <./SNN_SYN.sdf, line 107398>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U23999 of module ADDFX1 <./SNN_SYN.sdf, line 107399>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U23931 of module ADDHXL <./SNN_SYN.sdf, line 108157>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U23931 of module ADDHXL <./SNN_SYN.sdf, line 108158>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U23931 of module ADDHXL <./SNN_SYN.sdf, line 108161>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U23931 of module ADDHXL <./SNN_SYN.sdf, line 108162>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U23918 of module ADDFX1 <./SNN_SYN.sdf, line 108312>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U23918 of module ADDFX1 <./SNN_SYN.sdf, line 108313>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U23918 of module ADDFX1 <./SNN_SYN.sdf, line 108318>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U23918 of module ADDFX1 <./SNN_SYN.sdf, line 108319>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U23918 of module ADDFX1 <./SNN_SYN.sdf, line 108322>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U23918 of module ADDFX1 <./SNN_SYN.sdf, line 108323>.
+ncelab: *W,SDFNDP: Annotation resulted in a negative delay value or pulse limit to specify path or interconnect delay ((IOPATH B0 Y)), setting to 0 <./SNN_SYN.sdf, line 109271>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U23803 of module ADDFX1 <./SNN_SYN.sdf, line 109674>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U23803 of module ADDFX1 <./SNN_SYN.sdf, line 109675>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U23803 of module ADDFX1 <./SNN_SYN.sdf, line 109680>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U23803 of module ADDFX1 <./SNN_SYN.sdf, line 109681>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U23803 of module ADDFX1 <./SNN_SYN.sdf, line 109684>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U23803 of module ADDFX1 <./SNN_SYN.sdf, line 109685>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U23802 of module ADDFX1 <./SNN_SYN.sdf, line 109705>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U23802 of module ADDFX1 <./SNN_SYN.sdf, line 109706>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U23802 of module ADDFX1 <./SNN_SYN.sdf, line 109711>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U23802 of module ADDFX1 <./SNN_SYN.sdf, line 109712>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U23802 of module ADDFX1 <./SNN_SYN.sdf, line 109715>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U23802 of module ADDFX1 <./SNN_SYN.sdf, line 109716>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U23800 of module ADDFX1 <./SNN_SYN.sdf, line 109748>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U23800 of module ADDFX1 <./SNN_SYN.sdf, line 109749>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U23800 of module ADDFX1 <./SNN_SYN.sdf, line 109754>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U23800 of module ADDFX1 <./SNN_SYN.sdf, line 109755>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U23800 of module ADDFX1 <./SNN_SYN.sdf, line 109758>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U23800 of module ADDFX1 <./SNN_SYN.sdf, line 109759>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U23797 of module ADDFX1 <./SNN_SYN.sdf, line 109803>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U23797 of module ADDFX1 <./SNN_SYN.sdf, line 109804>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U23797 of module ADDFX1 <./SNN_SYN.sdf, line 109809>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U23797 of module ADDFX1 <./SNN_SYN.sdf, line 109810>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U23797 of module ADDFX1 <./SNN_SYN.sdf, line 109813>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U23797 of module ADDFX1 <./SNN_SYN.sdf, line 109814>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U23784 of module ADDFX1 <./SNN_SYN.sdf, line 109969>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U23784 of module ADDFX1 <./SNN_SYN.sdf, line 109970>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U23784 of module ADDFX1 <./SNN_SYN.sdf, line 109975>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U23784 of module ADDFX1 <./SNN_SYN.sdf, line 109976>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U23784 of module ADDFX1 <./SNN_SYN.sdf, line 109979>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U23784 of module ADDFX1 <./SNN_SYN.sdf, line 109980>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U23783 of module ADDFX1 <./SNN_SYN.sdf, line 110000>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U23783 of module ADDFX1 <./SNN_SYN.sdf, line 110001>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U23783 of module ADDFX1 <./SNN_SYN.sdf, line 110006>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U23783 of module ADDFX1 <./SNN_SYN.sdf, line 110007>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U23783 of module ADDFX1 <./SNN_SYN.sdf, line 110010>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U23783 of module ADDFX1 <./SNN_SYN.sdf, line 110011>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U23781 of module ADDFX1 <./SNN_SYN.sdf, line 110043>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U23781 of module ADDFX1 <./SNN_SYN.sdf, line 110044>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U23781 of module ADDFX1 <./SNN_SYN.sdf, line 110049>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U23781 of module ADDFX1 <./SNN_SYN.sdf, line 110050>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U23781 of module ADDFX1 <./SNN_SYN.sdf, line 110053>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U23781 of module ADDFX1 <./SNN_SYN.sdf, line 110054>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U23768 of module ADDFX1 <./SNN_SYN.sdf, line 110204>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U23768 of module ADDFX1 <./SNN_SYN.sdf, line 110205>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U23768 of module ADDFX1 <./SNN_SYN.sdf, line 110210>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U23768 of module ADDFX1 <./SNN_SYN.sdf, line 110211>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U23768 of module ADDFX1 <./SNN_SYN.sdf, line 110214>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U23768 of module ADDFX1 <./SNN_SYN.sdf, line 110215>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U23766 of module ADDFX1 <./SNN_SYN.sdf, line 110247>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U23766 of module ADDFX1 <./SNN_SYN.sdf, line 110248>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U23766 of module ADDFX1 <./SNN_SYN.sdf, line 110253>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U23766 of module ADDFX1 <./SNN_SYN.sdf, line 110254>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U23766 of module ADDFX1 <./SNN_SYN.sdf, line 110257>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U23766 of module ADDFX1 <./SNN_SYN.sdf, line 110258>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U23763 of module ADDFX1 <./SNN_SYN.sdf, line 110299>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U23763 of module ADDFX1 <./SNN_SYN.sdf, line 110300>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U23763 of module ADDFX1 <./SNN_SYN.sdf, line 110305>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U23763 of module ADDFX1 <./SNN_SYN.sdf, line 110306>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U23763 of module ADDFX1 <./SNN_SYN.sdf, line 110309>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U23763 of module ADDFX1 <./SNN_SYN.sdf, line 110310>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U23761 of module ADDFX1 <./SNN_SYN.sdf, line 110342>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U23761 of module ADDFX1 <./SNN_SYN.sdf, line 110343>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U23761 of module ADDFX1 <./SNN_SYN.sdf, line 110348>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U23761 of module ADDFX1 <./SNN_SYN.sdf, line 110349>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U23761 of module ADDFX1 <./SNN_SYN.sdf, line 110352>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U23761 of module ADDFX1 <./SNN_SYN.sdf, line 110353>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U23756 of module ADDFXL <./SNN_SYN.sdf, line 110421>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U23756 of module ADDFXL <./SNN_SYN.sdf, line 110422>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U23756 of module ADDFXL <./SNN_SYN.sdf, line 110427>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U23756 of module ADDFXL <./SNN_SYN.sdf, line 110428>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U23756 of module ADDFXL <./SNN_SYN.sdf, line 110431>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U23756 of module ADDFXL <./SNN_SYN.sdf, line 110432>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U23754 of module ADDFXL <./SNN_SYN.sdf, line 110461>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U23754 of module ADDFXL <./SNN_SYN.sdf, line 110462>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U23754 of module ADDFXL <./SNN_SYN.sdf, line 110467>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U23754 of module ADDFXL <./SNN_SYN.sdf, line 110468>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U23754 of module ADDFXL <./SNN_SYN.sdf, line 110471>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U23754 of module ADDFXL <./SNN_SYN.sdf, line 110472>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U23752 of module ADDFXL <./SNN_SYN.sdf, line 110504>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U23752 of module ADDFXL <./SNN_SYN.sdf, line 110505>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U23752 of module ADDFXL <./SNN_SYN.sdf, line 110510>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U23752 of module ADDFXL <./SNN_SYN.sdf, line 110511>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U23752 of module ADDFXL <./SNN_SYN.sdf, line 110514>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U23752 of module ADDFXL <./SNN_SYN.sdf, line 110515>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U23750 of module ADDFXL <./SNN_SYN.sdf, line 110544>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U23750 of module ADDFXL <./SNN_SYN.sdf, line 110545>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U23750 of module ADDFXL <./SNN_SYN.sdf, line 110550>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U23750 of module ADDFXL <./SNN_SYN.sdf, line 110551>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U23750 of module ADDFXL <./SNN_SYN.sdf, line 110554>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U23750 of module ADDFXL <./SNN_SYN.sdf, line 110555>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U23720 of module ADDFX1 <./SNN_SYN.sdf, line 110910>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U23720 of module ADDFX1 <./SNN_SYN.sdf, line 110911>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U23720 of module ADDFX1 <./SNN_SYN.sdf, line 110916>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U23720 of module ADDFX1 <./SNN_SYN.sdf, line 110917>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U23720 of module ADDFX1 <./SNN_SYN.sdf, line 110920>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U23720 of module ADDFX1 <./SNN_SYN.sdf, line 110921>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U23718 of module ADDFX1 <./SNN_SYN.sdf, line 110953>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U23718 of module ADDFX1 <./SNN_SYN.sdf, line 110954>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U23718 of module ADDFX1 <./SNN_SYN.sdf, line 110959>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U23718 of module ADDFX1 <./SNN_SYN.sdf, line 110960>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U23718 of module ADDFX1 <./SNN_SYN.sdf, line 110963>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U23718 of module ADDFX1 <./SNN_SYN.sdf, line 110964>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U23715 of module ADDFXL <./SNN_SYN.sdf, line 111005>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U23715 of module ADDFXL <./SNN_SYN.sdf, line 111006>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U23715 of module ADDFXL <./SNN_SYN.sdf, line 111011>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U23715 of module ADDFXL <./SNN_SYN.sdf, line 111012>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U23715 of module ADDFXL <./SNN_SYN.sdf, line 111015>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U23715 of module ADDFXL <./SNN_SYN.sdf, line 111016>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U23713 of module ADDFX1 <./SNN_SYN.sdf, line 111045>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U23713 of module ADDFX1 <./SNN_SYN.sdf, line 111046>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U23713 of module ADDFX1 <./SNN_SYN.sdf, line 111051>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U23713 of module ADDFX1 <./SNN_SYN.sdf, line 111052>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U23713 of module ADDFX1 <./SNN_SYN.sdf, line 111055>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U23713 of module ADDFX1 <./SNN_SYN.sdf, line 111056>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U23711 of module ADDFX1 <./SNN_SYN.sdf, line 111088>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U23711 of module ADDFX1 <./SNN_SYN.sdf, line 111089>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U23711 of module ADDFX1 <./SNN_SYN.sdf, line 111094>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U23711 of module ADDFX1 <./SNN_SYN.sdf, line 111095>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U23711 of module ADDFX1 <./SNN_SYN.sdf, line 111098>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U23711 of module ADDFX1 <./SNN_SYN.sdf, line 111099>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U23694 of module ADDFX1 <./SNN_SYN.sdf, line 111292>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U23694 of module ADDFX1 <./SNN_SYN.sdf, line 111293>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U23694 of module ADDFX1 <./SNN_SYN.sdf, line 111298>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U23694 of module ADDFX1 <./SNN_SYN.sdf, line 111299>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U23694 of module ADDFX1 <./SNN_SYN.sdf, line 111302>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U23694 of module ADDFX1 <./SNN_SYN.sdf, line 111303>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U23688 of module ADDFXL <./SNN_SYN.sdf, line 111375>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U23688 of module ADDFXL <./SNN_SYN.sdf, line 111376>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U23688 of module ADDFXL <./SNN_SYN.sdf, line 111381>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U23688 of module ADDFXL <./SNN_SYN.sdf, line 111382>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U23688 of module ADDFXL <./SNN_SYN.sdf, line 111385>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U23688 of module ADDFXL <./SNN_SYN.sdf, line 111386>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U23686 of module ADDFX1 <./SNN_SYN.sdf, line 111418>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U23686 of module ADDFX1 <./SNN_SYN.sdf, line 111419>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U23686 of module ADDFX1 <./SNN_SYN.sdf, line 111424>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U23686 of module ADDFX1 <./SNN_SYN.sdf, line 111425>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U23686 of module ADDFX1 <./SNN_SYN.sdf, line 111428>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U23686 of module ADDFX1 <./SNN_SYN.sdf, line 111429>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U23685 of module ADDFXL <./SNN_SYN.sdf, line 111449>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U23685 of module ADDFXL <./SNN_SYN.sdf, line 111450>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U23685 of module ADDFXL <./SNN_SYN.sdf, line 111455>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U23685 of module ADDFXL <./SNN_SYN.sdf, line 111456>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U23685 of module ADDFXL <./SNN_SYN.sdf, line 111459>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U23685 of module ADDFXL <./SNN_SYN.sdf, line 111460>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U23679 of module ADDFX1 <./SNN_SYN.sdf, line 111534>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U23679 of module ADDFX1 <./SNN_SYN.sdf, line 111535>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U23679 of module ADDFX1 <./SNN_SYN.sdf, line 111540>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U23679 of module ADDFX1 <./SNN_SYN.sdf, line 111541>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U23679 of module ADDFX1 <./SNN_SYN.sdf, line 111544>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U23679 of module ADDFX1 <./SNN_SYN.sdf, line 111545>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U23675 of module ADDFXL <./SNN_SYN.sdf, line 111598>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U23675 of module ADDFXL <./SNN_SYN.sdf, line 111599>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U23675 of module ADDFXL <./SNN_SYN.sdf, line 111604>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U23675 of module ADDFXL <./SNN_SYN.sdf, line 111605>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U23675 of module ADDFXL <./SNN_SYN.sdf, line 111608>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U23675 of module ADDFXL <./SNN_SYN.sdf, line 111609>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U23672 of module ADDFXL <./SNN_SYN.sdf, line 111650>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U23672 of module ADDFXL <./SNN_SYN.sdf, line 111651>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U23672 of module ADDFXL <./SNN_SYN.sdf, line 111656>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U23672 of module ADDFXL <./SNN_SYN.sdf, line 111657>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U23672 of module ADDFXL <./SNN_SYN.sdf, line 111660>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U23672 of module ADDFXL <./SNN_SYN.sdf, line 111661>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U23671 of module ADDFXL <./SNN_SYN.sdf, line 111681>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U23671 of module ADDFXL <./SNN_SYN.sdf, line 111682>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U23671 of module ADDFXL <./SNN_SYN.sdf, line 111687>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U23671 of module ADDFXL <./SNN_SYN.sdf, line 111688>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U23671 of module ADDFXL <./SNN_SYN.sdf, line 111691>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U23671 of module ADDFXL <./SNN_SYN.sdf, line 111692>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U23666 of module ADDFXL <./SNN_SYN.sdf, line 111754>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U23666 of module ADDFXL <./SNN_SYN.sdf, line 111755>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U23666 of module ADDFXL <./SNN_SYN.sdf, line 111760>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U23666 of module ADDFXL <./SNN_SYN.sdf, line 111761>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U23666 of module ADDFXL <./SNN_SYN.sdf, line 111764>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U23666 of module ADDFXL <./SNN_SYN.sdf, line 111765>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U23663 of module ADDFXL <./SNN_SYN.sdf, line 111806>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U23663 of module ADDFXL <./SNN_SYN.sdf, line 111807>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U23663 of module ADDFXL <./SNN_SYN.sdf, line 111812>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U23663 of module ADDFXL <./SNN_SYN.sdf, line 111813>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U23663 of module ADDFXL <./SNN_SYN.sdf, line 111816>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U23663 of module ADDFXL <./SNN_SYN.sdf, line 111817>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U23661 of module ADDFXL <./SNN_SYN.sdf, line 111846>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U23661 of module ADDFXL <./SNN_SYN.sdf, line 111847>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U23661 of module ADDFXL <./SNN_SYN.sdf, line 111852>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U23661 of module ADDFXL <./SNN_SYN.sdf, line 111853>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U23661 of module ADDFXL <./SNN_SYN.sdf, line 111856>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U23661 of module ADDFXL <./SNN_SYN.sdf, line 111857>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) Y) of instance TESTBED.I_SNN.U23607 of module XOR2XL <./SNN_SYN.sdf, line 112424>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) Y) of instance TESTBED.I_SNN.U23607 of module XOR2XL <./SNN_SYN.sdf, line 112425>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) Y) of instance TESTBED.I_SNN.U23607 of module XOR2XL <./SNN_SYN.sdf, line 112428>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) Y) of instance TESTBED.I_SNN.U23607 of module XOR2XL <./SNN_SYN.sdf, line 112429>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) Y) of instance TESTBED.I_SNN.U23605 of module XOR2XL <./SNN_SYN.sdf, line 112450>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) Y) of instance TESTBED.I_SNN.U23605 of module XOR2XL <./SNN_SYN.sdf, line 112451>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) Y) of instance TESTBED.I_SNN.U23605 of module XOR2XL <./SNN_SYN.sdf, line 112454>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) Y) of instance TESTBED.I_SNN.U23605 of module XOR2XL <./SNN_SYN.sdf, line 112455>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) Y) of instance TESTBED.I_SNN.U23568 of module XOR2XL <./SNN_SYN.sdf, line 112872>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) Y) of instance TESTBED.I_SNN.U23568 of module XOR2XL <./SNN_SYN.sdf, line 112873>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) Y) of instance TESTBED.I_SNN.U23568 of module XOR2XL <./SNN_SYN.sdf, line 112876>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) Y) of instance TESTBED.I_SNN.U23568 of module XOR2XL <./SNN_SYN.sdf, line 112877>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) Y) of instance TESTBED.I_SNN.U23548 of module XOR2XL <./SNN_SYN.sdf, line 113111>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) Y) of instance TESTBED.I_SNN.U23548 of module XOR2XL <./SNN_SYN.sdf, line 113112>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) Y) of instance TESTBED.I_SNN.U23548 of module XOR2XL <./SNN_SYN.sdf, line 113115>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) Y) of instance TESTBED.I_SNN.U23548 of module XOR2XL <./SNN_SYN.sdf, line 113116>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U23525 of module ADDHXL <./SNN_SYN.sdf, line 113389>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U23525 of module ADDHXL <./SNN_SYN.sdf, line 113390>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U23525 of module ADDHXL <./SNN_SYN.sdf, line 113393>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U23525 of module ADDHXL <./SNN_SYN.sdf, line 113394>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) Y) of instance TESTBED.I_SNN.U23522 of module XOR2X1 <./SNN_SYN.sdf, line 113423>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) Y) of instance TESTBED.I_SNN.U23522 of module XOR2X1 <./SNN_SYN.sdf, line 113424>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) Y) of instance TESTBED.I_SNN.U23522 of module XOR2X1 <./SNN_SYN.sdf, line 113427>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) Y) of instance TESTBED.I_SNN.U23522 of module XOR2X1 <./SNN_SYN.sdf, line 113428>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) Y) of instance TESTBED.I_SNN.U23509 of module XOR2X1 <./SNN_SYN.sdf, line 113578>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) Y) of instance TESTBED.I_SNN.U23509 of module XOR2X1 <./SNN_SYN.sdf, line 113579>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) Y) of instance TESTBED.I_SNN.U23509 of module XOR2X1 <./SNN_SYN.sdf, line 113582>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) Y) of instance TESTBED.I_SNN.U23509 of module XOR2X1 <./SNN_SYN.sdf, line 113583>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U23496 of module ADDHXL <./SNN_SYN.sdf, line 113732>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U23496 of module ADDHXL <./SNN_SYN.sdf, line 113733>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U23496 of module ADDHXL <./SNN_SYN.sdf, line 113736>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U23496 of module ADDHXL <./SNN_SYN.sdf, line 113737>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) Y) of instance TESTBED.I_SNN.U23481 of module XOR2XL <./SNN_SYN.sdf, line 113906>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) Y) of instance TESTBED.I_SNN.U23481 of module XOR2XL <./SNN_SYN.sdf, line 113907>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) Y) of instance TESTBED.I_SNN.U23481 of module XOR2XL <./SNN_SYN.sdf, line 113910>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) Y) of instance TESTBED.I_SNN.U23481 of module XOR2XL <./SNN_SYN.sdf, line 113911>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) Y) of instance TESTBED.I_SNN.U23469 of module XOR2XL <./SNN_SYN.sdf, line 114046>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) Y) of instance TESTBED.I_SNN.U23469 of module XOR2XL <./SNN_SYN.sdf, line 114047>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) Y) of instance TESTBED.I_SNN.U23469 of module XOR2XL <./SNN_SYN.sdf, line 114050>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) Y) of instance TESTBED.I_SNN.U23469 of module XOR2XL <./SNN_SYN.sdf, line 114051>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U23415 of module ADDHXL <./SNN_SYN.sdf, line 114660>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U23415 of module ADDHXL <./SNN_SYN.sdf, line 114661>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U23415 of module ADDHXL <./SNN_SYN.sdf, line 114664>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U23415 of module ADDHXL <./SNN_SYN.sdf, line 114665>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U23403 of module ADDHXL <./SNN_SYN.sdf, line 114805>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U23403 of module ADDHXL <./SNN_SYN.sdf, line 114806>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U23403 of module ADDHXL <./SNN_SYN.sdf, line 114809>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U23403 of module ADDHXL <./SNN_SYN.sdf, line 114810>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U23369 of module ADDFX2 <./SNN_SYN.sdf, line 115204>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U23369 of module ADDFX2 <./SNN_SYN.sdf, line 115205>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U23369 of module ADDFX2 <./SNN_SYN.sdf, line 115210>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U23369 of module ADDFX2 <./SNN_SYN.sdf, line 115211>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U23369 of module ADDFX2 <./SNN_SYN.sdf, line 115214>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U23369 of module ADDFX2 <./SNN_SYN.sdf, line 115215>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U23291 of module ADDFX2 <./SNN_SYN.sdf, line 116103>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U23291 of module ADDFX2 <./SNN_SYN.sdf, line 116104>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U23291 of module ADDFX2 <./SNN_SYN.sdf, line 116109>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U23291 of module ADDFX2 <./SNN_SYN.sdf, line 116110>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U23291 of module ADDFX2 <./SNN_SYN.sdf, line 116113>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U23291 of module ADDFX2 <./SNN_SYN.sdf, line 116114>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U23265 of module ADDHXL <./SNN_SYN.sdf, line 116412>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U23265 of module ADDHXL <./SNN_SYN.sdf, line 116413>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U23265 of module ADDHXL <./SNN_SYN.sdf, line 116416>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U23265 of module ADDHXL <./SNN_SYN.sdf, line 116417>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U23244 of module ADDHXL <./SNN_SYN.sdf, line 116660>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U23244 of module ADDHXL <./SNN_SYN.sdf, line 116661>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U23244 of module ADDHXL <./SNN_SYN.sdf, line 116664>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U23244 of module ADDHXL <./SNN_SYN.sdf, line 116665>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U23078 of module ADDHXL <./SNN_SYN.sdf, line 118522>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U23078 of module ADDHXL <./SNN_SYN.sdf, line 118523>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U23078 of module ADDHXL <./SNN_SYN.sdf, line 118526>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U23078 of module ADDHXL <./SNN_SYN.sdf, line 118527>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U23068 of module ADDHXL <./SNN_SYN.sdf, line 118646>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U23068 of module ADDHXL <./SNN_SYN.sdf, line 118647>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U23068 of module ADDHXL <./SNN_SYN.sdf, line 118650>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U23068 of module ADDHXL <./SNN_SYN.sdf, line 118651>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U22968 of module ADDFX1 <./SNN_SYN.sdf, line 119773>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U22968 of module ADDFX1 <./SNN_SYN.sdf, line 119774>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U22968 of module ADDFX1 <./SNN_SYN.sdf, line 119779>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U22968 of module ADDFX1 <./SNN_SYN.sdf, line 119780>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U22968 of module ADDFX1 <./SNN_SYN.sdf, line 119783>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U22968 of module ADDFX1 <./SNN_SYN.sdf, line 119784>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U22958 of module ADDFX1 <./SNN_SYN.sdf, line 119910>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U22958 of module ADDFX1 <./SNN_SYN.sdf, line 119911>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U22958 of module ADDFX1 <./SNN_SYN.sdf, line 119916>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U22958 of module ADDFX1 <./SNN_SYN.sdf, line 119917>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U22958 of module ADDFX1 <./SNN_SYN.sdf, line 119920>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U22958 of module ADDFX1 <./SNN_SYN.sdf, line 119921>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) Y) of instance TESTBED.I_SNN.U22925 of module XNOR2XL <./SNN_SYN.sdf, line 120297>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) Y) of instance TESTBED.I_SNN.U22925 of module XNOR2XL <./SNN_SYN.sdf, line 120298>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) Y) of instance TESTBED.I_SNN.U22925 of module XNOR2XL <./SNN_SYN.sdf, line 120301>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) Y) of instance TESTBED.I_SNN.U22925 of module XNOR2XL <./SNN_SYN.sdf, line 120302>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) Y) of instance TESTBED.I_SNN.U22915 of module XNOR2XL <./SNN_SYN.sdf, line 120416>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) Y) of instance TESTBED.I_SNN.U22915 of module XNOR2XL <./SNN_SYN.sdf, line 120417>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) Y) of instance TESTBED.I_SNN.U22915 of module XNOR2XL <./SNN_SYN.sdf, line 120420>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) Y) of instance TESTBED.I_SNN.U22915 of module XNOR2XL <./SNN_SYN.sdf, line 120421>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U22834 of module ADDFX1 <./SNN_SYN.sdf, line 121355>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U22834 of module ADDFX1 <./SNN_SYN.sdf, line 121356>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U22834 of module ADDFX1 <./SNN_SYN.sdf, line 121361>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U22834 of module ADDFX1 <./SNN_SYN.sdf, line 121362>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U22834 of module ADDFX1 <./SNN_SYN.sdf, line 121365>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U22834 of module ADDFX1 <./SNN_SYN.sdf, line 121366>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U22214 of module ADDFXL <./SNN_SYN.sdf, line 128588>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U22214 of module ADDFXL <./SNN_SYN.sdf, line 128589>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U22214 of module ADDFXL <./SNN_SYN.sdf, line 128594>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U22214 of module ADDFXL <./SNN_SYN.sdf, line 128595>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U22214 of module ADDFXL <./SNN_SYN.sdf, line 128598>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U22214 of module ADDFXL <./SNN_SYN.sdf, line 128599>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U22202 of module ADDFX1 <./SNN_SYN.sdf, line 128743>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U22202 of module ADDFX1 <./SNN_SYN.sdf, line 128744>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U22202 of module ADDFX1 <./SNN_SYN.sdf, line 128749>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U22202 of module ADDFX1 <./SNN_SYN.sdf, line 128750>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U22202 of module ADDFX1 <./SNN_SYN.sdf, line 128753>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U22202 of module ADDFX1 <./SNN_SYN.sdf, line 128754>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U22170 of module ADDFX1 <./SNN_SYN.sdf, line 129122>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U22170 of module ADDFX1 <./SNN_SYN.sdf, line 129123>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U22170 of module ADDFX1 <./SNN_SYN.sdf, line 129128>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U22170 of module ADDFX1 <./SNN_SYN.sdf, line 129129>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U22170 of module ADDFX1 <./SNN_SYN.sdf, line 129132>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U22170 of module ADDFX1 <./SNN_SYN.sdf, line 129133>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U22145 of module ADDFX1 <./SNN_SYN.sdf, line 129417>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U22145 of module ADDFX1 <./SNN_SYN.sdf, line 129418>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U22145 of module ADDFX1 <./SNN_SYN.sdf, line 129423>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U22145 of module ADDFX1 <./SNN_SYN.sdf, line 129424>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U22145 of module ADDFX1 <./SNN_SYN.sdf, line 129427>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U22145 of module ADDFX1 <./SNN_SYN.sdf, line 129428>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U22132 of module ADDFX1 <./SNN_SYN.sdf, line 129581>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U22132 of module ADDFX1 <./SNN_SYN.sdf, line 129582>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U22132 of module ADDFX1 <./SNN_SYN.sdf, line 129587>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U22132 of module ADDFX1 <./SNN_SYN.sdf, line 129588>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U22132 of module ADDFX1 <./SNN_SYN.sdf, line 129591>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U22132 of module ADDFX1 <./SNN_SYN.sdf, line 129592>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) Y) of instance TESTBED.I_SNN.U22093 of module XNOR2XL <./SNN_SYN.sdf, line 130024>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) Y) of instance TESTBED.I_SNN.U22093 of module XNOR2XL <./SNN_SYN.sdf, line 130025>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) Y) of instance TESTBED.I_SNN.U22093 of module XNOR2XL <./SNN_SYN.sdf, line 130028>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) Y) of instance TESTBED.I_SNN.U22093 of module XNOR2XL <./SNN_SYN.sdf, line 130029>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U21388 of module ADDFX1 <./SNN_SYN.sdf, line 137634>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U21388 of module ADDFX1 <./SNN_SYN.sdf, line 137635>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U21388 of module ADDFX1 <./SNN_SYN.sdf, line 137640>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U21388 of module ADDFX1 <./SNN_SYN.sdf, line 137641>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U21388 of module ADDFX1 <./SNN_SYN.sdf, line 137644>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U21388 of module ADDFX1 <./SNN_SYN.sdf, line 137645>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U21379 of module ADDFX1 <./SNN_SYN.sdf, line 137761>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U21379 of module ADDFX1 <./SNN_SYN.sdf, line 137762>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U21379 of module ADDFX1 <./SNN_SYN.sdf, line 137767>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U21379 of module ADDFX1 <./SNN_SYN.sdf, line 137768>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U21379 of module ADDFX1 <./SNN_SYN.sdf, line 137771>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U21379 of module ADDFX1 <./SNN_SYN.sdf, line 137772>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U21350 of module ADDFXL <./SNN_SYN.sdf, line 138104>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U21350 of module ADDFXL <./SNN_SYN.sdf, line 138105>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U21350 of module ADDFXL <./SNN_SYN.sdf, line 138110>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U21350 of module ADDFXL <./SNN_SYN.sdf, line 138111>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U21350 of module ADDFXL <./SNN_SYN.sdf, line 138114>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U21350 of module ADDFXL <./SNN_SYN.sdf, line 138115>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U21285 of module ADDFX1 <./SNN_SYN.sdf, line 138868>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U21285 of module ADDFX1 <./SNN_SYN.sdf, line 138869>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U21285 of module ADDFX1 <./SNN_SYN.sdf, line 138874>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U21285 of module ADDFX1 <./SNN_SYN.sdf, line 138875>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U21285 of module ADDFX1 <./SNN_SYN.sdf, line 138878>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U21285 of module ADDFX1 <./SNN_SYN.sdf, line 138879>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U21273 of module ADDFX1 <./SNN_SYN.sdf, line 139023>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U21273 of module ADDFX1 <./SNN_SYN.sdf, line 139024>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U21273 of module ADDFX1 <./SNN_SYN.sdf, line 139029>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U21273 of module ADDFX1 <./SNN_SYN.sdf, line 139030>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U21273 of module ADDFX1 <./SNN_SYN.sdf, line 139033>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U21273 of module ADDFX1 <./SNN_SYN.sdf, line 139034>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U21169 of module ADDFX1 <./SNN_SYN.sdf, line 140221>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U21169 of module ADDFX1 <./SNN_SYN.sdf, line 140222>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U21169 of module ADDFX1 <./SNN_SYN.sdf, line 140227>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U21169 of module ADDFX1 <./SNN_SYN.sdf, line 140228>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U21169 of module ADDFX1 <./SNN_SYN.sdf, line 140231>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U21169 of module ADDFX1 <./SNN_SYN.sdf, line 140232>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U21145 of module ADDFX1 <./SNN_SYN.sdf, line 140503>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U21145 of module ADDFX1 <./SNN_SYN.sdf, line 140504>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U21145 of module ADDFX1 <./SNN_SYN.sdf, line 140509>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U21145 of module ADDFX1 <./SNN_SYN.sdf, line 140510>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U21145 of module ADDFX1 <./SNN_SYN.sdf, line 140513>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U21145 of module ADDFX1 <./SNN_SYN.sdf, line 140514>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U21085 of module ADDFX1 <./SNN_SYN.sdf, line 141211>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U21085 of module ADDFX1 <./SNN_SYN.sdf, line 141212>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U21085 of module ADDFX1 <./SNN_SYN.sdf, line 141217>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U21085 of module ADDFX1 <./SNN_SYN.sdf, line 141218>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U21085 of module ADDFX1 <./SNN_SYN.sdf, line 141221>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U21085 of module ADDFX1 <./SNN_SYN.sdf, line 141222>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U21073 of module ADDFX1 <./SNN_SYN.sdf, line 141369>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U21073 of module ADDFX1 <./SNN_SYN.sdf, line 141370>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U21073 of module ADDFX1 <./SNN_SYN.sdf, line 141375>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U21073 of module ADDFX1 <./SNN_SYN.sdf, line 141376>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U21073 of module ADDFX1 <./SNN_SYN.sdf, line 141379>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U21073 of module ADDFX1 <./SNN_SYN.sdf, line 141380>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U20992 of module ADDHXL <./SNN_SYN.sdf, line 142286>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U20992 of module ADDHXL <./SNN_SYN.sdf, line 142287>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U20992 of module ADDHXL <./SNN_SYN.sdf, line 142290>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U20992 of module ADDHXL <./SNN_SYN.sdf, line 142291>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U20900 of module ADDHXL <./SNN_SYN.sdf, line 143376>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U20900 of module ADDHXL <./SNN_SYN.sdf, line 143377>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U20900 of module ADDHXL <./SNN_SYN.sdf, line 143380>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U20900 of module ADDHXL <./SNN_SYN.sdf, line 143381>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U20899 of module ADDHXL <./SNN_SYN.sdf, line 143394>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U20899 of module ADDHXL <./SNN_SYN.sdf, line 143395>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U20899 of module ADDHXL <./SNN_SYN.sdf, line 143398>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U20899 of module ADDHXL <./SNN_SYN.sdf, line 143399>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U20616 of module ADDHXL <./SNN_SYN.sdf, line 146566>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U20616 of module ADDHXL <./SNN_SYN.sdf, line 146567>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U20616 of module ADDHXL <./SNN_SYN.sdf, line 146570>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U20616 of module ADDHXL <./SNN_SYN.sdf, line 146571>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance TESTBED.I_SNN.U20558 of module ADDFX1 <./SNN_SYN.sdf, line 147229>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance TESTBED.I_SNN.U20558 of module ADDFX1 <./SNN_SYN.sdf, line 147230>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance TESTBED.I_SNN.U20558 of module ADDFX1 <./SNN_SYN.sdf, line 147235>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance TESTBED.I_SNN.U20558 of module ADDFX1 <./SNN_SYN.sdf, line 147236>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance TESTBED.I_SNN.U20558 of module ADDFX1 <./SNN_SYN.sdf, line 147239>.
+ncelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance TESTBED.I_SNN.U20558 of module ADDFX1 <./SNN_SYN.sdf, line 147240>.
+ncelab: *W,MXWARN: Reached maximum warning limit for 'SDFNEP'(1000).
+ncelab: *W,SDFNDP: Annotation resulted in a negative delay value or pulse limit to specify path or interconnect delay ((IOPATH B Y)), setting to 0 <./SNN_SYN.sdf, line 200972>.
+ncelab: *W,SDFNDP: Annotation resulted in a negative delay value or pulse limit to specify path or interconnect delay ((IOPATH B Y)), setting to 0 <./SNN_SYN.sdf, line 204391>.
+ncelab: *W,SDFNDP: Annotation resulted in a negative delay value or pulse limit to specify path or interconnect delay ((IOPATH A Y)), setting to 0 <./SNN_SYN.sdf, line 235734>.
+ncelab: *W,SDFNDP: Annotation resulted in a negative delay value or pulse limit to specify path or interconnect delay ((IOPATH A Y)), setting to 0 <./SNN_SYN.sdf, line 236429>.
+ncelab: *W,SDFNDP: Annotation resulted in a negative delay value or pulse limit to specify path or interconnect delay ((IOPATH A Y)), setting to 0 <./SNN_SYN.sdf, line 236712>.
+ncelab: *W,SDFNDP: Annotation resulted in a negative delay value or pulse limit to specify path or interconnect delay ((IOPATH A Y)), setting to 0 <./SNN_SYN.sdf, line 236866>.
+ncelab: *W,SDFNDP: Annotation resulted in a negative delay value or pulse limit to specify path or interconnect delay ((IOPATH A Y)), setting to 0 <./SNN_SYN.sdf, line 237709>.
+ncelab: *W,SDFNDP: Annotation resulted in a negative delay value or pulse limit to specify path or interconnect delay ((IOPATH A Y)), setting to 0 <./SNN_SYN.sdf, line 237895>.
+ncelab: *W,SDFNDP: Annotation resulted in a negative delay value or pulse limit to specify path or interconnect delay ((IOPATH A Y)), setting to 0 <./SNN_SYN.sdf, line 238270>.
+ncelab: *W,SDFNDP: Annotation resulted in a negative delay value or pulse limit to specify path or interconnect delay ((IOPATH A Y)), setting to 0 <./SNN_SYN.sdf, line 238310>.
+ncelab: *W,SDFNDP: Annotation resulted in a negative delay value or pulse limit to specify path or interconnect delay ((IOPATH A Y)), setting to 0 <./SNN_SYN.sdf, line 238693>.
+ncelab: *W,SDFNDP: Annotation resulted in a negative delay value or pulse limit to specify path or interconnect delay ((IOPATH A Y)), setting to 0 <./SNN_SYN.sdf, line 238765>.
+ncelab: *W,SDFNDP: Annotation resulted in a negative delay value or pulse limit to specify path or interconnect delay ((IOPATH A Y)), setting to 0 <./SNN_SYN.sdf, line 238969>.
+ncelab: *W,SDFNDP: Annotation resulted in a negative delay value or pulse limit to specify path or interconnect delay ((IOPATH A Y)), setting to 0 <./SNN_SYN.sdf, line 239148>.
+ncelab: *W,SDFNDP: Annotation resulted in a negative delay value or pulse limit to specify path or interconnect delay ((IOPATH A Y)), setting to 0 <./SNN_SYN.sdf, line 239415>.
+ncelab: *W,SDFNDP: Annotation resulted in a negative delay value or pulse limit to specify path or interconnect delay ((IOPATH A Y)), setting to 0 <./SNN_SYN.sdf, line 239720>.
+ncelab: *W,SDFNDP: Annotation resulted in a negative delay value or pulse limit to specify path or interconnect delay ((IOPATH A Y)), setting to 0 <./SNN_SYN.sdf, line 240306>.
+ncelab: *W,SDFNDP: Annotation resulted in a negative delay value or pulse limit to specify path or interconnect delay ((IOPATH B Y)), setting to 0 <./SNN_SYN.sdf, line 242252>.
+	Annotation completed with 0 Errors and 7231 Warnings
+	SDF statistics: No. of Pathdelays = 62168  Annotated = 100.00% -- No. of Tchecks = 4711  Annotated = 100.00% 
+				        Total 	   Annotated	  Percentage
+		 Path Delays	       62168	       62168	      100.00
+		      $width	        2352	        2352	      100.00
+		  $setuphold	        2359	        2359	      100.00
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.PATTERN:v <0x497227b3>
+			streams:  17, words: 94903
+		worklib.TESTBED:v <0x103c8283>
+			streams:   1, words:   357
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                     Instances  Unique
+		Modules:                 18496     123
+		UDPs:                     1391       3
+		Primitives:              37336       8
+		Timing outputs:          19357      51
+		Registers:                1207      49
+		Scalar wires:            26454       -
+		Expanded wires:             24       3
+		Always blocks:               1       1
+		Initial blocks:              6       6
+		Timing checks:            7070    2357
+		Interconnect:            52879       -
+		Delayed tcheck signals:   2359    1178
+		Simulation timescale:      1ps
+	Writing initial simulation snapshot: worklib.TESTBED:v
+Loading snapshot worklib.TESTBED:v .................... Done
+SVSEED default: 1
+ncsim> source /usr/cad/cadence/INCISIV/INCISIVE_15.20.084/tools/inca/files/ncsimrc
+ncsim> run
+[0;34mPASS PATTERN NO.   0,[m [0;32m Cycles:     3[m
+[0;34mPASS PATTERN NO.   1,[m [0;32m Cycles:     3[m
+[0;34mPASS PATTERN NO.   2,[m [0;32m Cycles:     3[m
+[0;34mPASS PATTERN NO.   3,[m [0;32m Cycles:     3[m
+[0;34mPASS PATTERN NO.   4,[m [0;32m Cycles:     3[m
+[0;34mPASS PATTERN NO.   5,[m [0;32m Cycles:     3[m
+[0;34mPASS PATTERN NO.   6,[m [0;32m Cycles:     3[m
+[0;34mPASS PATTERN NO.   7,[m [0;32m Cycles:     3[m
+[0;34mPASS PATTERN NO.   8,[m [0;32m Cycles:     3[m
+[0;34mPASS PATTERN NO.   9,[m [0;32m Cycles:     3[m
+-------------------------------------------------------------
+Congratulation!!! 
+PASS This Lab........Maybe 
+Total cycles :          30
+Total Latency :         450
+-------------------------------------------------------------
+Simulation complete via $finish(1) at time 12172500 PS + 0
+./PATTERN_CG.v:610     $finish;
+ncsim> exit
+TOOL:	irun(64)	15.20-s084: Exiting on Apr 25, 2023 at 13:08:23 CST  (total: 00:00:04)

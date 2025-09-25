@@ -1,0 +1,118 @@
+Magic 271485
+Revision Verdi_P-2019.06
+
+; Window Layout <x> <y> <width> <height> <signalwidth> <valuewidth>
+viewPort 8 31 1920 1017 255 63
+
+; File list:
+; openDirFile [-d delimiter] [-s time_offset] [-rf auto_bus_rule_file] path_name file_name
+openDirFile -d / "" "/RAID2/COURSE/iclab/iclab081/Lab08/EXERCISE_wocg/01_RTL/novas.fsdb"
+
+openDirFile -d / "" "/RAID2/COURSE/iclab/iclab081/Lab08/EXERCISE/01_RTL/SNN_CG.fsdb"
+
+; file time scale:
+; fileTimeScale ### s|ms|us|ns|ps
+
+; active file:
+activeDirFile "" "/RAID2/COURSE/iclab/iclab081/Lab08/EXERCISE/01_RTL/SNN_CG.fsdb"
+
+; signal spacing:
+signalSpacing 5
+
+; windowTimeUnit is used for zoom, cursor & marker
+; waveform viewport range
+zoom 87654.745385 140073.745385
+cursor 118500.000000
+marker 0.000000
+
+; user define markers
+; userMarker time_pos marker_name color linestyle
+; visible top row signal index
+top 0
+; marker line index
+markerPos 39
+
+; event list
+; addEvent event_name event_expression
+; curEvent event_name
+
+
+
+COMPLEX_EVENT_BEGIN
+
+
+COMPLEX_EVENT_END
+
+
+
+; toolbar current search type
+; curSTATUS search_type
+curSTATUS ByChange
+
+
+addGroup "G1"
+activeDirFile "" "/RAID2/COURSE/iclab/iclab081/Lab08/EXERCISE/01_RTL/SNN_CG.fsdb"
+addSignal -h 15 /TESTBED/I_SNN/clk
+addSignal -h 15 -holdScope rst_n
+addSignal -h 15 -holdScope in_valid
+addSignal -h 15 -holdScope curr_state[2:0]
+addSignal -h 15 -holdScope next_state[2:0]
+addSignal -h 15 -holdScope cg_en
+addSignal -h 15 -holdScope featuremap_array1[0:15]
+addSignal -h 15 -holdScope featuremap_array2[0:15]
+addGroup "G2"
+addSignal -h 15 /TESTBED/I_SNN/clk1
+addSignal -h 15 -holdScope clk1_sleep
+addSignal -h 15 -holdScope clk2
+addSignal -h 15 -holdScope clk2_sleep
+addGroup "G3"
+addSignal -h 15 /TESTBED/I_SNN/clk3
+addSignal -h 15 -holdScope clk4
+addSignal -h 15 -holdScope featuremap_2x2_1[0:3]
+addSignal -h 15 -UNSIGNED -HEX -holdScope featuremap_2x2_2[0:3]
+addSignal -h 15 -UNSIGNED -UDEC -holdScope qun_counter[3:0]
+addSignal -h 15 -UNSIGNED -UDEC -holdScope in_counter[5:0]
+addGroup "G4"
+addSignal -h 15 /TESTBED/I_SNN/clk5
+addSignal -h 15 -holdScope out_data[9:0]
+addSignal -h 15 -holdScope out_valid
+addGroup "G5"
+addSignal -h 15 /TESTBED/I_SNN/clk6
+addSignal -h 15 -holdScope clk7
+addSignal -h 15 -holdScope ker_array[0:8]
+addSignal -h 15 -holdScope weight_array[0:3]
+addGroup "G6"
+addSignal -h 15 /TESTBED/I_SNN/mult1_out[15:0]
+addSignal -h 15 -holdScope mult2_out[15:0]
+addSignal -h 15 -holdScope mult3_out[15:0]
+addSignal -h 15 -holdScope mult4_out[15:0]
+addSignal -h 15 -holdScope mult5_out[15:0]
+addSignal -h 15 -holdScope mult6_out[15:0]
+addSignal -h 15 -holdScope mult7_out[15:0]
+addSignal -h 15 -holdScope mult8_out[15:0]
+addSignal -h 15 -holdScope mult9_out[15:0]
+addGroup "G7"
+addGroup "G8"
+
+; getSignalForm Scope Hierarchy Status
+; active file of getSignalForm
+activeDirFile "" "/RAID2/COURSE/iclab/iclab081/Lab08/EXERCISE/01_RTL/SNN_CG.fsdb"
+
+GETSIGNALFORM_SCOPE_HIERARCHY_BEGIN
+getSignalForm close
+
+"/TESTBED"
+"/TESTBED/I_SNN"
+
+SCOPE_LIST_BEGIN
+"/TESTBED"
+"/TESTBED/I_PATTERN"
+"/TESTBED/I_SNN"
+SCOPE_LIST_END
+
+GETSIGNALFORM_SCOPE_HIERARCHY_END
+
+
+activeDirFile "" "/RAID2/COURSE/iclab/iclab081/Lab08/EXERCISE/01_RTL/SNN_CG.fsdb"
+
+

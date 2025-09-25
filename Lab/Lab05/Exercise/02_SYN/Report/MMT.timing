@@ -1,0 +1,84 @@
+Information: Updating design information... (UID-85)
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : MMT
+Version: R-2020.09
+Date   : Sat Mar 25 21:16:22 2023
+****************************************
+
+Operating Conditions: slow   Library: slow
+Wire Load Model Mode: top
+
+  Startpoint: my_SRAM (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: w_data_reg[116]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  my_SRAM/CLK (my_SRAM)                                   0.00       0.00 r
+  my_SRAM/Q[66] (my_SRAM)                                 2.40       2.40 r
+  U1265/Y (INVX2)                                         0.07       2.48 f
+  U2533/Y (AOI2BB2X4)                                     0.20       2.67 f
+  U1237/Y (OAI221X1)                                      0.15       2.82 r
+  U1359/Y (NAND4BBX4)                                     0.26       3.08 r
+  mult_188/a[2] (MMT_DW_mult_tc_17)                       0.00       3.08 r
+  mult_188/U777/Y (NAND2X1)                               0.15       3.24 f
+  mult_188/U838/Y (NAND2X4)                               0.15       3.38 r
+  mult_188/U527/Y (NAND2X4)                               0.10       3.48 f
+  mult_188/U764/Y (BUFX12)                                0.18       3.66 f
+  mult_188/U678/Y (OAI22X2)                               0.16       3.82 r
+  mult_188/U1047/CO (ADDFHX4)                             0.52       4.34 r
+  mult_188/U758/S (ADDFHX4)                               0.39       4.73 f
+  mult_188/U711/Y (NOR2X4)                                0.14       4.87 r
+  mult_188/U140/Y (OAI21X4)                               0.10       4.98 f
+  mult_188/U1077/Y (AOI21X4)                              0.16       5.13 r
+  mult_188/U888/Y (OAI21X2)                               0.10       5.23 f
+  mult_188/U596/Y (INVX3)                                 0.08       5.31 r
+  mult_188/U729/Y (OAI2BB1X4)                             0.09       5.40 f
+  mult_188/U708/Y (INVX8)                                 0.08       5.48 r
+  mult_188/U28/Y (OAI21X4)                                0.08       5.56 f
+  mult_188/U26/Y (INVX4)                                  0.09       5.64 r
+  mult_188/product[27] (MMT_DW_mult_tc_17)                0.00       5.64 r
+  add_186/A[27] (MMT_DW01_add_21)                         0.00       5.64 r
+  add_186/U2398/Y (INVX4)                                 0.07       5.71 f
+  add_186/U2504/Y (CLKINVX8)                              0.07       5.78 r
+  add_186/U2300/Y (INVX8)                                 0.06       5.83 f
+  add_186/U2194/Y (INVX3)                                 0.11       5.95 r
+  add_186/U2572/Y (NAND2X1)                               0.12       6.07 f
+  add_186/U2125/Y (OAI21X2)                               0.19       6.26 r
+  add_186/U1976/Y (AOI21X2)                               0.12       6.38 f
+  add_186/U1983/Y (OAI21X2)                               0.20       6.59 r
+  add_186/U2490/Y (AOI21X4)                               0.09       6.68 f
+  add_186/U3353/Y (OAI21X2)                               0.16       6.84 r
+  add_186/U3345/Y (AOI21X2)                               0.10       6.94 f
+  add_186/U1751/Y (BUFX12)                                0.26       7.20 f
+  add_186/U2814/Y (OAI21XL)                               0.24       7.45 r
+  add_186/U1934/Y (INVX1)                                 0.07       7.52 f
+  add_186/U1932/Y (NAND2X1)                               0.09       7.60 r
+  add_186/U1933/Y (NAND2X1)                               0.07       7.67 f
+  add_186/SUM[116] (MMT_DW01_add_21)                      0.00       7.67 f
+  U1843/Y (OAI2BB1X2)                                     0.17       7.84 f
+  w_data_reg[116]/D (DFFXL)                               0.00       7.84 f
+  data arrival time                                                  7.84
+
+  clock clk (rise edge)                                   8.00       8.00
+  clock network delay (ideal)                             0.00       8.00
+  w_data_reg[116]/CK (DFFXL)                              0.00       8.00 r
+  library setup time                                     -0.16       7.84
+  data required time                                                 7.84
+  --------------------------------------------------------------------------
+  data required time                                                 7.84
+  data arrival time                                                 -7.84
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+1

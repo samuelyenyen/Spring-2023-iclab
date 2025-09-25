@@ -1,0 +1,40 @@
+ 
+****************************************
+check_design summary:
+Version:     R-2020.09
+Date:        Mon Apr  3 20:22:18 2023
+****************************************
+
+                   Name                                            Total
+--------------------------------------------------------------------------------
+Cells                                                              26
+    Cells do not drive (LINT-1)                                    26
+--------------------------------------------------------------------------------
+
+Warning: In design 'EC_TOP', cell 'C406' does not drive any nets. (LINT-1)
+Warning: In design 'EC_TOP', cell 'C410' does not drive any nets. (LINT-1)
+Warning: In design 'EC_TOP', cell 'B_10' does not drive any nets. (LINT-1)
+Warning: In design 'EC_TOP', cell 'C419' does not drive any nets. (LINT-1)
+Warning: In design 'EC_TOP', cell 'B_12' does not drive any nets. (LINT-1)
+Warning: In design 'EC_TOP', cell 'C437' does not drive any nets. (LINT-1)
+Warning: In design 'EC_TOP', cell 'C438' does not drive any nets. (LINT-1)
+Warning: In design 'INV_IP_IP_WIDTH6', cell 'B_21' does not drive any nets. (LINT-1)
+Warning: In design 'INV_IP_IP_WIDTH6', cell 'B_22' does not drive any nets. (LINT-1)
+Warning: In design 'INV_IP_IP_WIDTH6', cell 'B_23' does not drive any nets. (LINT-1)
+Warning: In design 'INV_IP_IP_WIDTH6', cell 'B_24' does not drive any nets. (LINT-1)
+Warning: In design 'INV_IP_IP_WIDTH6', cell 'B_25' does not drive any nets. (LINT-1)
+Warning: In design 'INV_IP_IP_WIDTH6', cell 'B_26' does not drive any nets. (LINT-1)
+Warning: In design 'INV_IP_IP_WIDTH6', cell 'B_27' does not drive any nets. (LINT-1)
+Warning: In design 'INV_IP_IP_WIDTH6', cell 'B_28' does not drive any nets. (LINT-1)
+Warning: In design 'INV_IP_IP_WIDTH6', cell 'B_29' does not drive any nets. (LINT-1)
+Warning: In design 'INV_IP_IP_WIDTH6', cell 'C559' does not drive any nets. (LINT-1)
+Warning: In design 'INV_IP_IP_WIDTH6', cell 'C619' does not drive any nets. (LINT-1)
+Warning: In design 'INV_IP_IP_WIDTH6', cell 'C620' does not drive any nets. (LINT-1)
+Warning: In design 'INV_IP_IP_WIDTH6', cell 'C621' does not drive any nets. (LINT-1)
+Warning: In design 'INV_IP_IP_WIDTH6', cell 'C622' does not drive any nets. (LINT-1)
+Warning: In design 'INV_IP_IP_WIDTH6', cell 'C623' does not drive any nets. (LINT-1)
+Warning: In design 'INV_IP_IP_WIDTH6', cell 'C624' does not drive any nets. (LINT-1)
+Warning: In design 'INV_IP_IP_WIDTH6', cell 'C625' does not drive any nets. (LINT-1)
+Warning: In design 'INV_IP_IP_WIDTH6', cell 'C626' does not drive any nets. (LINT-1)
+Warning: In design 'INV_IP_IP_WIDTH6', cell 'C627' does not drive any nets. (LINT-1)
+1

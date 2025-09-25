@@ -1,0 +1,2560 @@
+======================================================
+[ Dram Id ] :   0/@00000
+[ Shop Info ]           | [ User Info ]
+[ 000010000 ]           | [ 000010004 ]
+[ Large  ] :         43 | [ Money ]     :   579
+[ Medium ] :         11 | < Shopping History >
+[ Small  ] :         23 | < Item Id   > :      Large >
+[ Level  ] :   Platinum | < Item num  > :          9 >
+[ Exp    ] :          0 | < Seller Id > :        100 >
+======================================================
+======================================================
+[ Dram Id ] :   1/@00001
+[ Shop Info ]           | [ User Info ]
+[ 000010008 ]           | [ 00001000c ]
+[ Large  ] :         11 | [ Money ]     :  1601
+[ Medium ] :          7 | < Shopping History >
+[ Small  ] :         47 | < Item Id   > :      Small >
+[ Level  ] :     Copper | < Item num  > :         12 >
+[ Exp    ] :        428 | < Seller Id > :         76 >
+======================================================
+======================================================
+[ Dram Id ] :   2/@00002
+[ Shop Info ]           | [ User Info ]
+[ 000010010 ]           | [ 000010014 ]
+[ Large  ] :          3 | [ Money ]     :   811
+[ Medium ] :         45 | < Shopping History >
+[ Small  ] :         44 | < Item Id   > :     Medium >
+[ Level  ] :     Silver | < Item num  > :          7 >
+[ Exp    ] :       1943 | < Seller Id > :         59 >
+======================================================
+======================================================
+[ Dram Id ] :   3/@00003
+[ Shop Info ]           | [ User Info ]
+[ 000010018 ]           | [ 00001001c ]
+[ Large  ] :          4 | [ Money ]     :  8291
+[ Medium ] :         32 | < Shopping History >
+[ Small  ] :         47 | < Item Id   > :      Small >
+[ Level  ] :     Copper | < Item num  > :          8 >
+[ Exp    ] :        523 | < Seller Id > :        154 >
+======================================================
+======================================================
+[ Dram Id ] :   4/@00004
+[ Shop Info ]           | [ User Info ]
+[ 000010020 ]           | [ 000010024 ]
+[ Large  ] :         30 | [ Money ]     :  3785
+[ Medium ] :         25 | < Shopping History >
+[ Small  ] :         37 | < Item Id   > :     Medium >
+[ Level  ] :       Gold | < Item num  > :          8 >
+[ Exp    ] :       3890 | < Seller Id > :         18 >
+======================================================
+======================================================
+[ Dram Id ] :   5/@00005
+[ Shop Info ]           | [ User Info ]
+[ 000010028 ]           | [ 00001002c ]
+[ Large  ] :         26 | [ Money ]     :  3968
+[ Medium ] :         24 | < Shopping History >
+[ Small  ] :         40 | < Item Id   > :      Small >
+[ Level  ] :     Silver | < Item num  > :         11 >
+[ Exp    ] :       1092 | < Seller Id > :        198 >
+======================================================
+======================================================
+[ Dram Id ] :   6/@00006
+[ Shop Info ]           | [ User Info ]
+[ 000010030 ]           | [ 000010034 ]
+[ Large  ] :          1 | [ Money ]     :  4391
+[ Medium ] :         28 | < Shopping History >
+[ Small  ] :         20 | < Item Id   > :      Small >
+[ Level  ] :     Silver | < Item num  > :          6 >
+[ Exp    ] :       2198 | < Seller Id > :         21 >
+======================================================
+======================================================
+[ Dram Id ] :   7/@00007
+[ Shop Info ]           | [ User Info ]
+[ 000010038 ]           | [ 00001003c ]
+[ Large  ] :         39 | [ Money ]     :  4795
+[ Medium ] :         20 | < Shopping History >
+[ Small  ] :         26 | < Item Id   > :     Medium >
+[ Level  ] :       Gold | < Item num  > :         10 >
+[ Exp    ] :       3012 | < Seller Id > :        177 >
+======================================================
+======================================================
+[ Dram Id ] :   8/@00008
+[ Shop Info ]           | [ User Info ]
+[ 000010040 ]           | [ 000010044 ]
+[ Large  ] :         19 | [ Money ]     :  5709
+[ Medium ] :         42 | < Shopping History >
+[ Small  ] :         45 | < Item Id   > :     Medium >
+[ Level  ] :     Silver | < Item num  > :         13 >
+[ Exp    ] :        723 | < Seller Id > :        194 >
+======================================================
+======================================================
+[ Dram Id ] :   9/@00009
+[ Shop Info ]           | [ User Info ]
+[ 000010048 ]           | [ 00001004c ]
+[ Large  ] :         34 | [ Money ]     :  9469
+[ Medium ] :         40 | < Shopping History >
+[ Small  ] :         30 | < Item Id   > :      Large >
+[ Level  ] :   Platinum | < Item num  > :          7 >
+[ Exp    ] :          0 | < Seller Id > :         16 >
+======================================================
+======================================================
+[ Dram Id ] :  10/@0000a
+[ Shop Info ]           | [ User Info ]
+[ 000010050 ]           | [ 000010054 ]
+[ Large  ] :         29 | [ Money ]     :  2838
+[ Medium ] :         28 | < Shopping History >
+[ Small  ] :          4 | < Item Id   > :      Small >
+[ Level  ] :     Silver | < Item num  > :          9 >
+[ Exp    ] :       2265 | < Seller Id > :        218 >
+======================================================
+======================================================
+[ Dram Id ] :  11/@0000b
+[ Shop Info ]           | [ User Info ]
+[ 000010058 ]           | [ 00001005c ]
+[ Large  ] :         50 | [ Money ]     :  1045
+[ Medium ] :         30 | < Shopping History >
+[ Small  ] :         48 | < Item Id   > :      Large >
+[ Level  ] :   Platinum | < Item num  > :         13 >
+[ Exp    ] :          0 | < Seller Id > :         34 >
+======================================================
+======================================================
+[ Dram Id ] :  12/@0000c
+[ Shop Info ]           | [ User Info ]
+[ 000010060 ]           | [ 000010064 ]
+[ Large  ] :         19 | [ Money ]     :   396
+[ Medium ] :         36 | < Shopping History >
+[ Small  ] :         41 | < Item Id   > :      Large >
+[ Level  ] :     Silver | < Item num  > :          1 >
+[ Exp    ] :       1974 | < Seller Id > :        111 >
+======================================================
+======================================================
+[ Dram Id ] :  13/@0000d
+[ Shop Info ]           | [ User Info ]
+[ 000010068 ]           | [ 00001006c ]
+[ Large  ] :         31 | [ Money ]     :   609
+[ Medium ] :         38 | < Shopping History >
+[ Small  ] :         27 | < Item Id   > :      Large >
+[ Level  ] :       Gold | < Item num  > :          4 >
+[ Exp    ] :        549 | < Seller Id > :        224 >
+======================================================
+======================================================
+[ Dram Id ] :  14/@0000e
+[ Shop Info ]           | [ User Info ]
+[ 000010070 ]           | [ 000010074 ]
+[ Large  ] :          7 | [ Money ]     :  2344
+[ Medium ] :         46 | < Shopping History >
+[ Small  ] :         11 | < Item Id   > :      Large >
+[ Level  ] :       Gold | < Item num  > :          4 >
+[ Exp    ] :        517 | < Seller Id > :         20 >
+======================================================
+======================================================
+[ Dram Id ] :  15/@0000f
+[ Shop Info ]           | [ User Info ]
+[ 000010078 ]           | [ 00001007c ]
+[ Large  ] :         13 | [ Money ]     :  7492
+[ Medium ] :         15 | < Shopping History >
+[ Small  ] :         19 | < Item Id   > :      Small >
+[ Level  ] :     Silver | < Item num  > :         10 >
+[ Exp    ] :        261 | < Seller Id > :         96 >
+======================================================
+======================================================
+[ Dram Id ] :  16/@00010
+[ Shop Info ]           | [ User Info ]
+[ 000010080 ]           | [ 000010084 ]
+[ Large  ] :         32 | [ Money ]     :   414
+[ Medium ] :         23 | < Shopping History >
+[ Small  ] :         47 | < Item Id   > :     Medium >
+[ Level  ] :   Platinum | < Item num  > :          4 >
+[ Exp    ] :          0 | < Seller Id > :         64 >
+======================================================
+======================================================
+[ Dram Id ] :  17/@00011
+[ Shop Info ]           | [ User Info ]
+[ 000010088 ]           | [ 00001008c ]
+[ Large  ] :         41 | [ Money ]     :  8930
+[ Medium ] :         40 | < Shopping History >
+[ Small  ] :         31 | < Item Id   > :     Medium >
+[ Level  ] :     Silver | < Item num  > :         12 >
+[ Exp    ] :       1121 | < Seller Id > :        153 >
+======================================================
+======================================================
+[ Dram Id ] :  18/@00012
+[ Shop Info ]           | [ User Info ]
+[ 000010090 ]           | [ 000010094 ]
+[ Large  ] :         11 | [ Money ]     :  2942
+[ Medium ] :         12 | < Shopping History >
+[ Small  ] :         21 | < Item Id   > :      Small >
+[ Level  ] :     Silver | < Item num  > :          5 >
+[ Exp    ] :        356 | < Seller Id > :         99 >
+======================================================
+======================================================
+[ Dram Id ] :  19/@00013
+[ Shop Info ]           | [ User Info ]
+[ 000010098 ]           | [ 00001009c ]
+[ Large  ] :         29 | [ Money ]     :  3798
+[ Medium ] :         37 | < Shopping History >
+[ Small  ] :         36 | < Item Id   > :      Small >
+[ Level  ] :       Gold | < Item num  > :          8 >
+[ Exp    ] :        660 | < Seller Id > :        132 >
+======================================================
+======================================================
+[ Dram Id ] :  20/@00014
+[ Shop Info ]           | [ User Info ]
+[ 0000100a0 ]           | [ 0000100a4 ]
+[ Large  ] :         39 | [ Money ]     :   611
+[ Medium ] :         49 | < Shopping History >
+[ Small  ] :         35 | < Item Id   > :      Small >
+[ Level  ] :     Copper | < Item num  > :          1 >
+[ Exp    ] :        192 | < Seller Id > :        178 >
+======================================================
+======================================================
+[ Dram Id ] :  21/@00015
+[ Shop Info ]           | [ User Info ]
+[ 0000100a8 ]           | [ 0000100ac ]
+[ Large  ] :         14 | [ Money ]     :  5329
+[ Medium ] :         15 | < Shopping History >
+[ Small  ] :         39 | < Item Id   > :     Medium >
+[ Level  ] :     Copper | < Item num  > :          7 >
+[ Exp    ] :        561 | < Seller Id > :        189 >
+======================================================
+======================================================
+[ Dram Id ] :  22/@00016
+[ Shop Info ]           | [ User Info ]
+[ 0000100b0 ]           | [ 0000100b4 ]
+[ Large  ] :         36 | [ Money ]     :  1255
+[ Medium ] :          1 | < Shopping History >
+[ Small  ] :         30 | < Item Id   > :      Large >
+[ Level  ] :   Platinum | < Item num  > :          6 >
+[ Exp    ] :          0 | < Seller Id > :         34 >
+======================================================
+======================================================
+[ Dram Id ] :  23/@00017
+[ Shop Info ]           | [ User Info ]
+[ 0000100b8 ]           | [ 0000100bc ]
+[ Large  ] :          7 | [ Money ]     :  2370
+[ Medium ] :         28 | < Shopping History >
+[ Small  ] :          9 | < Item Id   > :      Small >
+[ Level  ] :   Platinum | < Item num  > :          4 >
+[ Exp    ] :          0 | < Seller Id > :          2 >
+======================================================
+======================================================
+[ Dram Id ] :  24/@00018
+[ Shop Info ]           | [ User Info ]
+[ 0000100c0 ]           | [ 0000100c4 ]
+[ Large  ] :         19 | [ Money ]     :  7928
+[ Medium ] :         48 | < Shopping History >
+[ Small  ] :         27 | < Item Id   > :      Small >
+[ Level  ] :     Copper | < Item num  > :         11 >
+[ Exp    ] :        544 | < Seller Id > :         47 >
+======================================================
+======================================================
+[ Dram Id ] :  25/@00019
+[ Shop Info ]           | [ User Info ]
+[ 0000100c8 ]           | [ 0000100cc ]
+[ Large  ] :         27 | [ Money ]     :  6318
+[ Medium ] :         25 | < Shopping History >
+[ Small  ] :         39 | < Item Id   > :      Small >
+[ Level  ] :     Silver | < Item num  > :          9 >
+[ Exp    ] :       1483 | < Seller Id > :         92 >
+======================================================
+======================================================
+[ Dram Id ] :  26/@0001a
+[ Shop Info ]           | [ User Info ]
+[ 0000100d0 ]           | [ 0000100d4 ]
+[ Large  ] :         38 | [ Money ]     :  4886
+[ Medium ] :         15 | < Shopping History >
+[ Small  ] :         50 | < Item Id   > :      Small >
+[ Level  ] :     Silver | < Item num  > :         12 >
+[ Exp    ] :        105 | < Seller Id > :         20 >
+======================================================
+======================================================
+[ Dram Id ] :  27/@0001b
+[ Shop Info ]           | [ User Info ]
+[ 0000100d8 ]           | [ 0000100dc ]
+[ Large  ] :          6 | [ Money ]     :  3494
+[ Medium ] :         43 | < Shopping History >
+[ Small  ] :          4 | < Item Id   > :      Large >
+[ Level  ] :   Platinum | < Item num  > :         11 >
+[ Exp    ] :          0 | < Seller Id > :         10 >
+======================================================
+======================================================
+[ Dram Id ] :  28/@0001c
+[ Shop Info ]           | [ User Info ]
+[ 0000100e0 ]           | [ 0000100e4 ]
+[ Large  ] :         43 | [ Money ]     :  8322
+[ Medium ] :         30 | < Shopping History >
+[ Small  ] :         27 | < Item Id   > :     Medium >
+[ Level  ] :     Copper | < Item num  > :          5 >
+[ Exp    ] :        689 | < Seller Id > :         22 >
+======================================================
+======================================================
+[ Dram Id ] :  29/@0001d
+[ Shop Info ]           | [ User Info ]
+[ 0000100e8 ]           | [ 0000100ec ]
+[ Large  ] :         24 | [ Money ]     :  7694
+[ Medium ] :         11 | < Shopping History >
+[ Small  ] :         33 | < Item Id   > :     Medium >
+[ Level  ] :     Silver | < Item num  > :         11 >
+[ Exp    ] :       1907 | < Seller Id > :        200 >
+======================================================
+======================================================
+[ Dram Id ] :  30/@0001e
+[ Shop Info ]           | [ User Info ]
+[ 0000100f0 ]           | [ 0000100f4 ]
+[ Large  ] :         41 | [ Money ]     :  2602
+[ Medium ] :         31 | < Shopping History >
+[ Small  ] :         12 | < Item Id   > :      Large >
+[ Level  ] :     Copper | < Item num  > :          2 >
+[ Exp    ] :        243 | < Seller Id > :        232 >
+======================================================
+======================================================
+[ Dram Id ] :  31/@0001f
+[ Shop Info ]           | [ User Info ]
+[ 0000100f8 ]           | [ 0000100fc ]
+[ Large  ] :         11 | [ Money ]     :  4025
+[ Medium ] :         50 | < Shopping History >
+[ Small  ] :          8 | < Item Id   > :      Large >
+[ Level  ] :       Gold | < Item num  > :         11 >
+[ Exp    ] :       3055 | < Seller Id > :        121 >
+======================================================
+======================================================
+[ Dram Id ] :  32/@00020
+[ Shop Info ]           | [ User Info ]
+[ 000010100 ]           | [ 000010104 ]
+[ Large  ] :         17 | [ Money ]     :  6804
+[ Medium ] :         34 | < Shopping History >
+[ Small  ] :         38 | < Item Id   > :      Large >
+[ Level  ] :       Gold | < Item num  > :          2 >
+[ Exp    ] :       2934 | < Seller Id > :        179 >
+======================================================
+======================================================
+[ Dram Id ] :  33/@00021
+[ Shop Info ]           | [ User Info ]
+[ 000010108 ]           | [ 00001010c ]
+[ Large  ] :         21 | [ Money ]     :  6897
+[ Medium ] :         16 | < Shopping History >
+[ Small  ] :         38 | < Item Id   > :      Large >
+[ Level  ] :   Platinum | < Item num  > :          9 >
+[ Exp    ] :          0 | < Seller Id > :        152 >
+======================================================
+======================================================
+[ Dram Id ] :  34/@00022
+[ Shop Info ]           | [ User Info ]
+[ 000010110 ]           | [ 000010114 ]
+[ Large  ] :         20 | [ Money ]     :  4317
+[ Medium ] :         24 | < Shopping History >
+[ Small  ] :         23 | < Item Id   > :     Medium >
+[ Level  ] :   Platinum | < Item num  > :         11 >
+[ Exp    ] :          0 | < Seller Id > :        126 >
+======================================================
+======================================================
+[ Dram Id ] :  35/@00023
+[ Shop Info ]           | [ User Info ]
+[ 000010118 ]           | [ 00001011c ]
+[ Large  ] :         26 | [ Money ]     :   915
+[ Medium ] :          4 | < Shopping History >
+[ Small  ] :         48 | < Item Id   > :      Large >
+[ Level  ] :     Silver | < Item num  > :         11 >
+[ Exp    ] :       2320 | < Seller Id > :         87 >
+======================================================
+======================================================
+[ Dram Id ] :  36/@00024
+[ Shop Info ]           | [ User Info ]
+[ 000010120 ]           | [ 000010124 ]
+[ Large  ] :         50 | [ Money ]     :  9308
+[ Medium ] :          8 | < Shopping History >
+[ Small  ] :          3 | < Item Id   > :     Medium >
+[ Level  ] :   Platinum | < Item num  > :          8 >
+[ Exp    ] :          0 | < Seller Id > :        173 >
+======================================================
+======================================================
+[ Dram Id ] :  37/@00025
+[ Shop Info ]           | [ User Info ]
+[ 000010128 ]           | [ 00001012c ]
+[ Large  ] :         17 | [ Money ]     :  1341
+[ Medium ] :          3 | < Shopping History >
+[ Small  ] :         30 | < Item Id   > :      Large >
+[ Level  ] :     Copper | < Item num  > :          8 >
+[ Exp    ] :        579 | < Seller Id > :         53 >
+======================================================
+======================================================
+[ Dram Id ] :  38/@00026
+[ Shop Info ]           | [ User Info ]
+[ 000010130 ]           | [ 000010134 ]
+[ Large  ] :         44 | [ Money ]     :  9915
+[ Medium ] :         34 | < Shopping History >
+[ Small  ] :          2 | < Item Id   > :      Small >
+[ Level  ] :     Silver | < Item num  > :         12 >
+[ Exp    ] :        379 | < Seller Id > :        232 >
+======================================================
+======================================================
+[ Dram Id ] :  39/@00027
+[ Shop Info ]           | [ User Info ]
+[ 000010138 ]           | [ 00001013c ]
+[ Large  ] :          5 | [ Money ]     :  5796
+[ Medium ] :         37 | < Shopping History >
+[ Small  ] :         29 | < Item Id   > :      Small >
+[ Level  ] :     Copper | < Item num  > :          2 >
+[ Exp    ] :        333 | < Seller Id > :        246 >
+======================================================
+======================================================
+[ Dram Id ] :  40/@00028
+[ Shop Info ]           | [ User Info ]
+[ 000010140 ]           | [ 000010144 ]
+[ Large  ] :         10 | [ Money ]     :  7344
+[ Medium ] :         24 | < Shopping History >
+[ Small  ] :          7 | < Item Id   > :      Large >
+[ Level  ] :     Silver | < Item num  > :          8 >
+[ Exp    ] :        896 | < Seller Id > :         84 >
+======================================================
+======================================================
+[ Dram Id ] :  41/@00029
+[ Shop Info ]           | [ User Info ]
+[ 000010148 ]           | [ 00001014c ]
+[ Large  ] :         34 | [ Money ]     :  9135
+[ Medium ] :         10 | < Shopping History >
+[ Small  ] :          4 | < Item Id   > :      Large >
+[ Level  ] :       Gold | < Item num  > :          4 >
+[ Exp    ] :       3645 | < Seller Id > :        197 >
+======================================================
+======================================================
+[ Dram Id ] :  42/@0002a
+[ Shop Info ]           | [ User Info ]
+[ 000010150 ]           | [ 000010154 ]
+[ Large  ] :          3 | [ Money ]     :  6079
+[ Medium ] :         39 | < Shopping History >
+[ Small  ] :         12 | < Item Id   > :      Small >
+[ Level  ] :     Silver | < Item num  > :          1 >
+[ Exp    ] :        386 | < Seller Id > :          2 >
+======================================================
+======================================================
+[ Dram Id ] :  43/@0002b
+[ Shop Info ]           | [ User Info ]
+[ 000010158 ]           | [ 00001015c ]
+[ Large  ] :         26 | [ Money ]     :  8374
+[ Medium ] :         48 | < Shopping History >
+[ Small  ] :         34 | < Item Id   > :     Medium >
+[ Level  ] :   Platinum | < Item num  > :          5 >
+[ Exp    ] :          0 | < Seller Id > :        121 >
+======================================================
+======================================================
+[ Dram Id ] :  44/@0002c
+[ Shop Info ]           | [ User Info ]
+[ 000010160 ]           | [ 000010164 ]
+[ Large  ] :         21 | [ Money ]     :  9511
+[ Medium ] :         24 | < Shopping History >
+[ Small  ] :         22 | < Item Id   > :      Small >
+[ Level  ] :     Silver | < Item num  > :          4 >
+[ Exp    ] :       2242 | < Seller Id > :         52 >
+======================================================
+======================================================
+[ Dram Id ] :  45/@0002d
+[ Shop Info ]           | [ User Info ]
+[ 000010168 ]           | [ 00001016c ]
+[ Large  ] :         48 | [ Money ]     :  5786
+[ Medium ] :          7 | < Shopping History >
+[ Small  ] :         21 | < Item Id   > :     Medium >
+[ Level  ] :       Gold | < Item num  > :          8 >
+[ Exp    ] :       3240 | < Seller Id > :        140 >
+======================================================
+======================================================
+[ Dram Id ] :  46/@0002e
+[ Shop Info ]           | [ User Info ]
+[ 000010170 ]           | [ 000010174 ]
+[ Large  ] :         37 | [ Money ]     :  1910
+[ Medium ] :         10 | < Shopping History >
+[ Small  ] :         26 | < Item Id   > :      Small >
+[ Level  ] :     Silver | < Item num  > :         13 >
+[ Exp    ] :        605 | < Seller Id > :         55 >
+======================================================
+======================================================
+[ Dram Id ] :  47/@0002f
+[ Shop Info ]           | [ User Info ]
+[ 000010178 ]           | [ 00001017c ]
+[ Large  ] :         18 | [ Money ]     :   829
+[ Medium ] :         46 | < Shopping History >
+[ Small  ] :         17 | < Item Id   > :     Medium >
+[ Level  ] :     Copper | < Item num  > :         10 >
+[ Exp    ] :        610 | < Seller Id > :        122 >
+======================================================
+======================================================
+[ Dram Id ] :  48/@00030
+[ Shop Info ]           | [ User Info ]
+[ 000010180 ]           | [ 000010184 ]
+[ Large  ] :          3 | [ Money ]     :  2394
+[ Medium ] :          8 | < Shopping History >
+[ Small  ] :          8 | < Item Id   > :     Medium >
+[ Level  ] :     Silver | < Item num  > :          9 >
+[ Exp    ] :        526 | < Seller Id > :        128 >
+======================================================
+======================================================
+[ Dram Id ] :  49/@00031
+[ Shop Info ]           | [ User Info ]
+[ 000010188 ]           | [ 00001018c ]
+[ Large  ] :         30 | [ Money ]     :  4838
+[ Medium ] :         49 | < Shopping History >
+[ Small  ] :         29 | < Item Id   > :     Medium >
+[ Level  ] :   Platinum | < Item num  > :         10 >
+[ Exp    ] :          0 | < Seller Id > :        212 >
+======================================================
+======================================================
+[ Dram Id ] :  50/@00032
+[ Shop Info ]           | [ User Info ]
+[ 000010190 ]           | [ 000010194 ]
+[ Large  ] :         10 | [ Money ]     :  2638
+[ Medium ] :         30 | < Shopping History >
+[ Small  ] :         32 | < Item Id   > :     Medium >
+[ Level  ] :     Copper | < Item num  > :         13 >
+[ Exp    ] :        353 | < Seller Id > :        189 >
+======================================================
+======================================================
+[ Dram Id ] :  51/@00033
+[ Shop Info ]           | [ User Info ]
+[ 000010198 ]           | [ 00001019c ]
+[ Large  ] :         11 | [ Money ]     :  9793
+[ Medium ] :         35 | < Shopping History >
+[ Small  ] :         38 | < Item Id   > :      Small >
+[ Level  ] :   Platinum | < Item num  > :         10 >
+[ Exp    ] :          0 | < Seller Id > :         39 >
+======================================================
+======================================================
+[ Dram Id ] :  52/@00034
+[ Shop Info ]           | [ User Info ]
+[ 0000101a0 ]           | [ 0000101a4 ]
+[ Large  ] :          5 | [ Money ]     :  1284
+[ Medium ] :         50 | < Shopping History >
+[ Small  ] :         18 | < Item Id   > :      Large >
+[ Level  ] :   Platinum | < Item num  > :          1 >
+[ Exp    ] :          0 | < Seller Id > :        231 >
+======================================================
+======================================================
+[ Dram Id ] :  53/@00035
+[ Shop Info ]           | [ User Info ]
+[ 0000101a8 ]           | [ 0000101ac ]
+[ Large  ] :         42 | [ Money ]     :   439
+[ Medium ] :         44 | < Shopping History >
+[ Small  ] :         36 | < Item Id   > :     Medium >
+[ Level  ] :     Silver | < Item num  > :          2 >
+[ Exp    ] :        131 | < Seller Id > :        224 >
+======================================================
+======================================================
+[ Dram Id ] :  54/@00036
+[ Shop Info ]           | [ User Info ]
+[ 0000101b0 ]           | [ 0000101b4 ]
+[ Large  ] :         39 | [ Money ]     :  1307
+[ Medium ] :         26 | < Shopping History >
+[ Small  ] :          5 | < Item Id   > :      Small >
+[ Level  ] :     Silver | < Item num  > :         11 >
+[ Exp    ] :       2361 | < Seller Id > :        172 >
+======================================================
+======================================================
+[ Dram Id ] :  55/@00037
+[ Shop Info ]           | [ User Info ]
+[ 0000101b8 ]           | [ 0000101bc ]
+[ Large  ] :          5 | [ Money ]     :  5566
+[ Medium ] :          8 | < Shopping History >
+[ Small  ] :         13 | < Item Id   > :     Medium >
+[ Level  ] :     Silver | < Item num  > :          1 >
+[ Exp    ] :        570 | < Seller Id > :         80 >
+======================================================
+======================================================
+[ Dram Id ] :  56/@00038
+[ Shop Info ]           | [ User Info ]
+[ 0000101c0 ]           | [ 0000101c4 ]
+[ Large  ] :          5 | [ Money ]     :  6256
+[ Medium ] :         47 | < Shopping History >
+[ Small  ] :         13 | < Item Id   > :      Small >
+[ Level  ] :       Gold | < Item num  > :          4 >
+[ Exp    ] :       1667 | < Seller Id > :        128 >
+======================================================
+======================================================
+[ Dram Id ] :  57/@00039
+[ Shop Info ]           | [ User Info ]
+[ 0000101c8 ]           | [ 0000101cc ]
+[ Large  ] :         47 | [ Money ]     :  2143
+[ Medium ] :         12 | < Shopping History >
+[ Small  ] :          2 | < Item Id   > :      Small >
+[ Level  ] :     Silver | < Item num  > :          1 >
+[ Exp    ] :         84 | < Seller Id > :         47 >
+======================================================
+======================================================
+[ Dram Id ] :  58/@0003a
+[ Shop Info ]           | [ User Info ]
+[ 0000101d0 ]           | [ 0000101d4 ]
+[ Large  ] :         36 | [ Money ]     :  4945
+[ Medium ] :         10 | < Shopping History >
+[ Small  ] :         37 | < Item Id   > :      Large >
+[ Level  ] :     Silver | < Item num  > :          9 >
+[ Exp    ] :       1690 | < Seller Id > :        112 >
+======================================================
+======================================================
+[ Dram Id ] :  59/@0003b
+[ Shop Info ]           | [ User Info ]
+[ 0000101d8 ]           | [ 0000101dc ]
+[ Large  ] :          7 | [ Money ]     :   372
+[ Medium ] :         20 | < Shopping History >
+[ Small  ] :         15 | < Item Id   > :     Medium >
+[ Level  ] :   Platinum | < Item num  > :         11 >
+[ Exp    ] :          0 | < Seller Id > :        195 >
+======================================================
+======================================================
+[ Dram Id ] :  60/@0003c
+[ Shop Info ]           | [ User Info ]
+[ 0000101e0 ]           | [ 0000101e4 ]
+[ Large  ] :         17 | [ Money ]     :  2271
+[ Medium ] :         24 | < Shopping History >
+[ Small  ] :         34 | < Item Id   > :      Large >
+[ Level  ] :     Copper | < Item num  > :         11 >
+[ Exp    ] :        886 | < Seller Id > :         97 >
+======================================================
+======================================================
+[ Dram Id ] :  61/@0003d
+[ Shop Info ]           | [ User Info ]
+[ 0000101e8 ]           | [ 0000101ec ]
+[ Large  ] :          1 | [ Money ]     :  2245
+[ Medium ] :         23 | < Shopping History >
+[ Small  ] :         21 | < Item Id   > :      Large >
+[ Level  ] :       Gold | < Item num  > :          5 >
+[ Exp    ] :       3823 | < Seller Id > :         28 >
+======================================================
+======================================================
+[ Dram Id ] :  62/@0003e
+[ Shop Info ]           | [ User Info ]
+[ 0000101f0 ]           | [ 0000101f4 ]
+[ Large  ] :          6 | [ Money ]     :  8192
+[ Medium ] :         32 | < Shopping History >
+[ Small  ] :         22 | < Item Id   > :      Small >
+[ Level  ] :   Platinum | < Item num  > :          1 >
+[ Exp    ] :          0 | < Seller Id > :        163 >
+======================================================
+======================================================
+[ Dram Id ] :  63/@0003f
+[ Shop Info ]           | [ User Info ]
+[ 0000101f8 ]           | [ 0000101fc ]
+[ Large  ] :         44 | [ Money ]     :  7079
+[ Medium ] :         10 | < Shopping History >
+[ Small  ] :         23 | < Item Id   > :      Large >
+[ Level  ] :     Silver | < Item num  > :         12 >
+[ Exp    ] :       1446 | < Seller Id > :        226 >
+======================================================
+======================================================
+[ Dram Id ] :  64/@00040
+[ Shop Info ]           | [ User Info ]
+[ 000010200 ]           | [ 000010204 ]
+[ Large  ] :         33 | [ Money ]     :  3274
+[ Medium ] :         30 | < Shopping History >
+[ Small  ] :         34 | < Item Id   > :      Small >
+[ Level  ] :     Copper | < Item num  > :          9 >
+[ Exp    ] :        789 | < Seller Id > :        178 >
+======================================================
+======================================================
+[ Dram Id ] :  65/@00041
+[ Shop Info ]           | [ User Info ]
+[ 000010208 ]           | [ 00001020c ]
+[ Large  ] :          7 | [ Money ]     :  9999
+[ Medium ] :         30 | < Shopping History >
+[ Small  ] :         24 | < Item Id   > :     Medium >
+[ Level  ] :     Copper | < Item num  > :          7 >
+[ Exp    ] :        533 | < Seller Id > :         29 >
+======================================================
+======================================================
+[ Dram Id ] :  66/@00042
+[ Shop Info ]           | [ User Info ]
+[ 000010210 ]           | [ 000010214 ]
+[ Large  ] :         21 | [ Money ]     :  9418
+[ Medium ] :         37 | < Shopping History >
+[ Small  ] :         24 | < Item Id   > :     Medium >
+[ Level  ] :     Silver | < Item num  > :          6 >
+[ Exp    ] :        511 | < Seller Id > :        253 >
+======================================================
+======================================================
+[ Dram Id ] :  67/@00043
+[ Shop Info ]           | [ User Info ]
+[ 000010218 ]           | [ 00001021c ]
+[ Large  ] :         19 | [ Money ]     :  9819
+[ Medium ] :         36 | < Shopping History >
+[ Small  ] :         48 | < Item Id   > :      Small >
+[ Level  ] :   Platinum | < Item num  > :          5 >
+[ Exp    ] :          0 | < Seller Id > :         24 >
+======================================================
+======================================================
+[ Dram Id ] :  68/@00044
+[ Shop Info ]           | [ User Info ]
+[ 000010220 ]           | [ 000010224 ]
+[ Large  ] :         16 | [ Money ]     :  8048
+[ Medium ] :         19 | < Shopping History >
+[ Small  ] :         49 | < Item Id   > :      Large >
+[ Level  ] :   Platinum | < Item num  > :          1 >
+[ Exp    ] :          0 | < Seller Id > :        140 >
+======================================================
+======================================================
+[ Dram Id ] :  69/@00045
+[ Shop Info ]           | [ User Info ]
+[ 000010228 ]           | [ 00001022c ]
+[ Large  ] :          2 | [ Money ]     :  5936
+[ Medium ] :         18 | < Shopping History >
+[ Small  ] :         39 | < Item Id   > :     Medium >
+[ Level  ] :     Silver | < Item num  > :          3 >
+[ Exp    ] :       2326 | < Seller Id > :         46 >
+======================================================
+======================================================
+[ Dram Id ] :  70/@00046
+[ Shop Info ]           | [ User Info ]
+[ 000010230 ]           | [ 000010234 ]
+[ Large  ] :         36 | [ Money ]     :  4013
+[ Medium ] :          6 | < Shopping History >
+[ Small  ] :         44 | < Item Id   > :     Medium >
+[ Level  ] :       Gold | < Item num  > :          7 >
+[ Exp    ] :       1769 | < Seller Id > :        172 >
+======================================================
+======================================================
+[ Dram Id ] :  71/@00047
+[ Shop Info ]           | [ User Info ]
+[ 000010238 ]           | [ 00001023c ]
+[ Large  ] :         18 | [ Money ]     :  4087
+[ Medium ] :         47 | < Shopping History >
+[ Small  ] :         38 | < Item Id   > :      Small >
+[ Level  ] :       Gold | < Item num  > :          7 >
+[ Exp    ] :         62 | < Seller Id > :         65 >
+======================================================
+======================================================
+[ Dram Id ] :  72/@00048
+[ Shop Info ]           | [ User Info ]
+[ 000010240 ]           | [ 000010244 ]
+[ Large  ] :          6 | [ Money ]     :  7235
+[ Medium ] :         40 | < Shopping History >
+[ Small  ] :         44 | < Item Id   > :      Large >
+[ Level  ] :     Copper | < Item num  > :          3 >
+[ Exp    ] :        757 | < Seller Id > :        168 >
+======================================================
+======================================================
+[ Dram Id ] :  73/@00049
+[ Shop Info ]           | [ User Info ]
+[ 000010248 ]           | [ 00001024c ]
+[ Large  ] :         33 | [ Money ]     :  9637
+[ Medium ] :          6 | < Shopping History >
+[ Small  ] :         35 | < Item Id   > :      Small >
+[ Level  ] :     Copper | < Item num  > :          8 >
+[ Exp    ] :        635 | < Seller Id > :        164 >
+======================================================
+======================================================
+[ Dram Id ] :  74/@0004a
+[ Shop Info ]           | [ User Info ]
+[ 000010250 ]           | [ 000010254 ]
+[ Large  ] :         21 | [ Money ]     :  9168
+[ Medium ] :         50 | < Shopping History >
+[ Small  ] :         47 | < Item Id   > :     Medium >
+[ Level  ] :   Platinum | < Item num  > :          4 >
+[ Exp    ] :          0 | < Seller Id > :         44 >
+======================================================
+======================================================
+[ Dram Id ] :  75/@0004b
+[ Shop Info ]           | [ User Info ]
+[ 000010258 ]           | [ 00001025c ]
+[ Large  ] :         22 | [ Money ]     :  1400
+[ Medium ] :         46 | < Shopping History >
+[ Small  ] :         28 | < Item Id   > :      Large >
+[ Level  ] :       Gold | < Item num  > :          5 >
+[ Exp    ] :        796 | < Seller Id > :        203 >
+======================================================
+======================================================
+[ Dram Id ] :  76/@0004c
+[ Shop Info ]           | [ User Info ]
+[ 000010260 ]           | [ 000010264 ]
+[ Large  ] :          6 | [ Money ]     :  6928
+[ Medium ] :         36 | < Shopping History >
+[ Small  ] :         13 | < Item Id   > :      Large >
+[ Level  ] :   Platinum | < Item num  > :          3 >
+[ Exp    ] :          0 | < Seller Id > :        203 >
+======================================================
+======================================================
+[ Dram Id ] :  77/@0004d
+[ Shop Info ]           | [ User Info ]
+[ 000010268 ]           | [ 00001026c ]
+[ Large  ] :         47 | [ Money ]     :  9530
+[ Medium ] :         31 | < Shopping History >
+[ Small  ] :          1 | < Item Id   > :      Small >
+[ Level  ] :   Platinum | < Item num  > :          8 >
+[ Exp    ] :          0 | < Seller Id > :        207 >
+======================================================
+======================================================
+[ Dram Id ] :  78/@0004e
+[ Shop Info ]           | [ User Info ]
+[ 000010270 ]           | [ 000010274 ]
+[ Large  ] :          6 | [ Money ]     :  7867
+[ Medium ] :         50 | < Shopping History >
+[ Small  ] :         43 | < Item Id   > :     Medium >
+[ Level  ] :   Platinum | < Item num  > :         10 >
+[ Exp    ] :          0 | < Seller Id > :        215 >
+======================================================
+======================================================
+[ Dram Id ] :  79/@0004f
+[ Shop Info ]           | [ User Info ]
+[ 000010278 ]           | [ 00001027c ]
+[ Large  ] :         41 | [ Money ]     :  9510
+[ Medium ] :         32 | < Shopping History >
+[ Small  ] :         50 | < Item Id   > :     Medium >
+[ Level  ] :     Silver | < Item num  > :          4 >
+[ Exp    ] :        866 | < Seller Id > :        129 >
+======================================================
+======================================================
+[ Dram Id ] :  80/@00050
+[ Shop Info ]           | [ User Info ]
+[ 000010280 ]           | [ 000010284 ]
+[ Large  ] :         30 | [ Money ]     :  4981
+[ Medium ] :         37 | < Shopping History >
+[ Small  ] :         39 | < Item Id   > :      Large >
+[ Level  ] :     Copper | < Item num  > :          7 >
+[ Exp    ] :        737 | < Seller Id > :        246 >
+======================================================
+======================================================
+[ Dram Id ] :  81/@00051
+[ Shop Info ]           | [ User Info ]
+[ 000010288 ]           | [ 00001028c ]
+[ Large  ] :          7 | [ Money ]     :  9761
+[ Medium ] :         30 | < Shopping History >
+[ Small  ] :         15 | < Item Id   > :      Large >
+[ Level  ] :     Silver | < Item num  > :         12 >
+[ Exp    ] :        388 | < Seller Id > :        222 >
+======================================================
+======================================================
+[ Dram Id ] :  82/@00052
+[ Shop Info ]           | [ User Info ]
+[ 000010290 ]           | [ 000010294 ]
+[ Large  ] :         34 | [ Money ]     :  7670
+[ Medium ] :         19 | < Shopping History >
+[ Small  ] :         36 | < Item Id   > :     Medium >
+[ Level  ] :     Copper | < Item num  > :          3 >
+[ Exp    ] :        528 | < Seller Id > :          2 >
+======================================================
+======================================================
+[ Dram Id ] :  83/@00053
+[ Shop Info ]           | [ User Info ]
+[ 000010298 ]           | [ 00001029c ]
+[ Large  ] :         48 | [ Money ]     :  4046
+[ Medium ] :          3 | < Shopping History >
+[ Small  ] :          5 | < Item Id   > :      Small >
+[ Level  ] :   Platinum | < Item num  > :          3 >
+[ Exp    ] :          0 | < Seller Id > :        167 >
+======================================================
+======================================================
+[ Dram Id ] :  84/@00054
+[ Shop Info ]           | [ User Info ]
+[ 0000102a0 ]           | [ 0000102a4 ]
+[ Large  ] :         23 | [ Money ]     :  8731
+[ Medium ] :         48 | < Shopping History >
+[ Small  ] :         41 | < Item Id   > :      Large >
+[ Level  ] :   Platinum | < Item num  > :          4 >
+[ Exp    ] :          0 | < Seller Id > :         29 >
+======================================================
+======================================================
+[ Dram Id ] :  85/@00055
+[ Shop Info ]           | [ User Info ]
+[ 0000102a8 ]           | [ 0000102ac ]
+[ Large  ] :          3 | [ Money ]     :  8113
+[ Medium ] :         11 | < Shopping History >
+[ Small  ] :          4 | < Item Id   > :     Medium >
+[ Level  ] :       Gold | < Item num  > :          8 >
+[ Exp    ] :       2107 | < Seller Id > :        105 >
+======================================================
+======================================================
+[ Dram Id ] :  86/@00056
+[ Shop Info ]           | [ User Info ]
+[ 0000102b0 ]           | [ 0000102b4 ]
+[ Large  ] :          7 | [ Money ]     :  9088
+[ Medium ] :         45 | < Shopping History >
+[ Small  ] :         24 | < Item Id   > :     Medium >
+[ Level  ] :     Silver | < Item num  > :          2 >
+[ Exp    ] :         21 | < Seller Id > :        213 >
+======================================================
+======================================================
+[ Dram Id ] :  87/@00057
+[ Shop Info ]           | [ User Info ]
+[ 0000102b8 ]           | [ 0000102bc ]
+[ Large  ] :         50 | [ Money ]     :  8861
+[ Medium ] :         23 | < Shopping History >
+[ Small  ] :         44 | < Item Id   > :      Small >
+[ Level  ] :     Silver | < Item num  > :         11 >
+[ Exp    ] :       2072 | < Seller Id > :        188 >
+======================================================
+======================================================
+[ Dram Id ] :  88/@00058
+[ Shop Info ]           | [ User Info ]
+[ 0000102c0 ]           | [ 0000102c4 ]
+[ Large  ] :         44 | [ Money ]     :  4513
+[ Medium ] :         12 | < Shopping History >
+[ Small  ] :         33 | < Item Id   > :      Large >
+[ Level  ] :       Gold | < Item num  > :         13 >
+[ Exp    ] :       1955 | < Seller Id > :        117 >
+======================================================
+======================================================
+[ Dram Id ] :  89/@00059
+[ Shop Info ]           | [ User Info ]
+[ 0000102c8 ]           | [ 0000102cc ]
+[ Large  ] :         11 | [ Money ]     :  1556
+[ Medium ] :         42 | < Shopping History >
+[ Small  ] :          5 | < Item Id   > :      Small >
+[ Level  ] :     Silver | < Item num  > :          5 >
+[ Exp    ] :        785 | < Seller Id > :        118 >
+======================================================
+======================================================
+[ Dram Id ] :  90/@0005a
+[ Shop Info ]           | [ User Info ]
+[ 0000102d0 ]           | [ 0000102d4 ]
+[ Large  ] :         23 | [ Money ]     :  6836
+[ Medium ] :          5 | < Shopping History >
+[ Small  ] :         39 | < Item Id   > :      Small >
+[ Level  ] :     Copper | < Item num  > :          3 >
+[ Exp    ] :        341 | < Seller Id > :        120 >
+======================================================
+======================================================
+[ Dram Id ] :  91/@0005b
+[ Shop Info ]           | [ User Info ]
+[ 0000102d8 ]           | [ 0000102dc ]
+[ Large  ] :         30 | [ Money ]     :  7549
+[ Medium ] :         36 | < Shopping History >
+[ Small  ] :          7 | < Item Id   > :      Large >
+[ Level  ] :     Silver | < Item num  > :          5 >
+[ Exp    ] :       1077 | < Seller Id > :        131 >
+======================================================
+======================================================
+[ Dram Id ] :  92/@0005c
+[ Shop Info ]           | [ User Info ]
+[ 0000102e0 ]           | [ 0000102e4 ]
+[ Large  ] :         34 | [ Money ]     :  5601
+[ Medium ] :         48 | < Shopping History >
+[ Small  ] :         17 | < Item Id   > :      Large >
+[ Level  ] :   Platinum | < Item num  > :          8 >
+[ Exp    ] :          0 | < Seller Id > :         80 >
+======================================================
+======================================================
+[ Dram Id ] :  93/@0005d
+[ Shop Info ]           | [ User Info ]
+[ 0000102e8 ]           | [ 0000102ec ]
+[ Large  ] :         12 | [ Money ]     :  7354
+[ Medium ] :         37 | < Shopping History >
+[ Small  ] :         19 | < Item Id   > :      Large >
+[ Level  ] :     Silver | < Item num  > :          7 >
+[ Exp    ] :       2089 | < Seller Id > :         42 >
+======================================================
+======================================================
+[ Dram Id ] :  94/@0005e
+[ Shop Info ]           | [ User Info ]
+[ 0000102f0 ]           | [ 0000102f4 ]
+[ Large  ] :         21 | [ Money ]     :  3737
+[ Medium ] :         19 | < Shopping History >
+[ Small  ] :         13 | < Item Id   > :      Large >
+[ Level  ] :   Platinum | < Item num  > :          2 >
+[ Exp    ] :          0 | < Seller Id > :         45 >
+======================================================
+======================================================
+[ Dram Id ] :  95/@0005f
+[ Shop Info ]           | [ User Info ]
+[ 0000102f8 ]           | [ 0000102fc ]
+[ Large  ] :          6 | [ Money ]     :  9133
+[ Medium ] :         26 | < Shopping History >
+[ Small  ] :          2 | < Item Id   > :      Small >
+[ Level  ] :       Gold | < Item num  > :          3 >
+[ Exp    ] :       1312 | < Seller Id > :        123 >
+======================================================
+======================================================
+[ Dram Id ] :  96/@00060
+[ Shop Info ]           | [ User Info ]
+[ 000010300 ]           | [ 000010304 ]
+[ Large  ] :         13 | [ Money ]     :  5467
+[ Medium ] :         36 | < Shopping History >
+[ Small  ] :         33 | < Item Id   > :      Large >
+[ Level  ] :   Platinum | < Item num  > :         12 >
+[ Exp    ] :          0 | < Seller Id > :         29 >
+======================================================
+======================================================
+[ Dram Id ] :  97/@00061
+[ Shop Info ]           | [ User Info ]
+[ 000010308 ]           | [ 00001030c ]
+[ Large  ] :         28 | [ Money ]     :  7177
+[ Medium ] :         49 | < Shopping History >
+[ Small  ] :         43 | < Item Id   > :     Medium >
+[ Level  ] :     Copper | < Item num  > :         11 >
+[ Exp    ] :         30 | < Seller Id > :        141 >
+======================================================
+======================================================
+[ Dram Id ] :  98/@00062
+[ Shop Info ]           | [ User Info ]
+[ 000010310 ]           | [ 000010314 ]
+[ Large  ] :         25 | [ Money ]     :  4491
+[ Medium ] :         11 | < Shopping History >
+[ Small  ] :         46 | < Item Id   > :     Medium >
+[ Level  ] :     Silver | < Item num  > :          4 >
+[ Exp    ] :       1265 | < Seller Id > :        115 >
+======================================================
+======================================================
+[ Dram Id ] :  99/@00063
+[ Shop Info ]           | [ User Info ]
+[ 000010318 ]           | [ 00001031c ]
+[ Large  ] :         15 | [ Money ]     :  6840
+[ Medium ] :         42 | < Shopping History >
+[ Small  ] :         39 | < Item Id   > :     Medium >
+[ Level  ] :   Platinum | < Item num  > :         11 >
+[ Exp    ] :          0 | < Seller Id > :         29 >
+======================================================
+======================================================
+[ Dram Id ] : 100/@00064
+[ Shop Info ]           | [ User Info ]
+[ 000010320 ]           | [ 000010324 ]
+[ Large  ] :         38 | [ Money ]     :  3090
+[ Medium ] :          5 | < Shopping History >
+[ Small  ] :         15 | < Item Id   > :     Medium >
+[ Level  ] :       Gold | < Item num  > :         10 >
+[ Exp    ] :       3723 | < Seller Id > :        178 >
+======================================================
+======================================================
+[ Dram Id ] : 101/@00065
+[ Shop Info ]           | [ User Info ]
+[ 000010328 ]           | [ 00001032c ]
+[ Large  ] :          4 | [ Money ]     :  4586
+[ Medium ] :         46 | < Shopping History >
+[ Small  ] :         45 | < Item Id   > :      Small >
+[ Level  ] :     Silver | < Item num  > :          7 >
+[ Exp    ] :       1603 | < Seller Id > :         61 >
+======================================================
+======================================================
+[ Dram Id ] : 102/@00066
+[ Shop Info ]           | [ User Info ]
+[ 000010330 ]           | [ 000010334 ]
+[ Large  ] :         49 | [ Money ]     :  7393
+[ Medium ] :         28 | < Shopping History >
+[ Small  ] :         45 | < Item Id   > :     Medium >
+[ Level  ] :     Silver | < Item num  > :          7 >
+[ Exp    ] :       2368 | < Seller Id > :        241 >
+======================================================
+======================================================
+[ Dram Id ] : 103/@00067
+[ Shop Info ]           | [ User Info ]
+[ 000010338 ]           | [ 00001033c ]
+[ Large  ] :         38 | [ Money ]     :  6738
+[ Medium ] :         28 | < Shopping History >
+[ Small  ] :         10 | < Item Id   > :      Small >
+[ Level  ] :       Gold | < Item num  > :          3 >
+[ Exp    ] :       3683 | < Seller Id > :        119 >
+======================================================
+======================================================
+[ Dram Id ] : 104/@00068
+[ Shop Info ]           | [ User Info ]
+[ 000010340 ]           | [ 000010344 ]
+[ Large  ] :         44 | [ Money ]     :  7017
+[ Medium ] :         24 | < Shopping History >
+[ Small  ] :         26 | < Item Id   > :      Small >
+[ Level  ] :       Gold | < Item num  > :          9 >
+[ Exp    ] :       1077 | < Seller Id > :        229 >
+======================================================
+======================================================
+[ Dram Id ] : 105/@00069
+[ Shop Info ]           | [ User Info ]
+[ 000010348 ]           | [ 00001034c ]
+[ Large  ] :          2 | [ Money ]     :  3334
+[ Medium ] :         34 | < Shopping History >
+[ Small  ] :         47 | < Item Id   > :     Medium >
+[ Level  ] :     Copper | < Item num  > :          4 >
+[ Exp    ] :        397 | < Seller Id > :        147 >
+======================================================
+======================================================
+[ Dram Id ] : 106/@0006a
+[ Shop Info ]           | [ User Info ]
+[ 000010350 ]           | [ 000010354 ]
+[ Large  ] :         33 | [ Money ]     :  2956
+[ Medium ] :         12 | < Shopping History >
+[ Small  ] :         42 | < Item Id   > :      Large >
+[ Level  ] :   Platinum | < Item num  > :          4 >
+[ Exp    ] :          0 | < Seller Id > :        251 >
+======================================================
+======================================================
+[ Dram Id ] : 107/@0006b
+[ Shop Info ]           | [ User Info ]
+[ 000010358 ]           | [ 00001035c ]
+[ Large  ] :         36 | [ Money ]     :  8397
+[ Medium ] :         34 | < Shopping History >
+[ Small  ] :         17 | < Item Id   > :      Small >
+[ Level  ] :   Platinum | < Item num  > :          2 >
+[ Exp    ] :          0 | < Seller Id > :         90 >
+======================================================
+======================================================
+[ Dram Id ] : 108/@0006c
+[ Shop Info ]           | [ User Info ]
+[ 000010360 ]           | [ 000010364 ]
+[ Large  ] :         43 | [ Money ]     :  8054
+[ Medium ] :         41 | < Shopping History >
+[ Small  ] :         42 | < Item Id   > :     Medium >
+[ Level  ] :       Gold | < Item num  > :          8 >
+[ Exp    ] :       3139 | < Seller Id > :         10 >
+======================================================
+======================================================
+[ Dram Id ] : 109/@0006d
+[ Shop Info ]           | [ User Info ]
+[ 000010368 ]           | [ 00001036c ]
+[ Large  ] :         32 | [ Money ]     :  5710
+[ Medium ] :         17 | < Shopping History >
+[ Small  ] :         15 | < Item Id   > :      Small >
+[ Level  ] :     Silver | < Item num  > :          5 >
+[ Exp    ] :       1700 | < Seller Id > :        239 >
+======================================================
+======================================================
+[ Dram Id ] : 110/@0006e
+[ Shop Info ]           | [ User Info ]
+[ 000010370 ]           | [ 000010374 ]
+[ Large  ] :          2 | [ Money ]     :  1984
+[ Medium ] :         12 | < Shopping History >
+[ Small  ] :         44 | < Item Id   > :      Large >
+[ Level  ] :     Silver | < Item num  > :         11 >
+[ Exp    ] :        440 | < Seller Id > :        196 >
+======================================================
+======================================================
+[ Dram Id ] : 111/@0006f
+[ Shop Info ]           | [ User Info ]
+[ 000010378 ]           | [ 00001037c ]
+[ Large  ] :         45 | [ Money ]     :  5850
+[ Medium ] :         43 | < Shopping History >
+[ Small  ] :         38 | < Item Id   > :      Large >
+[ Level  ] :       Gold | < Item num  > :         13 >
+[ Exp    ] :        436 | < Seller Id > :        190 >
+======================================================
+======================================================
+[ Dram Id ] : 112/@00070
+[ Shop Info ]           | [ User Info ]
+[ 000010380 ]           | [ 000010384 ]
+[ Large  ] :          8 | [ Money ]     :  2241
+[ Medium ] :         19 | < Shopping History >
+[ Small  ] :         27 | < Item Id   > :      Small >
+[ Level  ] :     Silver | < Item num  > :          6 >
+[ Exp    ] :        215 | < Seller Id > :         66 >
+======================================================
+======================================================
+[ Dram Id ] : 113/@00071
+[ Shop Info ]           | [ User Info ]
+[ 000010388 ]           | [ 00001038c ]
+[ Large  ] :         32 | [ Money ]     :  6524
+[ Medium ] :         20 | < Shopping History >
+[ Small  ] :         38 | < Item Id   > :      Small >
+[ Level  ] :     Copper | < Item num  > :         11 >
+[ Exp    ] :        929 | < Seller Id > :         78 >
+======================================================
+======================================================
+[ Dram Id ] : 114/@00072
+[ Shop Info ]           | [ User Info ]
+[ 000010390 ]           | [ 000010394 ]
+[ Large  ] :          8 | [ Money ]     :  7507
+[ Medium ] :         27 | < Shopping History >
+[ Small  ] :         14 | < Item Id   > :      Large >
+[ Level  ] :     Copper | < Item num  > :          6 >
+[ Exp    ] :        368 | < Seller Id > :        212 >
+======================================================
+======================================================
+[ Dram Id ] : 115/@00073
+[ Shop Info ]           | [ User Info ]
+[ 000010398 ]           | [ 00001039c ]
+[ Large  ] :          9 | [ Money ]     :  1371
+[ Medium ] :         29 | < Shopping History >
+[ Small  ] :         24 | < Item Id   > :     Medium >
+[ Level  ] :     Silver | < Item num  > :          8 >
+[ Exp    ] :       2075 | < Seller Id > :        248 >
+======================================================
+======================================================
+[ Dram Id ] : 116/@00074
+[ Shop Info ]           | [ User Info ]
+[ 0000103a0 ]           | [ 0000103a4 ]
+[ Large  ] :         43 | [ Money ]     :  2654
+[ Medium ] :         19 | < Shopping History >
+[ Small  ] :         27 | < Item Id   > :      Small >
+[ Level  ] :     Copper | < Item num  > :          8 >
+[ Exp    ] :         24 | < Seller Id > :        227 >
+======================================================
+======================================================
+[ Dram Id ] : 117/@00075
+[ Shop Info ]           | [ User Info ]
+[ 0000103a8 ]           | [ 0000103ac ]
+[ Large  ] :         21 | [ Money ]     :  4754
+[ Medium ] :         45 | < Shopping History >
+[ Small  ] :         48 | < Item Id   > :      Large >
+[ Level  ] :     Copper | < Item num  > :          5 >
+[ Exp    ] :         54 | < Seller Id > :         49 >
+======================================================
+======================================================
+[ Dram Id ] : 118/@00076
+[ Shop Info ]           | [ User Info ]
+[ 0000103b0 ]           | [ 0000103b4 ]
+[ Large  ] :         20 | [ Money ]     :   448
+[ Medium ] :         23 | < Shopping History >
+[ Small  ] :         22 | < Item Id   > :     Medium >
+[ Level  ] :     Copper | < Item num  > :          7 >
+[ Exp    ] :        405 | < Seller Id > :        119 >
+======================================================
+======================================================
+[ Dram Id ] : 119/@00077
+[ Shop Info ]           | [ User Info ]
+[ 0000103b8 ]           | [ 0000103bc ]
+[ Large  ] :         11 | [ Money ]     :  8813
+[ Medium ] :         10 | < Shopping History >
+[ Small  ] :          8 | < Item Id   > :      Small >
+[ Level  ] :     Silver | < Item num  > :          4 >
+[ Exp    ] :       1065 | < Seller Id > :         66 >
+======================================================
+======================================================
+[ Dram Id ] : 120/@00078
+[ Shop Info ]           | [ User Info ]
+[ 0000103c0 ]           | [ 0000103c4 ]
+[ Large  ] :          8 | [ Money ]     :   140
+[ Medium ] :         41 | < Shopping History >
+[ Small  ] :         34 | < Item Id   > :     Medium >
+[ Level  ] :     Silver | < Item num  > :          2 >
+[ Exp    ] :        289 | < Seller Id > :        175 >
+======================================================
+======================================================
+[ Dram Id ] : 121/@00079
+[ Shop Info ]           | [ User Info ]
+[ 0000103c8 ]           | [ 0000103cc ]
+[ Large  ] :          6 | [ Money ]     :  5460
+[ Medium ] :         34 | < Shopping History >
+[ Small  ] :         19 | < Item Id   > :      Small >
+[ Level  ] :     Copper | < Item num  > :         10 >
+[ Exp    ] :        912 | < Seller Id > :        169 >
+======================================================
+======================================================
+[ Dram Id ] : 122/@0007a
+[ Shop Info ]           | [ User Info ]
+[ 0000103d0 ]           | [ 0000103d4 ]
+[ Large  ] :          4 | [ Money ]     :  6772
+[ Medium ] :         16 | < Shopping History >
+[ Small  ] :         36 | < Item Id   > :     Medium >
+[ Level  ] :     Copper | < Item num  > :         11 >
+[ Exp    ] :        303 | < Seller Id > :         46 >
+======================================================
+======================================================
+[ Dram Id ] : 123/@0007b
+[ Shop Info ]           | [ User Info ]
+[ 0000103d8 ]           | [ 0000103dc ]
+[ Large  ] :         49 | [ Money ]     :  1929
+[ Medium ] :         37 | < Shopping History >
+[ Small  ] :         40 | < Item Id   > :     Medium >
+[ Level  ] :       Gold | < Item num  > :          4 >
+[ Exp    ] :       3093 | < Seller Id > :         19 >
+======================================================
+======================================================
+[ Dram Id ] : 124/@0007c
+[ Shop Info ]           | [ User Info ]
+[ 0000103e0 ]           | [ 0000103e4 ]
+[ Large  ] :         10 | [ Money ]     :  5911
+[ Medium ] :         30 | < Shopping History >
+[ Small  ] :         30 | < Item Id   > :     Medium >
+[ Level  ] :   Platinum | < Item num  > :          1 >
+[ Exp    ] :          0 | < Seller Id > :         87 >
+======================================================
+======================================================
+[ Dram Id ] : 125/@0007d
+[ Shop Info ]           | [ User Info ]
+[ 0000103e8 ]           | [ 0000103ec ]
+[ Large  ] :         18 | [ Money ]     :  9587
+[ Medium ] :         33 | < Shopping History >
+[ Small  ] :         37 | < Item Id   > :     Medium >
+[ Level  ] :       Gold | < Item num  > :          4 >
+[ Exp    ] :        907 | < Seller Id > :         32 >
+======================================================
+======================================================
+[ Dram Id ] : 126/@0007e
+[ Shop Info ]           | [ User Info ]
+[ 0000103f0 ]           | [ 0000103f4 ]
+[ Large  ] :         10 | [ Money ]     :   785
+[ Medium ] :         46 | < Shopping History >
+[ Small  ] :         25 | < Item Id   > :      Small >
+[ Level  ] :   Platinum | < Item num  > :          2 >
+[ Exp    ] :          0 | < Seller Id > :         85 >
+======================================================
+======================================================
+[ Dram Id ] : 127/@0007f
+[ Shop Info ]           | [ User Info ]
+[ 0000103f8 ]           | [ 0000103fc ]
+[ Large  ] :         22 | [ Money ]     :  7942
+[ Medium ] :         13 | < Shopping History >
+[ Small  ] :         15 | < Item Id   > :     Medium >
+[ Level  ] :     Silver | < Item num  > :          9 >
+[ Exp    ] :       1136 | < Seller Id > :        108 >
+======================================================
+======================================================
+[ Dram Id ] : 128/@00080
+[ Shop Info ]           | [ User Info ]
+[ 000010400 ]           | [ 000010404 ]
+[ Large  ] :         29 | [ Money ]     :  2272
+[ Medium ] :          7 | < Shopping History >
+[ Small  ] :         19 | < Item Id   > :      Small >
+[ Level  ] :   Platinum | < Item num  > :          8 >
+[ Exp    ] :          0 | < Seller Id > :         97 >
+======================================================
+======================================================
+[ Dram Id ] : 129/@00081
+[ Shop Info ]           | [ User Info ]
+[ 000010408 ]           | [ 00001040c ]
+[ Large  ] :         50 | [ Money ]     :   795
+[ Medium ] :         37 | < Shopping History >
+[ Small  ] :          7 | < Item Id   > :      Large >
+[ Level  ] :       Gold | < Item num  > :          7 >
+[ Exp    ] :       3663 | < Seller Id > :         15 >
+======================================================
+======================================================
+[ Dram Id ] : 130/@00082
+[ Shop Info ]           | [ User Info ]
+[ 000010410 ]           | [ 000010414 ]
+[ Large  ] :         31 | [ Money ]     :  8091
+[ Medium ] :         47 | < Shopping History >
+[ Small  ] :         37 | < Item Id   > :     Medium >
+[ Level  ] :     Copper | < Item num  > :         11 >
+[ Exp    ] :        643 | < Seller Id > :         87 >
+======================================================
+======================================================
+[ Dram Id ] : 131/@00083
+[ Shop Info ]           | [ User Info ]
+[ 000010418 ]           | [ 00001041c ]
+[ Large  ] :         50 | [ Money ]     :  1718
+[ Medium ] :         38 | < Shopping History >
+[ Small  ] :         24 | < Item Id   > :     Medium >
+[ Level  ] :     Silver | < Item num  > :          3 >
+[ Exp    ] :       2178 | < Seller Id > :         29 >
+======================================================
+======================================================
+[ Dram Id ] : 132/@00084
+[ Shop Info ]           | [ User Info ]
+[ 000010420 ]           | [ 000010424 ]
+[ Large  ] :          6 | [ Money ]     :  3481
+[ Medium ] :          9 | < Shopping History >
+[ Small  ] :         47 | < Item Id   > :      Large >
+[ Level  ] :     Copper | < Item num  > :          4 >
+[ Exp    ] :        413 | < Seller Id > :        215 >
+======================================================
+======================================================
+[ Dram Id ] : 133/@00085
+[ Shop Info ]           | [ User Info ]
+[ 000010428 ]           | [ 00001042c ]
+[ Large  ] :         22 | [ Money ]     :  1024
+[ Medium ] :          4 | < Shopping History >
+[ Small  ] :         46 | < Item Id   > :      Large >
+[ Level  ] :     Copper | < Item num  > :          5 >
+[ Exp    ] :        101 | < Seller Id > :        114 >
+======================================================
+======================================================
+[ Dram Id ] : 134/@00086
+[ Shop Info ]           | [ User Info ]
+[ 000010430 ]           | [ 000010434 ]
+[ Large  ] :         35 | [ Money ]     :  6380
+[ Medium ] :         30 | < Shopping History >
+[ Small  ] :         39 | < Item Id   > :      Large >
+[ Level  ] :     Silver | < Item num  > :          5 >
+[ Exp    ] :       1003 | < Seller Id > :        125 >
+======================================================
+======================================================
+[ Dram Id ] : 135/@00087
+[ Shop Info ]           | [ User Info ]
+[ 000010438 ]           | [ 00001043c ]
+[ Large  ] :         28 | [ Money ]     :  6077
+[ Medium ] :          1 | < Shopping History >
+[ Small  ] :         35 | < Item Id   > :      Small >
+[ Level  ] :     Copper | < Item num  > :          2 >
+[ Exp    ] :        574 | < Seller Id > :        119 >
+======================================================
+======================================================
+[ Dram Id ] : 136/@00088
+[ Shop Info ]           | [ User Info ]
+[ 000010440 ]           | [ 000010444 ]
+[ Large  ] :         42 | [ Money ]     :  3575
+[ Medium ] :         15 | < Shopping History >
+[ Small  ] :         20 | < Item Id   > :      Large >
+[ Level  ] :     Silver | < Item num  > :         13 >
+[ Exp    ] :       1245 | < Seller Id > :        174 >
+======================================================
+======================================================
+[ Dram Id ] : 137/@00089
+[ Shop Info ]           | [ User Info ]
+[ 000010448 ]           | [ 00001044c ]
+[ Large  ] :         11 | [ Money ]     :  9926
+[ Medium ] :         17 | < Shopping History >
+[ Small  ] :         47 | < Item Id   > :      Small >
+[ Level  ] :       Gold | < Item num  > :          9 >
+[ Exp    ] :       3120 | < Seller Id > :        220 >
+======================================================
+======================================================
+[ Dram Id ] : 138/@0008a
+[ Shop Info ]           | [ User Info ]
+[ 000010450 ]           | [ 000010454 ]
+[ Large  ] :          2 | [ Money ]     :  7282
+[ Medium ] :          3 | < Shopping History >
+[ Small  ] :          9 | < Item Id   > :      Small >
+[ Level  ] :   Platinum | < Item num  > :          4 >
+[ Exp    ] :          0 | < Seller Id > :        232 >
+======================================================
+======================================================
+[ Dram Id ] : 139/@0008b
+[ Shop Info ]           | [ User Info ]
+[ 000010458 ]           | [ 00001045c ]
+[ Large  ] :          1 | [ Money ]     :  7238
+[ Medium ] :         38 | < Shopping History >
+[ Small  ] :         50 | < Item Id   > :      Large >
+[ Level  ] :     Copper | < Item num  > :          6 >
+[ Exp    ] :        326 | < Seller Id > :        109 >
+======================================================
+======================================================
+[ Dram Id ] : 140/@0008c
+[ Shop Info ]           | [ User Info ]
+[ 000010460 ]           | [ 000010464 ]
+[ Large  ] :         34 | [ Money ]     :  3554
+[ Medium ] :         26 | < Shopping History >
+[ Small  ] :         31 | < Item Id   > :      Large >
+[ Level  ] :     Silver | < Item num  > :          8 >
+[ Exp    ] :       1930 | < Seller Id > :        234 >
+======================================================
+======================================================
+[ Dram Id ] : 141/@0008d
+[ Shop Info ]           | [ User Info ]
+[ 000010468 ]           | [ 00001046c ]
+[ Large  ] :         42 | [ Money ]     :   748
+[ Medium ] :          9 | < Shopping History >
+[ Small  ] :         44 | < Item Id   > :      Small >
+[ Level  ] :       Gold | < Item num  > :         11 >
+[ Exp    ] :       3139 | < Seller Id > :         56 >
+======================================================
+======================================================
+[ Dram Id ] : 142/@0008e
+[ Shop Info ]           | [ User Info ]
+[ 000010470 ]           | [ 000010474 ]
+[ Large  ] :         12 | [ Money ]     :  1384
+[ Medium ] :         11 | < Shopping History >
+[ Small  ] :         44 | < Item Id   > :      Large >
+[ Level  ] :     Silver | < Item num  > :         11 >
+[ Exp    ] :       1707 | < Seller Id > :        241 >
+======================================================
+======================================================
+[ Dram Id ] : 143/@0008f
+[ Shop Info ]           | [ User Info ]
+[ 000010478 ]           | [ 00001047c ]
+[ Large  ] :         14 | [ Money ]     :  9813
+[ Medium ] :         47 | < Shopping History >
+[ Small  ] :         49 | < Item Id   > :     Medium >
+[ Level  ] :   Platinum | < Item num  > :          1 >
+[ Exp    ] :          0 | < Seller Id > :        209 >
+======================================================
+======================================================
+[ Dram Id ] : 144/@00090
+[ Shop Info ]           | [ User Info ]
+[ 000010480 ]           | [ 000010484 ]
+[ Large  ] :         48 | [ Money ]     :  6179
+[ Medium ] :         34 | < Shopping History >
+[ Small  ] :         25 | < Item Id   > :      Large >
+[ Level  ] :   Platinum | < Item num  > :          4 >
+[ Exp    ] :          0 | < Seller Id > :         26 >
+======================================================
+======================================================
+[ Dram Id ] : 145/@00091
+[ Shop Info ]           | [ User Info ]
+[ 000010488 ]           | [ 00001048c ]
+[ Large  ] :         21 | [ Money ]     :  4686
+[ Medium ] :         23 | < Shopping History >
+[ Small  ] :         21 | < Item Id   > :     Medium >
+[ Level  ] :   Platinum | < Item num  > :         10 >
+[ Exp    ] :          0 | < Seller Id > :        122 >
+======================================================
+======================================================
+[ Dram Id ] : 146/@00092
+[ Shop Info ]           | [ User Info ]
+[ 000010490 ]           | [ 000010494 ]
+[ Large  ] :          4 | [ Money ]     :  9275
+[ Medium ] :         32 | < Shopping History >
+[ Small  ] :          1 | < Item Id   > :     Medium >
+[ Level  ] :     Silver | < Item num  > :         11 >
+[ Exp    ] :       2280 | < Seller Id > :        233 >
+======================================================
+======================================================
+[ Dram Id ] : 147/@00093
+[ Shop Info ]           | [ User Info ]
+[ 000010498 ]           | [ 00001049c ]
+[ Large  ] :         48 | [ Money ]     :  9506
+[ Medium ] :         15 | < Shopping History >
+[ Small  ] :         17 | < Item Id   > :      Small >
+[ Level  ] :     Copper | < Item num  > :          1 >
+[ Exp    ] :        253 | < Seller Id > :        223 >
+======================================================
+======================================================
+[ Dram Id ] : 148/@00094
+[ Shop Info ]           | [ User Info ]
+[ 0000104a0 ]           | [ 0000104a4 ]
+[ Large  ] :         47 | [ Money ]     :  6761
+[ Medium ] :         48 | < Shopping History >
+[ Small  ] :          6 | < Item Id   > :      Large >
+[ Level  ] :     Copper | < Item num  > :         10 >
+[ Exp    ] :        755 | < Seller Id > :        210 >
+======================================================
+======================================================
+[ Dram Id ] : 149/@00095
+[ Shop Info ]           | [ User Info ]
+[ 0000104a8 ]           | [ 0000104ac ]
+[ Large  ] :         42 | [ Money ]     :  7568
+[ Medium ] :         30 | < Shopping History >
+[ Small  ] :         50 | < Item Id   > :      Small >
+[ Level  ] :       Gold | < Item num  > :          1 >
+[ Exp    ] :       1726 | < Seller Id > :        185 >
+======================================================
+======================================================
+[ Dram Id ] : 150/@00096
+[ Shop Info ]           | [ User Info ]
+[ 0000104b0 ]           | [ 0000104b4 ]
+[ Large  ] :         21 | [ Money ]     :  9504
+[ Medium ] :         20 | < Shopping History >
+[ Small  ] :         26 | < Item Id   > :      Large >
+[ Level  ] :       Gold | < Item num  > :         13 >
+[ Exp    ] :       3932 | < Seller Id > :         52 >
+======================================================
+======================================================
+[ Dram Id ] : 151/@00097
+[ Shop Info ]           | [ User Info ]
+[ 0000104b8 ]           | [ 0000104bc ]
+[ Large  ] :          8 | [ Money ]     :  5465
+[ Medium ] :         30 | < Shopping History >
+[ Small  ] :         19 | < Item Id   > :      Large >
+[ Level  ] :     Silver | < Item num  > :          9 >
+[ Exp    ] :       1152 | < Seller Id > :        225 >
+======================================================
+======================================================
+[ Dram Id ] : 152/@00098
+[ Shop Info ]           | [ User Info ]
+[ 0000104c0 ]           | [ 0000104c4 ]
+[ Large  ] :         42 | [ Money ]     :  6408
+[ Medium ] :          4 | < Shopping History >
+[ Small  ] :         35 | < Item Id   > :     Medium >
+[ Level  ] :       Gold | < Item num  > :          9 >
+[ Exp    ] :        838 | < Seller Id > :          9 >
+======================================================
+======================================================
+[ Dram Id ] : 153/@00099
+[ Shop Info ]           | [ User Info ]
+[ 0000104c8 ]           | [ 0000104cc ]
+[ Large  ] :         33 | [ Money ]     :  7538
+[ Medium ] :         49 | < Shopping History >
+[ Small  ] :          7 | < Item Id   > :     Medium >
+[ Level  ] :     Silver | < Item num  > :          9 >
+[ Exp    ] :        128 | < Seller Id > :        128 >
+======================================================
+======================================================
+[ Dram Id ] : 154/@0009a
+[ Shop Info ]           | [ User Info ]
+[ 0000104d0 ]           | [ 0000104d4 ]
+[ Large  ] :         33 | [ Money ]     :  7647
+[ Medium ] :         21 | < Shopping History >
+[ Small  ] :          5 | < Item Id   > :      Small >
+[ Level  ] :   Platinum | < Item num  > :         11 >
+[ Exp    ] :          0 | < Seller Id > :        190 >
+======================================================
+======================================================
+[ Dram Id ] : 155/@0009b
+[ Shop Info ]           | [ User Info ]
+[ 0000104d8 ]           | [ 0000104dc ]
+[ Large  ] :         39 | [ Money ]     :  3914
+[ Medium ] :         33 | < Shopping History >
+[ Small  ] :          8 | < Item Id   > :      Small >
+[ Level  ] :   Platinum | < Item num  > :          4 >
+[ Exp    ] :          0 | < Seller Id > :         97 >
+======================================================
+======================================================
+[ Dram Id ] : 156/@0009c
+[ Shop Info ]           | [ User Info ]
+[ 0000104e0 ]           | [ 0000104e4 ]
+[ Large  ] :         10 | [ Money ]     :  7718
+[ Medium ] :         28 | < Shopping History >
+[ Small  ] :         41 | < Item Id   > :      Small >
+[ Level  ] :   Platinum | < Item num  > :          7 >
+[ Exp    ] :          0 | < Seller Id > :        102 >
+======================================================
+======================================================
+[ Dram Id ] : 157/@0009d
+[ Shop Info ]           | [ User Info ]
+[ 0000104e8 ]           | [ 0000104ec ]
+[ Large  ] :         49 | [ Money ]     :  9272
+[ Medium ] :         36 | < Shopping History >
+[ Small  ] :         28 | < Item Id   > :      Small >
+[ Level  ] :     Copper | < Item num  > :          2 >
+[ Exp    ] :        494 | < Seller Id > :         54 >
+======================================================
+======================================================
+[ Dram Id ] : 158/@0009e
+[ Shop Info ]           | [ User Info ]
+[ 0000104f0 ]           | [ 0000104f4 ]
+[ Large  ] :         36 | [ Money ]     :   506
+[ Medium ] :          5 | < Shopping History >
+[ Small  ] :          5 | < Item Id   > :      Large >
+[ Level  ] :       Gold | < Item num  > :         11 >
+[ Exp    ] :       3734 | < Seller Id > :        110 >
+======================================================
+======================================================
+[ Dram Id ] : 159/@0009f
+[ Shop Info ]           | [ User Info ]
+[ 0000104f8 ]           | [ 0000104fc ]
+[ Large  ] :         34 | [ Money ]     :  1018
+[ Medium ] :         45 | < Shopping History >
+[ Small  ] :         49 | < Item Id   > :     Medium >
+[ Level  ] :       Gold | < Item num  > :         13 >
+[ Exp    ] :        853 | < Seller Id > :        171 >
+======================================================
+======================================================
+[ Dram Id ] : 160/@000a0
+[ Shop Info ]           | [ User Info ]
+[ 000010500 ]           | [ 000010504 ]
+[ Large  ] :         19 | [ Money ]     :  9887
+[ Medium ] :         47 | < Shopping History >
+[ Small  ] :         18 | < Item Id   > :     Medium >
+[ Level  ] :       Gold | < Item num  > :          1 >
+[ Exp    ] :       3709 | < Seller Id > :        145 >
+======================================================
+======================================================
+[ Dram Id ] : 161/@000a1
+[ Shop Info ]           | [ User Info ]
+[ 000010508 ]           | [ 00001050c ]
+[ Large  ] :         32 | [ Money ]     :  2216
+[ Medium ] :         13 | < Shopping History >
+[ Small  ] :         24 | < Item Id   > :      Large >
+[ Level  ] :       Gold | < Item num  > :          8 >
+[ Exp    ] :       3899 | < Seller Id > :        134 >
+======================================================
+======================================================
+[ Dram Id ] : 162/@000a2
+[ Shop Info ]           | [ User Info ]
+[ 000010510 ]           | [ 000010514 ]
+[ Large  ] :         34 | [ Money ]     :  1606
+[ Medium ] :         28 | < Shopping History >
+[ Small  ] :          6 | < Item Id   > :      Large >
+[ Level  ] :   Platinum | < Item num  > :          9 >
+[ Exp    ] :          0 | < Seller Id > :         11 >
+======================================================
+======================================================
+[ Dram Id ] : 163/@000a3
+[ Shop Info ]           | [ User Info ]
+[ 000010518 ]           | [ 00001051c ]
+[ Large  ] :         33 | [ Money ]     :   887
+[ Medium ] :          7 | < Shopping History >
+[ Small  ] :         26 | < Item Id   > :      Small >
+[ Level  ] :       Gold | < Item num  > :         10 >
+[ Exp    ] :       3397 | < Seller Id > :        132 >
+======================================================
+======================================================
+[ Dram Id ] : 164/@000a4
+[ Shop Info ]           | [ User Info ]
+[ 000010520 ]           | [ 000010524 ]
+[ Large  ] :         39 | [ Money ]     :  3409
+[ Medium ] :         31 | < Shopping History >
+[ Small  ] :         44 | < Item Id   > :      Small >
+[ Level  ] :   Platinum | < Item num  > :          2 >
+[ Exp    ] :          0 | < Seller Id > :         71 >
+======================================================
+======================================================
+[ Dram Id ] : 165/@000a5
+[ Shop Info ]           | [ User Info ]
+[ 000010528 ]           | [ 00001052c ]
+[ Large  ] :         13 | [ Money ]     :  9794
+[ Medium ] :         11 | < Shopping History >
+[ Small  ] :         42 | < Item Id   > :      Small >
+[ Level  ] :     Copper | < Item num  > :          6 >
+[ Exp    ] :        486 | < Seller Id > :        218 >
+======================================================
+======================================================
+[ Dram Id ] : 166/@000a6
+[ Shop Info ]           | [ User Info ]
+[ 000010530 ]           | [ 000010534 ]
+[ Large  ] :          6 | [ Money ]     :   547
+[ Medium ] :          3 | < Shopping History >
+[ Small  ] :          1 | < Item Id   > :      Large >
+[ Level  ] :     Silver | < Item num  > :          2 >
+[ Exp    ] :        366 | < Seller Id > :        117 >
+======================================================
+======================================================
+[ Dram Id ] : 167/@000a7
+[ Shop Info ]           | [ User Info ]
+[ 000010538 ]           | [ 00001053c ]
+[ Large  ] :         12 | [ Money ]     :  5437
+[ Medium ] :         37 | < Shopping History >
+[ Small  ] :         38 | < Item Id   > :      Small >
+[ Level  ] :       Gold | < Item num  > :         13 >
+[ Exp    ] :       1200 | < Seller Id > :        178 >
+======================================================
+======================================================
+[ Dram Id ] : 168/@000a8
+[ Shop Info ]           | [ User Info ]
+[ 000010540 ]           | [ 000010544 ]
+[ Large  ] :         50 | [ Money ]     :   638
+[ Medium ] :         40 | < Shopping History >
+[ Small  ] :         44 | < Item Id   > :      Small >
+[ Level  ] :     Silver | < Item num  > :          2 >
+[ Exp    ] :       2089 | < Seller Id > :        250 >
+======================================================
+======================================================
+[ Dram Id ] : 169/@000a9
+[ Shop Info ]           | [ User Info ]
+[ 000010548 ]           | [ 00001054c ]
+[ Large  ] :         22 | [ Money ]     :   817
+[ Medium ] :          2 | < Shopping History >
+[ Small  ] :         34 | < Item Id   > :      Small >
+[ Level  ] :     Silver | < Item num  > :         12 >
+[ Exp    ] :       1935 | < Seller Id > :         35 >
+======================================================
+======================================================
+[ Dram Id ] : 170/@000aa
+[ Shop Info ]           | [ User Info ]
+[ 000010550 ]           | [ 000010554 ]
+[ Large  ] :          6 | [ Money ]     :  7784
+[ Medium ] :          8 | < Shopping History >
+[ Small  ] :          9 | < Item Id   > :     Medium >
+[ Level  ] :   Platinum | < Item num  > :          2 >
+[ Exp    ] :          0 | < Seller Id > :          2 >
+======================================================
+======================================================
+[ Dram Id ] : 171/@000ab
+[ Shop Info ]           | [ User Info ]
+[ 000010558 ]           | [ 00001055c ]
+[ Large  ] :         24 | [ Money ]     :  9578
+[ Medium ] :          3 | < Shopping History >
+[ Small  ] :         30 | < Item Id   > :      Small >
+[ Level  ] :     Silver | < Item num  > :         13 >
+[ Exp    ] :       1883 | < Seller Id > :         94 >
+======================================================
+======================================================
+[ Dram Id ] : 172/@000ac
+[ Shop Info ]           | [ User Info ]
+[ 000010560 ]           | [ 000010564 ]
+[ Large  ] :          7 | [ Money ]     :  3835
+[ Medium ] :          1 | < Shopping History >
+[ Small  ] :         50 | < Item Id   > :     Medium >
+[ Level  ] :       Gold | < Item num  > :          6 >
+[ Exp    ] :       1361 | < Seller Id > :         96 >
+======================================================
+======================================================
+[ Dram Id ] : 173/@000ad
+[ Shop Info ]           | [ User Info ]
+[ 000010568 ]           | [ 00001056c ]
+[ Large  ] :         21 | [ Money ]     :  4794
+[ Medium ] :         44 | < Shopping History >
+[ Small  ] :         17 | < Item Id   > :      Large >
+[ Level  ] :       Gold | < Item num  > :          3 >
+[ Exp    ] :       3052 | < Seller Id > :         38 >
+======================================================
+======================================================
+[ Dram Id ] : 174/@000ae
+[ Shop Info ]           | [ User Info ]
+[ 000010570 ]           | [ 000010574 ]
+[ Large  ] :          2 | [ Money ]     :  2732
+[ Medium ] :         27 | < Shopping History >
+[ Small  ] :         22 | < Item Id   > :      Large >
+[ Level  ] :   Platinum | < Item num  > :          2 >
+[ Exp    ] :          0 | < Seller Id > :        142 >
+======================================================
+======================================================
+[ Dram Id ] : 175/@000af
+[ Shop Info ]           | [ User Info ]
+[ 000010578 ]           | [ 00001057c ]
+[ Large  ] :         32 | [ Money ]     :   808
+[ Medium ] :         23 | < Shopping History >
+[ Small  ] :         19 | < Item Id   > :      Large >
+[ Level  ] :   Platinum | < Item num  > :          7 >
+[ Exp    ] :          0 | < Seller Id > :        159 >
+======================================================
+======================================================
+[ Dram Id ] : 176/@000b0
+[ Shop Info ]           | [ User Info ]
+[ 000010580 ]           | [ 000010584 ]
+[ Large  ] :         36 | [ Money ]     :  2653
+[ Medium ] :         27 | < Shopping History >
+[ Small  ] :         30 | < Item Id   > :      Small >
+[ Level  ] :       Gold | < Item num  > :         11 >
+[ Exp    ] :       2417 | < Seller Id > :         29 >
+======================================================
+======================================================
+[ Dram Id ] : 177/@000b1
+[ Shop Info ]           | [ User Info ]
+[ 000010588 ]           | [ 00001058c ]
+[ Large  ] :         50 | [ Money ]     :  4824
+[ Medium ] :         37 | < Shopping History >
+[ Small  ] :         38 | < Item Id   > :     Medium >
+[ Level  ] :       Gold | < Item num  > :          8 >
+[ Exp    ] :       2295 | < Seller Id > :        180 >
+======================================================
+======================================================
+[ Dram Id ] : 178/@000b2
+[ Shop Info ]           | [ User Info ]
+[ 000010590 ]           | [ 000010594 ]
+[ Large  ] :         44 | [ Money ]     :  8495
+[ Medium ] :         20 | < Shopping History >
+[ Small  ] :         49 | < Item Id   > :      Large >
+[ Level  ] :     Copper | < Item num  > :         10 >
+[ Exp    ] :        790 | < Seller Id > :         43 >
+======================================================
+======================================================
+[ Dram Id ] : 179/@000b3
+[ Shop Info ]           | [ User Info ]
+[ 000010598 ]           | [ 00001059c ]
+[ Large  ] :         10 | [ Money ]     :  3867
+[ Medium ] :         22 | < Shopping History >
+[ Small  ] :          6 | < Item Id   > :     Medium >
+[ Level  ] :   Platinum | < Item num  > :         11 >
+[ Exp    ] :          0 | < Seller Id > :         70 >
+======================================================
+======================================================
+[ Dram Id ] : 180/@000b4
+[ Shop Info ]           | [ User Info ]
+[ 0000105a0 ]           | [ 0000105a4 ]
+[ Large  ] :         10 | [ Money ]     :  9072
+[ Medium ] :          3 | < Shopping History >
+[ Small  ] :         39 | < Item Id   > :      Large >
+[ Level  ] :   Platinum | < Item num  > :          3 >
+[ Exp    ] :          0 | < Seller Id > :        238 >
+======================================================
+======================================================
+[ Dram Id ] : 181/@000b5
+[ Shop Info ]           | [ User Info ]
+[ 0000105a8 ]           | [ 0000105ac ]
+[ Large  ] :         42 | [ Money ]     :  2672
+[ Medium ] :         25 | < Shopping History >
+[ Small  ] :         16 | < Item Id   > :      Large >
+[ Level  ] :     Silver | < Item num  > :          1 >
+[ Exp    ] :       1280 | < Seller Id > :         26 >
+======================================================
+======================================================
+[ Dram Id ] : 182/@000b6
+[ Shop Info ]           | [ User Info ]
+[ 0000105b0 ]           | [ 0000105b4 ]
+[ Large  ] :         29 | [ Money ]     :  9612
+[ Medium ] :          4 | < Shopping History >
+[ Small  ] :         46 | < Item Id   > :      Small >
+[ Level  ] :     Silver | < Item num  > :          3 >
+[ Exp    ] :       1739 | < Seller Id > :         51 >
+======================================================
+======================================================
+[ Dram Id ] : 183/@000b7
+[ Shop Info ]           | [ User Info ]
+[ 0000105b8 ]           | [ 0000105bc ]
+[ Large  ] :          7 | [ Money ]     :  7549
+[ Medium ] :         31 | < Shopping History >
+[ Small  ] :          1 | < Item Id   > :      Small >
+[ Level  ] :     Copper | < Item num  > :          9 >
+[ Exp    ] :        436 | < Seller Id > :        141 >
+======================================================
+======================================================
+[ Dram Id ] : 184/@000b8
+[ Shop Info ]           | [ User Info ]
+[ 0000105c0 ]           | [ 0000105c4 ]
+[ Large  ] :          6 | [ Money ]     :   860
+[ Medium ] :         13 | < Shopping History >
+[ Small  ] :         44 | < Item Id   > :      Small >
+[ Level  ] :   Platinum | < Item num  > :          2 >
+[ Exp    ] :          0 | < Seller Id > :         89 >
+======================================================
+======================================================
+[ Dram Id ] : 185/@000b9
+[ Shop Info ]           | [ User Info ]
+[ 0000105c8 ]           | [ 0000105cc ]
+[ Large  ] :         26 | [ Money ]     :  7747
+[ Medium ] :          4 | < Shopping History >
+[ Small  ] :         37 | < Item Id   > :     Medium >
+[ Level  ] :     Silver | < Item num  > :          6 >
+[ Exp    ] :       1267 | < Seller Id > :         75 >
+======================================================
+======================================================
+[ Dram Id ] : 186/@000ba
+[ Shop Info ]           | [ User Info ]
+[ 0000105d0 ]           | [ 0000105d4 ]
+[ Large  ] :         44 | [ Money ]     :  7158
+[ Medium ] :          2 | < Shopping History >
+[ Small  ] :         37 | < Item Id   > :     Medium >
+[ Level  ] :     Silver | < Item num  > :          6 >
+[ Exp    ] :       2176 | < Seller Id > :          5 >
+======================================================
+======================================================
+[ Dram Id ] : 187/@000bb
+[ Shop Info ]           | [ User Info ]
+[ 0000105d8 ]           | [ 0000105dc ]
+[ Large  ] :          8 | [ Money ]     :  6650
+[ Medium ] :          7 | < Shopping History >
+[ Small  ] :          9 | < Item Id   > :      Large >
+[ Level  ] :   Platinum | < Item num  > :          6 >
+[ Exp    ] :          0 | < Seller Id > :        106 >
+======================================================
+======================================================
+[ Dram Id ] : 188/@000bc
+[ Shop Info ]           | [ User Info ]
+[ 0000105e0 ]           | [ 0000105e4 ]
+[ Large  ] :         36 | [ Money ]     :  9978
+[ Medium ] :         29 | < Shopping History >
+[ Small  ] :         36 | < Item Id   > :      Small >
+[ Level  ] :     Copper | < Item num  > :          1 >
+[ Exp    ] :        543 | < Seller Id > :         90 >
+======================================================
+======================================================
+[ Dram Id ] : 189/@000bd
+[ Shop Info ]           | [ User Info ]
+[ 0000105e8 ]           | [ 0000105ec ]
+[ Large  ] :         24 | [ Money ]     :  7580
+[ Medium ] :         20 | < Shopping History >
+[ Small  ] :         12 | < Item Id   > :     Medium >
+[ Level  ] :     Silver | < Item num  > :         12 >
+[ Exp    ] :       1414 | < Seller Id > :         48 >
+======================================================
+======================================================
+[ Dram Id ] : 190/@000be
+[ Shop Info ]           | [ User Info ]
+[ 0000105f0 ]           | [ 0000105f4 ]
+[ Large  ] :         37 | [ Money ]     :  1283
+[ Medium ] :         48 | < Shopping History >
+[ Small  ] :         23 | < Item Id   > :      Large >
+[ Level  ] :     Copper | < Item num  > :          6 >
+[ Exp    ] :        647 | < Seller Id > :         83 >
+======================================================
+======================================================
+[ Dram Id ] : 191/@000bf
+[ Shop Info ]           | [ User Info ]
+[ 0000105f8 ]           | [ 0000105fc ]
+[ Large  ] :         50 | [ Money ]     :  6293
+[ Medium ] :         24 | < Shopping History >
+[ Small  ] :          4 | < Item Id   > :      Large >
+[ Level  ] :     Copper | < Item num  > :          7 >
+[ Exp    ] :        417 | < Seller Id > :        217 >
+======================================================
+======================================================
+[ Dram Id ] : 192/@000c0
+[ Shop Info ]           | [ User Info ]
+[ 000010600 ]           | [ 000010604 ]
+[ Large  ] :          7 | [ Money ]     :  9058
+[ Medium ] :         40 | < Shopping History >
+[ Small  ] :         41 | < Item Id   > :      Small >
+[ Level  ] :       Gold | < Item num  > :         11 >
+[ Exp    ] :       2445 | < Seller Id > :        240 >
+======================================================
+======================================================
+[ Dram Id ] : 193/@000c1
+[ Shop Info ]           | [ User Info ]
+[ 000010608 ]           | [ 00001060c ]
+[ Large  ] :         30 | [ Money ]     :  1552
+[ Medium ] :         32 | < Shopping History >
+[ Small  ] :         15 | < Item Id   > :      Large >
+[ Level  ] :   Platinum | < Item num  > :         12 >
+[ Exp    ] :          0 | < Seller Id > :        236 >
+======================================================
+======================================================
+[ Dram Id ] : 194/@000c2
+[ Shop Info ]           | [ User Info ]
+[ 000010610 ]           | [ 000010614 ]
+[ Large  ] :          2 | [ Money ]     :  1794
+[ Medium ] :         25 | < Shopping History >
+[ Small  ] :         19 | < Item Id   > :      Large >
+[ Level  ] :     Copper | < Item num  > :         12 >
+[ Exp    ] :        143 | < Seller Id > :         81 >
+======================================================
+======================================================
+[ Dram Id ] : 195/@000c3
+[ Shop Info ]           | [ User Info ]
+[ 000010618 ]           | [ 00001061c ]
+[ Large  ] :         34 | [ Money ]     :  8937
+[ Medium ] :         43 | < Shopping History >
+[ Small  ] :         36 | < Item Id   > :     Medium >
+[ Level  ] :     Silver | < Item num  > :         10 >
+[ Exp    ] :       2410 | < Seller Id > :        235 >
+======================================================
+======================================================
+[ Dram Id ] : 196/@000c4
+[ Shop Info ]           | [ User Info ]
+[ 000010620 ]           | [ 000010624 ]
+[ Large  ] :         21 | [ Money ]     :  4396
+[ Medium ] :         35 | < Shopping History >
+[ Small  ] :         47 | < Item Id   > :      Large >
+[ Level  ] :     Copper | < Item num  > :          5 >
+[ Exp    ] :        992 | < Seller Id > :         18 >
+======================================================
+======================================================
+[ Dram Id ] : 197/@000c5
+[ Shop Info ]           | [ User Info ]
+[ 000010628 ]           | [ 00001062c ]
+[ Large  ] :         49 | [ Money ]     :   576
+[ Medium ] :          3 | < Shopping History >
+[ Small  ] :          8 | < Item Id   > :     Medium >
+[ Level  ] :       Gold | < Item num  > :          5 >
+[ Exp    ] :        351 | < Seller Id > :         85 >
+======================================================
+======================================================
+[ Dram Id ] : 198/@000c6
+[ Shop Info ]           | [ User Info ]
+[ 000010630 ]           | [ 000010634 ]
+[ Large  ] :         12 | [ Money ]     :  8173
+[ Medium ] :          5 | < Shopping History >
+[ Small  ] :         17 | < Item Id   > :     Medium >
+[ Level  ] :     Silver | < Item num  > :         12 >
+[ Exp    ] :       2205 | < Seller Id > :         90 >
+======================================================
+======================================================
+[ Dram Id ] : 199/@000c7
+[ Shop Info ]           | [ User Info ]
+[ 000010638 ]           | [ 00001063c ]
+[ Large  ] :         44 | [ Money ]     :  1555
+[ Medium ] :         10 | < Shopping History >
+[ Small  ] :         18 | < Item Id   > :     Medium >
+[ Level  ] :     Silver | < Item num  > :         10 >
+[ Exp    ] :        255 | < Seller Id > :        140 >
+======================================================
+======================================================
+[ Dram Id ] : 200/@000c8
+[ Shop Info ]           | [ User Info ]
+[ 000010640 ]           | [ 000010644 ]
+[ Large  ] :         47 | [ Money ]     :  5366
+[ Medium ] :         19 | < Shopping History >
+[ Small  ] :         46 | < Item Id   > :      Small >
+[ Level  ] :   Platinum | < Item num  > :          9 >
+[ Exp    ] :          0 | < Seller Id > :         82 >
+======================================================
+======================================================
+[ Dram Id ] : 201/@000c9
+[ Shop Info ]           | [ User Info ]
+[ 000010648 ]           | [ 00001064c ]
+[ Large  ] :         39 | [ Money ]     :  6280
+[ Medium ] :         49 | < Shopping History >
+[ Small  ] :         32 | < Item Id   > :      Large >
+[ Level  ] :   Platinum | < Item num  > :          4 >
+[ Exp    ] :          0 | < Seller Id > :        103 >
+======================================================
+======================================================
+[ Dram Id ] : 202/@000ca
+[ Shop Info ]           | [ User Info ]
+[ 000010650 ]           | [ 000010654 ]
+[ Large  ] :         41 | [ Money ]     :  1982
+[ Medium ] :         43 | < Shopping History >
+[ Small  ] :         26 | < Item Id   > :      Large >
+[ Level  ] :     Silver | < Item num  > :         10 >
+[ Exp    ] :        215 | < Seller Id > :         20 >
+======================================================
+======================================================
+[ Dram Id ] : 203/@000cb
+[ Shop Info ]           | [ User Info ]
+[ 000010658 ]           | [ 00001065c ]
+[ Large  ] :          8 | [ Money ]     :  9924
+[ Medium ] :         22 | < Shopping History >
+[ Small  ] :         18 | < Item Id   > :      Small >
+[ Level  ] :     Silver | < Item num  > :          5 >
+[ Exp    ] :       1614 | < Seller Id > :         98 >
+======================================================
+======================================================
+[ Dram Id ] : 204/@000cc
+[ Shop Info ]           | [ User Info ]
+[ 000010660 ]           | [ 000010664 ]
+[ Large  ] :         25 | [ Money ]     :  2121
+[ Medium ] :         29 | < Shopping History >
+[ Small  ] :         39 | < Item Id   > :     Medium >
+[ Level  ] :     Copper | < Item num  > :          2 >
+[ Exp    ] :        593 | < Seller Id > :        152 >
+======================================================
+======================================================
+[ Dram Id ] : 205/@000cd
+[ Shop Info ]           | [ User Info ]
+[ 000010668 ]           | [ 00001066c ]
+[ Large  ] :         46 | [ Money ]     :  3916
+[ Medium ] :         31 | < Shopping History >
+[ Small  ] :          8 | < Item Id   > :      Small >
+[ Level  ] :       Gold | < Item num  > :         12 >
+[ Exp    ] :       2995 | < Seller Id > :          4 >
+======================================================
+======================================================
+[ Dram Id ] : 206/@000ce
+[ Shop Info ]           | [ User Info ]
+[ 000010670 ]           | [ 000010674 ]
+[ Large  ] :         35 | [ Money ]     :  3626
+[ Medium ] :          2 | < Shopping History >
+[ Small  ] :          3 | < Item Id   > :      Small >
+[ Level  ] :     Silver | < Item num  > :          3 >
+[ Exp    ] :       1750 | < Seller Id > :         15 >
+======================================================
+======================================================
+[ Dram Id ] : 207/@000cf
+[ Shop Info ]           | [ User Info ]
+[ 000010678 ]           | [ 00001067c ]
+[ Large  ] :         36 | [ Money ]     :  7326
+[ Medium ] :         29 | < Shopping History >
+[ Small  ] :          5 | < Item Id   > :     Medium >
+[ Level  ] :     Silver | < Item num  > :          1 >
+[ Exp    ] :       1017 | < Seller Id > :         45 >
+======================================================
+======================================================
+[ Dram Id ] : 208/@000d0
+[ Shop Info ]           | [ User Info ]
+[ 000010680 ]           | [ 000010684 ]
+[ Large  ] :          6 | [ Money ]     :  6317
+[ Medium ] :          3 | < Shopping History >
+[ Small  ] :          2 | < Item Id   > :      Small >
+[ Level  ] :   Platinum | < Item num  > :          1 >
+[ Exp    ] :          0 | < Seller Id > :        163 >
+======================================================
+======================================================
+[ Dram Id ] : 209/@000d1
+[ Shop Info ]           | [ User Info ]
+[ 000010688 ]           | [ 00001068c ]
+[ Large  ] :         30 | [ Money ]     :  8710
+[ Medium ] :         12 | < Shopping History >
+[ Small  ] :         24 | < Item Id   > :      Large >
+[ Level  ] :   Platinum | < Item num  > :         10 >
+[ Exp    ] :          0 | < Seller Id > :        182 >
+======================================================
+======================================================
+[ Dram Id ] : 210/@000d2
+[ Shop Info ]           | [ User Info ]
+[ 000010690 ]           | [ 000010694 ]
+[ Large  ] :         32 | [ Money ]     :  9361
+[ Medium ] :         15 | < Shopping History >
+[ Small  ] :         47 | < Item Id   > :      Large >
+[ Level  ] :     Silver | < Item num  > :          6 >
+[ Exp    ] :        663 | < Seller Id > :         75 >
+======================================================
+======================================================
+[ Dram Id ] : 211/@000d3
+[ Shop Info ]           | [ User Info ]
+[ 000010698 ]           | [ 00001069c ]
+[ Large  ] :         17 | [ Money ]     :  4380
+[ Medium ] :         35 | < Shopping History >
+[ Small  ] :         24 | < Item Id   > :      Large >
+[ Level  ] :     Copper | < Item num  > :          5 >
+[ Exp    ] :        541 | < Seller Id > :        162 >
+======================================================
+======================================================
+[ Dram Id ] : 212/@000d4
+[ Shop Info ]           | [ User Info ]
+[ 0000106a0 ]           | [ 0000106a4 ]
+[ Large  ] :         24 | [ Money ]     :  2251
+[ Medium ] :         40 | < Shopping History >
+[ Small  ] :          8 | < Item Id   > :     Medium >
+[ Level  ] :   Platinum | < Item num  > :          7 >
+[ Exp    ] :          0 | < Seller Id > :        224 >
+======================================================
+======================================================
+[ Dram Id ] : 213/@000d5
+[ Shop Info ]           | [ User Info ]
+[ 0000106a8 ]           | [ 0000106ac ]
+[ Large  ] :          4 | [ Money ]     :  7855
+[ Medium ] :         45 | < Shopping History >
+[ Small  ] :         15 | < Item Id   > :     Medium >
+[ Level  ] :     Copper | < Item num  > :          9 >
+[ Exp    ] :        398 | < Seller Id > :         60 >
+======================================================
+======================================================
+[ Dram Id ] : 214/@000d6
+[ Shop Info ]           | [ User Info ]
+[ 0000106b0 ]           | [ 0000106b4 ]
+[ Large  ] :         37 | [ Money ]     :  5182
+[ Medium ] :         22 | < Shopping History >
+[ Small  ] :         29 | < Item Id   > :      Large >
+[ Level  ] :   Platinum | < Item num  > :          5 >
+[ Exp    ] :          0 | < Seller Id > :        137 >
+======================================================
+======================================================
+[ Dram Id ] : 215/@000d7
+[ Shop Info ]           | [ User Info ]
+[ 0000106b8 ]           | [ 0000106bc ]
+[ Large  ] :         30 | [ Money ]     :  6016
+[ Medium ] :         18 | < Shopping History >
+[ Small  ] :         42 | < Item Id   > :      Small >
+[ Level  ] :       Gold | < Item num  > :          5 >
+[ Exp    ] :       3650 | < Seller Id > :         52 >
+======================================================
+======================================================
+[ Dram Id ] : 216/@000d8
+[ Shop Info ]           | [ User Info ]
+[ 0000106c0 ]           | [ 0000106c4 ]
+[ Large  ] :         50 | [ Money ]     :  5869
+[ Medium ] :          5 | < Shopping History >
+[ Small  ] :         26 | < Item Id   > :      Large >
+[ Level  ] :       Gold | < Item num  > :          5 >
+[ Exp    ] :       2257 | < Seller Id > :        132 >
+======================================================
+======================================================
+[ Dram Id ] : 217/@000d9
+[ Shop Info ]           | [ User Info ]
+[ 0000106c8 ]           | [ 0000106cc ]
+[ Large  ] :         13 | [ Money ]     :  3904
+[ Medium ] :         16 | < Shopping History >
+[ Small  ] :         46 | < Item Id   > :      Small >
+[ Level  ] :     Silver | < Item num  > :          6 >
+[ Exp    ] :       1452 | < Seller Id > :        150 >
+======================================================
+======================================================
+[ Dram Id ] : 218/@000da
+[ Shop Info ]           | [ User Info ]
+[ 0000106d0 ]           | [ 0000106d4 ]
+[ Large  ] :         29 | [ Money ]     :  4138
+[ Medium ] :         25 | < Shopping History >
+[ Small  ] :         31 | < Item Id   > :      Small >
+[ Level  ] :     Silver | < Item num  > :          8 >
+[ Exp    ] :        111 | < Seller Id > :        134 >
+======================================================
+======================================================
+[ Dram Id ] : 219/@000db
+[ Shop Info ]           | [ User Info ]
+[ 0000106d8 ]           | [ 0000106dc ]
+[ Large  ] :         32 | [ Money ]     :  8024
+[ Medium ] :         17 | < Shopping History >
+[ Small  ] :          6 | < Item Id   > :      Large >
+[ Level  ] :       Gold | < Item num  > :          4 >
+[ Exp    ] :       3335 | < Seller Id > :        135 >
+======================================================
+======================================================
+[ Dram Id ] : 220/@000dc
+[ Shop Info ]           | [ User Info ]
+[ 0000106e0 ]           | [ 0000106e4 ]
+[ Large  ] :         18 | [ Money ]     :  8914
+[ Medium ] :         33 | < Shopping History >
+[ Small  ] :         41 | < Item Id   > :      Small >
+[ Level  ] :   Platinum | < Item num  > :         10 >
+[ Exp    ] :          0 | < Seller Id > :        173 >
+======================================================
+======================================================
+[ Dram Id ] : 221/@000dd
+[ Shop Info ]           | [ User Info ]
+[ 0000106e8 ]           | [ 0000106ec ]
+[ Large  ] :          8 | [ Money ]     :  5350
+[ Medium ] :         39 | < Shopping History >
+[ Small  ] :         19 | < Item Id   > :      Small >
+[ Level  ] :       Gold | < Item num  > :          7 >
+[ Exp    ] :        742 | < Seller Id > :         76 >
+======================================================
+======================================================
+[ Dram Id ] : 222/@000de
+[ Shop Info ]           | [ User Info ]
+[ 0000106f0 ]           | [ 0000106f4 ]
+[ Large  ] :         31 | [ Money ]     :  2076
+[ Medium ] :          5 | < Shopping History >
+[ Small  ] :         45 | < Item Id   > :      Small >
+[ Level  ] :       Gold | < Item num  > :          6 >
+[ Exp    ] :       2013 | < Seller Id > :        119 >
+======================================================
+======================================================
+[ Dram Id ] : 223/@000df
+[ Shop Info ]           | [ User Info ]
+[ 0000106f8 ]           | [ 0000106fc ]
+[ Large  ] :         10 | [ Money ]     :  3373
+[ Medium ] :         10 | < Shopping History >
+[ Small  ] :         26 | < Item Id   > :     Medium >
+[ Level  ] :   Platinum | < Item num  > :          4 >
+[ Exp    ] :          0 | < Seller Id > :         59 >
+======================================================
+======================================================
+[ Dram Id ] : 224/@000e0
+[ Shop Info ]           | [ User Info ]
+[ 000010700 ]           | [ 000010704 ]
+[ Large  ] :         30 | [ Money ]     :  7151
+[ Medium ] :          1 | < Shopping History >
+[ Small  ] :         44 | < Item Id   > :      Large >
+[ Level  ] :   Platinum | < Item num  > :          4 >
+[ Exp    ] :          0 | < Seller Id > :         86 >
+======================================================
+======================================================
+[ Dram Id ] : 225/@000e1
+[ Shop Info ]           | [ User Info ]
+[ 000010708 ]           | [ 00001070c ]
+[ Large  ] :         28 | [ Money ]     :  5729
+[ Medium ] :         11 | < Shopping History >
+[ Small  ] :         48 | < Item Id   > :      Small >
+[ Level  ] :     Copper | < Item num  > :          7 >
+[ Exp    ] :        926 | < Seller Id > :         43 >
+======================================================
+======================================================
+[ Dram Id ] : 226/@000e2
+[ Shop Info ]           | [ User Info ]
+[ 000010710 ]           | [ 000010714 ]
+[ Large  ] :         41 | [ Money ]     :  2732
+[ Medium ] :         37 | < Shopping History >
+[ Small  ] :         10 | < Item Id   > :     Medium >
+[ Level  ] :       Gold | < Item num  > :          1 >
+[ Exp    ] :       2420 | < Seller Id > :         99 >
+======================================================
+======================================================
+[ Dram Id ] : 227/@000e3
+[ Shop Info ]           | [ User Info ]
+[ 000010718 ]           | [ 00001071c ]
+[ Large  ] :         27 | [ Money ]     :  2727
+[ Medium ] :         44 | < Shopping History >
+[ Small  ] :         41 | < Item Id   > :      Large >
+[ Level  ] :     Copper | < Item num  > :         12 >
+[ Exp    ] :        426 | < Seller Id > :        228 >
+======================================================
+======================================================
+[ Dram Id ] : 228/@000e4
+[ Shop Info ]           | [ User Info ]
+[ 000010720 ]           | [ 000010724 ]
+[ Large  ] :         47 | [ Money ]     :  2286
+[ Medium ] :         18 | < Shopping History >
+[ Small  ] :         27 | < Item Id   > :      Small >
+[ Level  ] :     Silver | < Item num  > :         10 >
+[ Exp    ] :       1843 | < Seller Id > :         39 >
+======================================================
+======================================================
+[ Dram Id ] : 229/@000e5
+[ Shop Info ]           | [ User Info ]
+[ 000010728 ]           | [ 00001072c ]
+[ Large  ] :         41 | [ Money ]     :  2938
+[ Medium ] :         46 | < Shopping History >
+[ Small  ] :         12 | < Item Id   > :      Small >
+[ Level  ] :     Copper | < Item num  > :         12 >
+[ Exp    ] :        676 | < Seller Id > :        216 >
+======================================================
+======================================================
+[ Dram Id ] : 230/@000e6
+[ Shop Info ]           | [ User Info ]
+[ 000010730 ]           | [ 000010734 ]
+[ Large  ] :          7 | [ Money ]     :  1475
+[ Medium ] :         35 | < Shopping History >
+[ Small  ] :         34 | < Item Id   > :     Medium >
+[ Level  ] :   Platinum | < Item num  > :         13 >
+[ Exp    ] :          0 | < Seller Id > :        239 >
+======================================================
+======================================================
+[ Dram Id ] : 231/@000e7
+[ Shop Info ]           | [ User Info ]
+[ 000010738 ]           | [ 00001073c ]
+[ Large  ] :         14 | [ Money ]     :  7892
+[ Medium ] :          2 | < Shopping History >
+[ Small  ] :         30 | < Item Id   > :     Medium >
+[ Level  ] :   Platinum | < Item num  > :          2 >
+[ Exp    ] :          0 | < Seller Id > :        164 >
+======================================================
+======================================================
+[ Dram Id ] : 232/@000e8
+[ Shop Info ]           | [ User Info ]
+[ 000010740 ]           | [ 000010744 ]
+[ Large  ] :         35 | [ Money ]     :  2587
+[ Medium ] :         20 | < Shopping History >
+[ Small  ] :         27 | < Item Id   > :     Medium >
+[ Level  ] :     Silver | < Item num  > :          4 >
+[ Exp    ] :        438 | < Seller Id > :        159 >
+======================================================
+======================================================
+[ Dram Id ] : 233/@000e9
+[ Shop Info ]           | [ User Info ]
+[ 000010748 ]           | [ 00001074c ]
+[ Large  ] :         23 | [ Money ]     :  1813
+[ Medium ] :         37 | < Shopping History >
+[ Small  ] :          8 | < Item Id   > :     Medium >
+[ Level  ] :       Gold | < Item num  > :          7 >
+[ Exp    ] :        525 | < Seller Id > :        239 >
+======================================================
+======================================================
+[ Dram Id ] : 234/@000ea
+[ Shop Info ]           | [ User Info ]
+[ 000010750 ]           | [ 000010754 ]
+[ Large  ] :         37 | [ Money ]     :  4621
+[ Medium ] :          3 | < Shopping History >
+[ Small  ] :          3 | < Item Id   > :      Small >
+[ Level  ] :       Gold | < Item num  > :          6 >
+[ Exp    ] :       3539 | < Seller Id > :         72 >
+======================================================
+======================================================
+[ Dram Id ] : 235/@000eb
+[ Shop Info ]           | [ User Info ]
+[ 000010758 ]           | [ 00001075c ]
+[ Large  ] :         17 | [ Money ]     :  7817
+[ Medium ] :         11 | < Shopping History >
+[ Small  ] :         12 | < Item Id   > :     Medium >
+[ Level  ] :     Copper | < Item num  > :          5 >
+[ Exp    ] :         50 | < Seller Id > :        174 >
+======================================================
+======================================================
+[ Dram Id ] : 236/@000ec
+[ Shop Info ]           | [ User Info ]
+[ 000010760 ]           | [ 000010764 ]
+[ Large  ] :         33 | [ Money ]     :  7611
+[ Medium ] :         48 | < Shopping History >
+[ Small  ] :          2 | < Item Id   > :      Small >
+[ Level  ] :   Platinum | < Item num  > :         10 >
+[ Exp    ] :          0 | < Seller Id > :        123 >
+======================================================
+======================================================
+[ Dram Id ] : 237/@000ed
+[ Shop Info ]           | [ User Info ]
+[ 000010768 ]           | [ 00001076c ]
+[ Large  ] :          4 | [ Money ]     :   115
+[ Medium ] :         32 | < Shopping History >
+[ Small  ] :         23 | < Item Id   > :     Medium >
+[ Level  ] :       Gold | < Item num  > :          9 >
+[ Exp    ] :       1877 | < Seller Id > :         44 >
+======================================================
+======================================================
+[ Dram Id ] : 238/@000ee
+[ Shop Info ]           | [ User Info ]
+[ 000010770 ]           | [ 000010774 ]
+[ Large  ] :         48 | [ Money ]     :  4489
+[ Medium ] :          6 | < Shopping History >
+[ Small  ] :         36 | < Item Id   > :      Large >
+[ Level  ] :   Platinum | < Item num  > :         11 >
+[ Exp    ] :          0 | < Seller Id > :         97 >
+======================================================
+======================================================
+[ Dram Id ] : 239/@000ef
+[ Shop Info ]           | [ User Info ]
+[ 000010778 ]           | [ 00001077c ]
+[ Large  ] :         49 | [ Money ]     :  5337
+[ Medium ] :          3 | < Shopping History >
+[ Small  ] :         42 | < Item Id   > :     Medium >
+[ Level  ] :     Silver | < Item num  > :          1 >
+[ Exp    ] :       2193 | < Seller Id > :        178 >
+======================================================
+======================================================
+[ Dram Id ] : 240/@000f0
+[ Shop Info ]           | [ User Info ]
+[ 000010780 ]           | [ 000010784 ]
+[ Large  ] :          2 | [ Money ]     :  8371
+[ Medium ] :         36 | < Shopping History >
+[ Small  ] :         46 | < Item Id   > :      Small >
+[ Level  ] :     Copper | < Item num  > :          1 >
+[ Exp    ] :        722 | < Seller Id > :        195 >
+======================================================
+======================================================
+[ Dram Id ] : 241/@000f1
+[ Shop Info ]           | [ User Info ]
+[ 000010788 ]           | [ 00001078c ]
+[ Large  ] :         10 | [ Money ]     :  1458
+[ Medium ] :         10 | < Shopping History >
+[ Small  ] :         50 | < Item Id   > :      Small >
+[ Level  ] :   Platinum | < Item num  > :          6 >
+[ Exp    ] :          0 | < Seller Id > :          9 >
+======================================================
+======================================================
+[ Dram Id ] : 242/@000f2
+[ Shop Info ]           | [ User Info ]
+[ 000010790 ]           | [ 000010794 ]
+[ Large  ] :         40 | [ Money ]     :  9249
+[ Medium ] :          5 | < Shopping History >
+[ Small  ] :         15 | < Item Id   > :      Large >
+[ Level  ] :   Platinum | < Item num  > :          5 >
+[ Exp    ] :          0 | < Seller Id > :          3 >
+======================================================
+======================================================
+[ Dram Id ] : 243/@000f3
+[ Shop Info ]           | [ User Info ]
+[ 000010798 ]           | [ 00001079c ]
+[ Large  ] :         25 | [ Money ]     :  6005
+[ Medium ] :         37 | < Shopping History >
+[ Small  ] :         39 | < Item Id   > :      Small >
+[ Level  ] :     Silver | < Item num  > :          7 >
+[ Exp    ] :        919 | < Seller Id > :         70 >
+======================================================
+======================================================
+[ Dram Id ] : 244/@000f4
+[ Shop Info ]           | [ User Info ]
+[ 0000107a0 ]           | [ 0000107a4 ]
+[ Large  ] :         45 | [ Money ]     :  2714
+[ Medium ] :         18 | < Shopping History >
+[ Small  ] :         33 | < Item Id   > :     Medium >
+[ Level  ] :   Platinum | < Item num  > :          2 >
+[ Exp    ] :          0 | < Seller Id > :         40 >
+======================================================
+======================================================
+[ Dram Id ] : 245/@000f5
+[ Shop Info ]           | [ User Info ]
+[ 0000107a8 ]           | [ 0000107ac ]
+[ Large  ] :         33 | [ Money ]     :  8239
+[ Medium ] :         29 | < Shopping History >
+[ Small  ] :         32 | < Item Id   > :      Small >
+[ Level  ] :   Platinum | < Item num  > :         10 >
+[ Exp    ] :          0 | < Seller Id > :        150 >
+======================================================
+======================================================
+[ Dram Id ] : 246/@000f6
+[ Shop Info ]           | [ User Info ]
+[ 0000107b0 ]           | [ 0000107b4 ]
+[ Large  ] :         40 | [ Money ]     :  9666
+[ Medium ] :         15 | < Shopping History >
+[ Small  ] :         41 | < Item Id   > :      Small >
+[ Level  ] :   Platinum | < Item num  > :          4 >
+[ Exp    ] :          0 | < Seller Id > :         13 >
+======================================================
+======================================================
+[ Dram Id ] : 247/@000f7
+[ Shop Info ]           | [ User Info ]
+[ 0000107b8 ]           | [ 0000107bc ]
+[ Large  ] :         33 | [ Money ]     :  4208
+[ Medium ] :         34 | < Shopping History >
+[ Small  ] :         32 | < Item Id   > :     Medium >
+[ Level  ] :       Gold | < Item num  > :          7 >
+[ Exp    ] :       3882 | < Seller Id > :         31 >
+======================================================
+======================================================
+[ Dram Id ] : 248/@000f8
+[ Shop Info ]           | [ User Info ]
+[ 0000107c0 ]           | [ 0000107c4 ]
+[ Large  ] :         14 | [ Money ]     :  2588
+[ Medium ] :          2 | < Shopping History >
+[ Small  ] :         42 | < Item Id   > :     Medium >
+[ Level  ] :       Gold | < Item num  > :          1 >
+[ Exp    ] :       1550 | < Seller Id > :        114 >
+======================================================
+======================================================
+[ Dram Id ] : 249/@000f9
+[ Shop Info ]           | [ User Info ]
+[ 0000107c8 ]           | [ 0000107cc ]
+[ Large  ] :         34 | [ Money ]     :  4604
+[ Medium ] :         46 | < Shopping History >
+[ Small  ] :         43 | < Item Id   > :      Small >
+[ Level  ] :   Platinum | < Item num  > :         10 >
+[ Exp    ] :          0 | < Seller Id > :        148 >
+======================================================
+======================================================
+[ Dram Id ] : 250/@000fa
+[ Shop Info ]           | [ User Info ]
+[ 0000107d0 ]           | [ 0000107d4 ]
+[ Large  ] :         21 | [ Money ]     :  5609
+[ Medium ] :         44 | < Shopping History >
+[ Small  ] :         37 | < Item Id   > :      Small >
+[ Level  ] :       Gold | < Item num  > :          9 >
+[ Exp    ] :       3359 | < Seller Id > :        149 >
+======================================================
+======================================================
+[ Dram Id ] : 251/@000fb
+[ Shop Info ]           | [ User Info ]
+[ 0000107d8 ]           | [ 0000107dc ]
+[ Large  ] :         26 | [ Money ]     :  4101
+[ Medium ] :         21 | < Shopping History >
+[ Small  ] :         23 | < Item Id   > :     Medium >
+[ Level  ] :       Gold | < Item num  > :          3 >
+[ Exp    ] :       2536 | < Seller Id > :         49 >
+======================================================
+======================================================
+[ Dram Id ] : 252/@000fc
+[ Shop Info ]           | [ User Info ]
+[ 0000107e0 ]           | [ 0000107e4 ]
+[ Large  ] :         21 | [ Money ]     :  6413
+[ Medium ] :         48 | < Shopping History >
+[ Small  ] :         50 | < Item Id   > :     Medium >
+[ Level  ] :   Platinum | < Item num  > :          4 >
+[ Exp    ] :          0 | < Seller Id > :        163 >
+======================================================
+======================================================
+[ Dram Id ] : 253/@000fd
+[ Shop Info ]           | [ User Info ]
+[ 0000107e8 ]           | [ 0000107ec ]
+[ Large  ] :         19 | [ Money ]     :  9626
+[ Medium ] :         15 | < Shopping History >
+[ Small  ] :         22 | < Item Id   > :     Medium >
+[ Level  ] :     Silver | < Item num  > :         13 >
+[ Exp    ] :       2272 | < Seller Id > :        163 >
+======================================================
+======================================================
+[ Dram Id ] : 254/@000fe
+[ Shop Info ]           | [ User Info ]
+[ 0000107f0 ]           | [ 0000107f4 ]
+[ Large  ] :         12 | [ Money ]     :  3734
+[ Medium ] :         36 | < Shopping History >
+[ Small  ] :         29 | < Item Id   > :      Small >
+[ Level  ] :   Platinum | < Item num  > :          9 >
+[ Exp    ] :          0 | < Seller Id > :         25 >
+======================================================
+======================================================
+[ Dram Id ] : 255/@000ff
+[ Shop Info ]           | [ User Info ]
+[ 0000107f8 ]           | [ 0000107fc ]
+[ Large  ] :         40 | [ Money ]     :  7044
+[ Medium ] :         50 | < Shopping History >
+[ Small  ] :         23 | < Item Id   > :      Small >
+[ Level  ] :     Copper | < Item num  > :          8 >
+[ Exp    ] :        166 | < Seller Id > :        210 >
+======================================================

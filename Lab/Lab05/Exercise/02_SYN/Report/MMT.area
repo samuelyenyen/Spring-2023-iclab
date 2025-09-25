@@ -1,0 +1,31 @@
+ 
+****************************************
+Report : area
+Design : MMT
+Version: R-2020.09
+Date   : Sat Mar 25 21:16:22 2023
+****************************************
+
+Library(s) Used:
+
+    slow (File: /RAID2/COURSE/iclab/iclabta01/umc018/Synthesis/slow.db)
+    USERLIB (File: /RAID2/COURSE/iclab/iclab081/Lab05/Exercise/04_MEM/my_SRAM.db)
+
+Number of ports:                         1954
+Number of nets:                         10803
+Number of cells:                         8200
+Number of combinational cells:           7350
+Number of sequential cells:               798
+Number of macros/black boxes:               1
+Number of buf/inv:                       1397
+Number of references:                     122
+
+Combinational area:             167843.492416
+Buf/Inv area:                    15281.482070
+Noncombinational area:           56941.316135
+Macro/Black Box area:           581088.250000
+Net Interconnect area:      undefined  (No wire load specified)
+
+Total cell area:                805873.058552
+Total area:                 undefined
+1

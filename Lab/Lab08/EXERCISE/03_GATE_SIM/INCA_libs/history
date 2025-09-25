@@ -1,0 +1,20 @@
+//
+// File created by:  irun
+// Do not modify this file
+
+s1::(24Apr2023:00:50:18):( irun TESTBED.v -define GATE+NCG -debug -loadpli1 debpli:novas_pli_boot -v /RAID2/COURSE/iclab/iclabta01/umc018/Verilog/umc18_neg.v )
+s2::(24Apr2023:00:50:32):( irun TESTBED.v -define GATE+CG -debug -loadpli1 debpli:novas_pli_boot -v /RAID2/COURSE/iclab/iclabta01/umc018/Verilog/umc18_neg.v -nontcglitch )
+s3::(24Apr2023:00:51:39):( irun TESTBED.v -define GATE+NCG -debug -loadpli1 debpli:novas_pli_boot -v /RAID2/COURSE/iclab/iclabta01/umc018/Verilog/umc18_neg.v )
+s4::(24Apr2023:00:51:58):( irun TESTBED.v -define GATE+CG -debug -loadpli1 debpli:novas_pli_boot -v /RAID2/COURSE/iclab/iclabta01/umc018/Verilog/umc18_neg.v -nontcglitch )
+s5::(24Apr2023:00:52:37):( irun TESTBED.v -define GATE+NCG -debug -loadpli1 debpli:novas_pli_boot -v /RAID2/COURSE/iclab/iclabta01/umc018/Verilog/umc18_neg.v )
+s6::(24Apr2023:00:52:47):( irun TESTBED.v -define GATE+CG -debug -loadpli1 debpli:novas_pli_boot -v /RAID2/COURSE/iclab/iclabta01/umc018/Verilog/umc18_neg.v -nontcglitch )
+s7::(24Apr2023:04:37:01):( irun TESTBED.v -define GATE+NCG -debug -loadpli1 debpli:novas_pli_boot -v /RAID2/COURSE/iclab/iclabta01/umc018/Verilog/umc18_neg.v )
+s8::(24Apr2023:04:37:16):( irun TESTBED.v -define GATE+CG -debug -loadpli1 debpli:novas_pli_boot -v /RAID2/COURSE/iclab/iclabta01/umc018/Verilog/umc18_neg.v -nontcglitch )
+s9::(24Apr2023:04:53:51):( irun TESTBED.v -define GATE+NCG -debug -loadpli1 debpli:novas_pli_boot -v /RAID2/COURSE/iclab/iclabta01/umc018/Verilog/umc18_neg.v )
+s10::(24Apr2023:04:55:10):( irun TESTBED.v -define GATE+CG -debug -loadpli1 debpli:novas_pli_boot -v /RAID2/COURSE/iclab/iclabta01/umc018/Verilog/umc18_neg.v -nontcglitch )
+s11::(24Apr2023:19:14:08):( irun TESTBED.v -define GATE+NCG -debug -loadpli1 debpli:novas_pli_boot -v /RAID2/COURSE/iclab/iclabta01/umc018/Verilog/umc18_neg.v )
+s12::(24Apr2023:19:15:44):( irun TESTBED.v -define GATE+NCG -debug -loadpli1 debpli:novas_pli_boot -v /RAID2/COURSE/iclab/iclabta01/umc018/Verilog/umc18_neg.v )
+s13::(24Apr2023:19:16:24):( irun TESTBED.v -define GATE+NCG -debug -loadpli1 debpli:novas_pli_boot -v /RAID2/COURSE/iclab/iclabta01/umc018/Verilog/umc18_neg.v )
+s14::(24Apr2023:19:16:28):( irun TESTBED.v -define GATE+CG -debug -loadpli1 debpli:novas_pli_boot -v /RAID2/COURSE/iclab/iclabta01/umc018/Verilog/umc18_neg.v -nontcglitch )
+s15::(25Apr2023:13:08:12):( irun TESTBED.v -define GATE+NCG -debug -loadpli1 debpli:novas_pli_boot -v /RAID2/COURSE/iclab/iclabta01/umc018/Verilog/umc18_neg.v )
+s16::(25Apr2023:13:08:19):( irun TESTBED.v -define GATE+CG -debug -loadpli1 debpli:novas_pli_boot -v /RAID2/COURSE/iclab/iclabta01/umc018/Verilog/umc18_neg.v -nontcglitch )

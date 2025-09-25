@@ -1,0 +1,25 @@
+ 
+****************************************
+check_design summary:
+Version:     R-2020.09
+Date:        Sat Mar 18 23:57:39 2023
+****************************************
+
+                   Name                                            Total
+--------------------------------------------------------------------------------
+Cells                                                              11
+    Cells do not drive (LINT-1)                                    11
+--------------------------------------------------------------------------------
+
+Warning: In design 'NN', cell 'C24319' does not drive any nets. (LINT-1)
+Warning: In design 'NN', cell 'C24387' does not drive any nets. (LINT-1)
+Warning: In design 'NN', cell 'C24393' does not drive any nets. (LINT-1)
+Warning: In design 'NN', cell 'C24401' does not drive any nets. (LINT-1)
+Warning: In design 'NN', cell 'C24412' does not drive any nets. (LINT-1)
+Warning: In design 'NN', cell 'C24421' does not drive any nets. (LINT-1)
+Warning: In design 'NN', cell 'C24430' does not drive any nets. (LINT-1)
+Warning: In design 'NN', cell 'C24438' does not drive any nets. (LINT-1)
+Warning: In design 'NN', cell 'C24449' does not drive any nets. (LINT-1)
+Warning: In design 'NN', cell 'C24457' does not drive any nets. (LINT-1)
+Warning: In design 'NN', cell 'C24483' does not drive any nets. (LINT-1)
+1

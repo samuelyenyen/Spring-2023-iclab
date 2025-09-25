@@ -1,0 +1,94 @@
+Information: Updating design information... (UID-85)
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : CC
+Version: R-2020.09
+Date   : Tue Feb 28 14:15:05 2023
+****************************************
+
+Operating Conditions: slow   Library: slow
+Wire Load Model Mode: top
+
+  Startpoint: in_s0[2] (input port)
+  Endpoint: s_id4[1] (output port)
+  Path Group: default
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  input external delay                     0.00       0.00 r
+  in_s0[2] (in)                            0.00       0.00 r
+  U1300/Y (INVXL)                          0.20       0.20 f
+  U1062/Y (OAI22XL)                        0.21       0.40 r
+  U1061/Y (AOI31XL)                        0.09       0.50 f
+  U843/Y (NOR2XL)                          0.25       0.75 r
+  U1034/Y (NAND2XL)                        0.09       0.84 f
+  U1033/Y (NAND2XL)                        0.15       0.99 r
+  U873/Y (OAI31XL)                         0.17       1.16 f
+  U872/Y (AOI21X1)                         0.47       1.64 r
+  U906/Y (INVX1)                           0.28       1.92 f
+  U943/Y (AOI22XL)                         0.35       2.27 r
+  U1036/Y (INVXL)                          0.13       2.40 f
+  U1551/Y (AOI222XL)                       0.60       3.00 r
+  U1552/Y (AOI222XL)                       0.31       3.31 f
+  U1553/Y (AOI222XL)                       0.69       4.00 r
+  U1554/Y (INVXL)                          0.14       4.14 f
+  U850/Y (AOI222XL)                        0.93       5.07 r
+  U870/Y (INVX1)                           0.26       5.34 f
+  U893/Y (AOI221XL)                        0.45       5.79 r
+  U848/Y (NOR2XL)                          0.20       5.99 f
+  U1566/Y (AOI222XL)                       0.55       6.54 r
+  U927/Y (MXI2XL)                          0.35       6.89 f
+  U1567/Y (AOI222XL)                       0.63       7.53 r
+  U1568/Y (AOI222XL)                       0.31       7.84 f
+  U1569/Y (AOI222XL)                       0.69       8.53 r
+  U1571/Y (INVXL)                          0.16       8.69 f
+  U922/Y (OAI222X1)                        0.55       9.25 r
+  U846/Y (INVXL)                           0.32       9.57 f
+  U1099/Y (NAND2XL)                        0.19       9.76 r
+  U1098/Y (OAI211XL)                       0.14       9.90 f
+  U1096/Y (NAND2XL)                        0.20      10.10 r
+  U1579/Y (AOI222XL)                       0.26      10.35 f
+  U1580/Y (AOI222XL)                       0.60      10.95 r
+  U884/Y (AOI222XL)                        0.36      11.31 f
+  U868/Y (AOI221X1)                        0.89      12.20 r
+  U866/Y (INVX2)                           0.33      12.53 f
+  U949/Y (NAND2XL)                         0.20      12.73 r
+  U948/Y (AOI22XL)                         0.17      12.90 f
+  U1175/Y (MXI2XL)                         0.28      13.18 f
+  U1585/Y (AOI222XL)                       0.65      13.83 r
+  U1586/Y (AOI222XL)                       0.34      14.17 f
+  U1587/Y (AOI222XL)                       0.52      14.69 r
+  U1231/Y (AOI32XL)                        0.14      14.83 f
+  U883/Y (AOI21X1)                         0.53      15.36 r
+  U864/Y (INVX2)                           0.22      15.58 f
+  U1265/Y (AOI22XL)                        0.40      15.98 r
+  U1595/Y (AOI222XL)                       0.27      16.25 f
+  U1596/Y (AOI222XL)                       0.60      16.85 r
+  U1179/Y (MXI2XL)                         0.36      17.21 f
+  U1597/Y (AOI222XL)                       0.60      17.81 r
+  U1599/Y (AOI222XL)                       0.30      18.11 f
+  U1600/Y (AOI222XL)                       0.52      18.63 r
+  U1270/Y (OAI22XL)                        0.16      18.79 f
+  U862/Y (AOI31X1)                         0.30      19.09 r
+  U878/Y (INVX1)                           0.20      19.29 f
+  U1275/Y (AOI2BB2XL)                      0.33      19.62 f
+  U1636/Y (AOI22XL)                        0.19      19.82 r
+  s_id4[1] (out)                           0.00      19.82 r
+  data arrival time                                  19.82
+
+  max_delay                               20.00      20.00
+  output external delay                    0.00      20.00
+  data required time                                 20.00
+  -----------------------------------------------------------
+  data required time                                 20.00
+  data arrival time                                 -19.82
+  -----------------------------------------------------------
+  slack (MET)                                         0.18
+
+
+1

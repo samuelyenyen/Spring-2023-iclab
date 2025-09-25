@@ -1,0 +1,152 @@
+
+                                 PrimeTime (R)
+
+              Version P-2019.03-SP5-1 for linux64 - Dec 13, 2019 
+
+                    Copyright (c) 1988 - 2019 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+            or distribution of this software is strictly prohibited.
+#======================================================
+#
+# PrimeTime  Scripts (dctcl mode)
+#
+#======================================================
+#======================================================
+#  1. Set the Power Analysis Mode
+#======================================================
+set power_enable_analysis true
+Information: Checked out license 'PrimePower' (PT-019)
+true
+set power_analysis_mode time_based
+time_based
+set power_report_leakage_breakdowns true
+true
+set power_clock_network_include_register_clock_pin_power false
+false
+#======================================================
+#  2. Read and link the design
+#======================================================
+set search_path { ./                   ./File/ 			      ~iclabta01/umc018/Synthesis/                    /usr/syn/libraries/syn/                 }
+ ./                   ./File/          ~iclabta01/umc018/Synthesis/                    /usr/syn/libraries/syn/                 
+set link_library {* slow.db fast.db }
+* slow.db fast.db 
+set synthetic_library {standard.sldb dw_foundation.sldb}
+standard.sldb dw_foundation.sldb
+set target_library {slow.db fast.db}
+slow.db fast.db
+set DESIGN "SNN"
+SNN
+read_verilog $DESIGN\_SYN.v
+1
+current_design $DESIGN
+Information: current_design won't return any data before link (DES-071)
+link
+Loading verilog file '/RAID2/COURSE/iclab/iclab081/Lab08/EXERCISE/04_PTPX/SNN_SYN.v'
+Loading db file '/RAID2/COURSE/iclab/iclabta01/umc018/Synthesis/slow.db'
+Loading db file '/RAID2/COURSE/iclab/iclabta01/umc018/Synthesis/fast.db'
+Linking design SNN...
+Information: Removing 1 unneeded designs..... (LNK-034)
+Information: 351 (74.68%) library cells are unused in library slow..... (LNK-045)
+Information: 470 (100.00%) library cells are unused in library fast..... (LNK-045)
+Information: total 821 library cells are unused (LNK-046)
+Design 'SNN' was successfully linked.
+Information: There are 18533 leaf cells, ports, hiers and 19417 nets in the design (LNK-047)
+1
+#======================================================
+#  3. Set transition time / annotate parasitics
+#======================================================
+set_input_transition .1 [all_inputs]
+1
+read_sdc $DESIGN\_SYN.sdc
+
+Reading SDC version 2.1...
+Warning: Setting input delay on clock port (clk) relative to a clock (clk) defined at the same port. Command is ignored. (UITE-489)
+1
+1
+read_sdf -load_delay net $DESIGN\_SYN.sdf
+
+****************************************
+Report : read_sdf /RAID2/COURSE/iclab/iclab081/Lab08/EXERCISE/04_PTPX/SNN_SYN.sdf
+	-load_delay net
+	-analysis_type on_chip_variation
+	-min_type sdf_min
+	-max_type sdf_max
+Design : SNN
+Version: P-2019.03-SP5-1
+Date   : Tue Apr 25 13:06:44 2023
+****************************************
+
+        0 error(s)
+        Number of annotated cell delay arcs :    100902
+        Number of annotated net delay arcs  :     52879
+        Number of annotated timing checks   :      4718
+        Number of annotated constraints     :      2352
+        TEMPERATURE: 125.00 (min)  125.00 (max)
+        VOLTAGE    : 1.62 (min)  1.62 (max)
+        PROCESS    : slow (min)  slow (max)
+1
+#======================================================
+#  4. Read Switching Activity File
+#======================================================
+read_vcd -strip_path TESTBED/I_$DESIGN $DESIGN\_SYN_CG.fsdb
+
+======================================================================
+Summary:
+Total number of nets = 19389
+Number of annotated nets = 19257 (99.32%)
+Total number of leaf cells = 18486
+Number of fully annotated leaf cells = 18304 (99.02%)
+======================================================================
+
+1
+#======================================================
+#  5. Perform power analysis
+#======================================================
+check_power
+Warning: Zero transition time will be used at to pins of annotated arcs. Delays on not annotated delay arcs will be estimated using best available slew.  (PTE-066)
+Information: Building multi voltage information for entire design. (MV-022)
+Information: Inferring 7 clock-gating checks. (PTE-017)
+Information: Zero transition time used at to pin of annotated arcs. Delays on not annotated delay arcs will be estimated using best available slew.  (PTE-054)
+Information: Zero transition time used at to pin of annotated arcs. Delays on not annotated delay arcs will be estimated using best available slew.  (PTE-054)
+Information: Checking 'out_of_table_range'.
+Warning: There are 52879 out_of_range ramps.
+Warning: There are 264 out_of_range loads.
+Information: Checking 'missing_table'.
+Information: Checking 'missing_function'.
+0
+update_power
+Information: Running time_based power analysis... (PWR-601)
+Information: Reading vcd file '/RAID2/COURSE/iclab/iclab081/Lab08/EXERCISE/04_PTPX/SNN_SYN_CG.fsdb'
+Information: The waveform options are:
+		File name:	primetime_px.fsdb
+		File format:	fsdb
+		Time interval:	0.001ns
+		Hierarchical level:	all
+
+Information: Power analysis is running, please wait ...
+
+ Last event time =  173.308 ns  Last event time =  232.868 ns  Last event time =  277.087 ns  Last event time =  318.385 ns  Last event time =  345.837 ns  Last event time =  377.982 ns  Last event time =   409.79 ns  Last event time =  438.277 ns  Last event time =  487.401 ns  Last event time =  531.058 ns  Last event time =  605.764 ns  Last event time =  668.199 ns  Last event time =  721.897 ns  Last event time =  765.904 ns  Last event time =  786.954 ns  Last event time =  828.913 ns  Last event time =  856.044 ns  Last event time =  872.263 ns  Last event time =  889.467 ns  Last event time =  930.881 ns  Last event time =   949.14 ns  Last event time =  964.702 ns  Last event time =  993.581 ns  Last event time =  1023.86 ns  Last event time =  1054.44 ns  Last event time =  1098.82 ns  Last event time =  1144.88 ns  Last event time =  1190.31 ns  Last event time =     1338 ns  Last event time =  1426.42 ns  Last event time =   1471.2 ns  Last event time =  1516.01 ns  Last event time =  1535.39 ns  Last event time =  1578.26 ns  Last event time =  1621.26 ns  Last event time =  1668.84 ns  Last event time =   1726.6 ns  Last event time =  1805.05 ns  Last event time =  1876.88 ns  Last event time =  1924.05 ns  Last event time =  1969.66 ns  Last event time =  2000.34 ns  Last event time =   2042.4 ns  Last event time =   2061.6 ns  Last event time =  2088.93 ns  Last event time =  2132.76 ns  Last event time =  2150.51 ns  Last event time =  2177.86 ns  Last event time =   2210.5 ns  Last event time =  2253.96 ns  Last event time =   2312.4 ns  Last event time =  2357.98 ns  Last event time =  2415.66 ns  Last event time =  2610.51 ns  Last event time =  2659.48 ns  Last event time =   2703.9 ns  Last event time =  2747.88 ns  Last event time =   2778.8 ns  Last event time =  2836.97 ns  Last event time =  2869.03 ns  Last event time =  2942.53 ns  Last event time =  3032.98 ns  Last event time =  3106.82 ns  Last event time =  3157.17 ns  Last event time =  3201.43 ns  Last event time =  3243.93 ns  Last event time =  3277.13 ns  Last event time =  3303.71 ns  Last event time =  3333.39 ns  Last event time =     3375 ns  Last event time =  3394.13 ns  Last event time =  3424.64 ns  Last event time =   3468.7 ns  Last event time =  3527.74 ns  Last event time =  3589.01 ns  Last event time =  3705.53 ns  Last event time =  3812.47 ns  Last event time =  3858.25 ns  Last event time =  3905.05 ns  Last event time =  3934.75 ns  Last event time =  3963.58 ns  Last event time =  4008.98 ns  Last event time =   4037.1 ns  Last event time =  4070.63 ns  Last event time =  4127.85 ns  Last event time =  4189.97 ns  Last event time =  4265.03 ns  Last event time =  4322.89 ns  Last event time =  4381.29 ns  Last event time =  4402.63 ns  Last event time =  4444.86 ns  Last event time =  4472.94 ns  Last event time =  4489.81 ns  Last event time =  4532.04 ns  Last event time =  4562.69 ns  Last event time =  4579.26 ns  Last event time =  4611.59 ns  Last event time =  4653.13 ns  Last event time =  4695.54 ns  Last event time =  4745.39 ns  Last event time =  4802.27 ns  Last event time =  4952.85 ns  Last event time =  5027.69 ns  Last event time =  5075.42 ns  Last event time =   5117.8 ns  Last event time =   5147.6 ns  Last event time =  5193.06 ns  Last event time =  5222.37 ns  Last event time =  5268.05 ns  Last event time =  5314.67 ns  Last event time =   5402.1 ns  Last event time =  5464.68 ns  Last event time =  5510.75 ns  Last event time =  5567.87 ns  Last event time =  5610.89 ns  Last event time =  5643.26 ns  Last event time =  5659.17 ns  Last event time =  5676.35 ns  Last event time =  5706.47 ns  Last event time =  5746.97 ns  Last event time =  5766.02 ns  Last event time =   5806.6 ns  Last event time =  5850.31 ns  Last event time =  5884.58 ns  Last event time =  5944.79 ns  Last event time =  6004.42 ns  Last event time =     6196 ns  Last event time =  6256.12 ns  Last event time =  6274.45 ns  Last event time =  6316.48 ns  Last event time =  6336.87 ns  Last event time =   6360.7 ns  Last event time =  6377.89 ns  Last event time =  6409.28 ns  Last event time =  6438.81 ns  Last event time =  6465.98 ns  Last event time =  6510.97 ns  Last event time =  6543.84 ns  Last event time =  6604.06 ns  Last event time =  6677.37 ns  Last event time =  6722.44 ns  Last event time =  6768.18 ns  Last event time =  6798.61 ns  Last event time =  6817.29 ns  Last event time =  6858.68 ns  Last event time =  6877.94 ns  Last event time =  6891.62 ns  Last event time =  6917.03 ns  Last event time =  6945.64 ns  Last event time =  6966.18 ns  Last event time =  6990.62 ns  Last event time =  6997.18 ns  Last event time =  7025.98 ns  Last event time =  7065.83 ns  Last event time =  7097.47 ns  Last event time =  7144.57 ns  Last event time =  7188.37 ns  Last event time =  7220.14 ns  Last event time =  7322.51 ns  Last event time =  7398.14 ns  Last event time =  7443.58 ns  Last event time =  7474.18 ns  Last event time =  7506.56 ns  Last event time =  7533.29 ns  Last event time =  7550.75 ns  Last event time =  7593.61 ns  Last event time =  7623.88 ns  Last event time =  7639.57 ns  Last event time =  7669.87 ns  Last event time =  7713.31 ns  Last event time =  7758.77 ns  Last event time =  7819.74 ns  Last event time =  7879.24 ns  Last event time =  7922.94 ns  Last event time =  7969.03 ns  Last event time =  7997.39 ns  Last event time =  8028.22 ns  Last event time =  8058.14 ns  Last event time =  8074.26 ns  Last event time =   8090.3 ns  Last event time =  8119.92 ns  Last event time =  8151.12 ns  Last event time =  8178.07 ns  Last event time =   8207.4 ns  Last event time =  8238.14 ns  Last event time =   8268.8 ns  Last event time =  8311.78 ns  Last event time =  8358.42 ns  Last event time =   8402.9 ns  Last event time =     8550 ns  Last event time =  8627.66 ns  Last event time =  8661.96 ns  Last event time =  8704.05 ns  Last event time =  8733.94 ns  Last event time =  8750.99 ns  Last event time =  8778.51 ns  Last event time =  8821.82 ns  Last event time =  8839.05 ns  Last event time =  8855.28 ns  Last event time =  8898.84 ns  Last event time =  8941.39 ns  Last event time =  8974.88 ns  Last event time =  9034.75 ns  Last event time =  9094.07 ns  Last event time =  9125.25 ns  Last event time =  9170.08 ns  Last event time =  9200.15 ns  Last event time =  9241.91 ns  Last event time =  9273.22 ns  Last event time =  9288.95 ns  Last event time =  9304.99 ns  Last event time =  9333.35 ns  Last event time =  9363.68 ns  Last event time =   9381.4 ns  Last event time =  9408.51 ns  Last event time =  9438.58 ns  Last event time =  9467.72 ns  Last event time =  9498.44 ns  Last event time =  9545.13 ns  Last event time =   9587.7 ns  Last event time =  9619.87 ns  Last event time =  9767.49 ns  Last event time =  9844.78 ns  Last event time =  9875.35 ns  Last event time =  9917.68 ns  Last event time =  9948.64 ns  Last event time =  9965.38 ns  Last event time =  9990.89 ns  Last event time =  10021.9 ns  Last event time =  10052.2 ns  Last event time =  10068.4 ns  Last event time =  10098.6 ns  Last event time =  10140.8 ns  Last event time =  10173.7 ns  Last event time =  10233.2 ns  Last event time =  10292.1 ns  Last event time =  10324.8 ns  Last event time =  10369.4 ns  Last event time =  10413.4 ns  Last event time =  10432.1 ns  Last event time =  10472.7 ns  Last event time =    10491 ns  Last event time =  10506.9 ns  Last event time =  10532.6 ns  Last event time =  10563.3 ns  Last event time =  10591.4 ns  Last event time =  10607.4 ns  Last event time =  10624.4 ns  Last event time =  10654.5 ns  Last event time =    10686 ns  Last event time =    10728 ns  Last event time =  10774.6 ns  Last event time =  10818.4 ns  Last event time =  10848.1 ns  Last event time =  11012.4 ns  Last event time =  11074.3 ns  Last event time =  11106.2 ns  Last event time =  11150.4 ns  Last event time =  11178.3 ns  Last event time =  11194.5 ns  Last event time =    11223 ns  Last event time =  11254.7 ns  Last event time =  11282.7 ns  Last event time =  11313.2 ns  Last event time =  11357.7 ns  Last event time =  11400.6 ns  Last event time =  11464.4 ns  Last event time =  11523.7 ns  Last event time =  11566.3 ns  Last event time =  11613.2 ns  Last event time =  11640.9 ns  Last event time =  11672.8 ns  Last event time =  11703.2 ns  Last event time =  11719.5 ns  Last event time =  11735.9 ns  Last event time =  11765.4 ns  Last event time =  11796.3 ns  Last event time =  11821.7 ns  Last event time =  11838.7 ns  Last event time =  11869.3 ns  Last event time =  11911.7 ns  Last event time =    11943 ns  Last event time =  12002.4 ns  Last event time =  12035.6 ns  Last event time =  12064.7 ns Information: analysis is done for time window (0ns - 12172.5ns)
+
+Information: Total simulation time = 12172.500000 ns
+1
+#======================================================
+#  6. Generate Power Report
+#======================================================
+# BUG command 
+set_power_analysis_options -waveform_interval 1 -waveform_format out -waveform_output vcd
+# vcd.out
+report_power > Report/$DESIGN\_CG_POWER 
+ Last event time =  155.537 ns  Last event time =  228.875 ns  Last event time =  272.825 ns  Last event time =  317.057 ns  Last event time =  334.206 ns  Last event time =  364.367 ns  Last event time =  408.137 ns  Last event time =  425.646 ns  Last event time =  483.628 ns  Last event time =  527.179 ns  Last event time =  593.021 ns  Last event time =  663.295 ns  Last event time =  707.571 ns  Last event time =  753.873 ns  Last event time =  784.266 ns  Last event time =  817.881 ns  Last event time =  845.346 ns  Last event time =  861.589 ns  Last event time =  887.808 ns  Last event time =  918.294 ns  Last event time =  947.924 ns  Last event time =  963.539 ns  Last event time =  990.388 ns  Last event time =   1020.7 ns  Last event time =  1052.68 ns  Last event time =  1084.24 ns  Last event time =  1142.34 ns  Last event time =  1186.27 ns  Last event time =   1322.2 ns  Last event time =  1413.66 ns  Last event time =  1455.67 ns  Last event time =   1504.1 ns  Last event time =  1532.63 ns  Last event time =  1564.26 ns  Last event time =  1608.64 ns  Last event time =  1653.65 ns  Last event time =  1712.47 ns  Last event time =  1789.52 ns  Last event time =   1863.7 ns  Last event time =  1909.13 ns  Last event time =  1956.86 ns  Last event time =  1996.85 ns  Last event time =  2030.01 ns  Last event time =   2059.3 ns  Last event time =  2087.18 ns  Last event time =  2119.49 ns  Last event time =  2148.79 ns  Last event time =  2166.34 ns  Last event time =   2207.5 ns  Last event time =  2250.92 ns  Last event time =  2285.94 ns  Last event time =  2344.99 ns  Last event time =  2402.88 ns  Last event time =  2585.31 ns  Last event time =  2657.19 ns  Last event time =  2689.01 ns  Last event time =  2736.28 ns  Last event time =  2766.61 ns  Last event time =  2823.61 ns  Last event time =  2855.84 ns  Last event time =  2927.64 ns  Last event time =  3006.01 ns  Last event time =  3093.82 ns  Last event time =  3140.24 ns  Last event time =  3198.01 ns  Last event time =  3230.07 ns  Last event time =  3274.24 ns  Last event time =  3300.67 ns  Last event time =  3320.63 ns  Last event time =  3363.53 ns  Last event time =  3392.62 ns  Last event time =  3422.14 ns  Last event time =  3455.55 ns  Last event time =  3512.59 ns  Last event time =  3574.96 ns  Last event time =  3633.53 ns  Last event time =  3784.81 ns  Last event time =  3845.98 ns  Last event time =  3901.09 ns  Last event time =  3932.81 ns  Last event time =  3960.43 ns  Last event time =  3995.84 ns  Last event time =  4025.95 ns  Last event time =  4056.22 ns  Last event time =   4114.2 ns  Last event time =  4171.62 ns  Last event time =  4250.45 ns  Last event time =  4309.68 ns  Last event time =  4368.81 ns  Last event time =  4399.12 ns  Last event time =  4441.78 ns  Last event time =  4470.99 ns  Last event time =  4488.17 ns  Last event time =  4518.59 ns  Last event time =  4551.03 ns  Last event time =  4577.73 ns  Last event time =  4608.65 ns  Last event time =  4641.05 ns  Last event time =  4682.66 ns  Last event time =   4741.9 ns  Last event time =  4788.31 ns  Last event time =  4925.53 ns  Last event time =  5014.29 ns  Last event time =  5060.89 ns  Last event time =  5115.42 ns  Last event time =  5135.06 ns  Last event time =  5179.88 ns  Last event time =  5210.62 ns  Last event time =   5253.7 ns  Last event time =  5310.68 ns  Last event time =  5375.69 ns  Last event time =  5451.34 ns  Last event time =  5506.64 ns  Last event time =  5555.23 ns  Last event time =  5597.33 ns  Last event time =  5640.34 ns  Last event time =  5657.99 ns  Last event time =   5674.1 ns  Last event time =  5702.91 ns  Last event time =  5735.03 ns  Last event time =  5763.93 ns  Last event time =  5794.28 ns  Last event time =   5837.6 ns  Last event time =  5871.25 ns  Last event time =  5941.98 ns  Last event time =  5990.95 ns  Last event time =   6181.3 ns  Last event time =  6243.82 ns  Last event time =  6272.54 ns  Last event time =  6304.38 ns  Last event time =  6334.59 ns  Last event time =  6350.45 ns  Last event time =  6376.69 ns  Last event time =  6406.04 ns  Last event time =  6437.08 ns  Last event time =  6454.28 ns  Last event time =  6498.04 ns  Last event time =  6540.48 ns  Last event time =  6586.63 ns  Last event time =  6663.26 ns  Last event time =  6709.07 ns  Last event time =  6753.94 ns  Last event time =  6796.96 ns  Last event time =  6814.58 ns  Last event time =  6847.62 ns  Last event time =  6875.09 ns  Last event time =  6890.02 ns  Last event time =  6905.41 ns  Last event time =  6934.06 ns  Last event time =  6963.81 ns  Last event time =  6980.48 ns  Last event time =  6995.21 ns  Last event time =   7023.8 ns  Last event time =  7054.22 ns  Last event time =  7085.18 ns  Last event time =  7129.52 ns  Last event time =  7175.13 ns  Last event time =     7218 ns  Last event time =  7245.89 ns  Last event time =  7383.23 ns  Last event time =  7431.54 ns  Last event time =  7461.86 ns  Last event time =  7503.53 ns  Last event time =  7531.18 ns  Last event time =   7548.9 ns  Last event time =  7579.25 ns  Last event time =  7622.49 ns  Last event time =  7638.38 ns  Last event time =   7666.9 ns  Last event time =  7700.94 ns  Last event time =  7745.05 ns  Last event time =   7805.8 ns  Last event time =   7866.8 ns  Last event time =  7909.64 ns  Last event time =  7966.87 ns  Last event time =  7985.55 ns  Last event time =   8014.2 ns  Last event time =  8047.29 ns  Last event time =  8072.92 ns  Last event time =  8088.84 ns  Last event time =  8117.39 ns  Last event time =  8148.65 ns  Last event time =  8167.09 ns  Last event time =  8194.07 ns  Last event time =  8225.06 ns  Last event time =  8266.18 ns  Last event time =  8298.13 ns  Last event time =   8345.7 ns  Last event time =  8390.32 ns  Last event time =  8431.77 ns  Last event time =  8612.26 ns  Last event time =  8659.21 ns  Last event time =  8690.37 ns  Last event time =  8732.18 ns  Last event time =  8749.17 ns  Last event time =  8776.17 ns  Last event time =   8808.9 ns  Last event time =   8837.7 ns  Last event time =  8853.66 ns  Last event time =  8885.29 ns  Last event time =  8928.44 ns  Last event time =  8970.88 ns  Last event time =  9021.56 ns  Last event time =  9080.26 ns  Last event time =  9123.18 ns  Last event time =  9157.87 ns  Last event time =  9198.39 ns  Last event time =  9227.65 ns  Last event time =   9270.4 ns  Last event time =  9287.81 ns  Last event time =   9303.6 ns  Last event time =  9321.13 ns  Last event time =  9362.41 ns  Last event time =  9379.24 ns  Last event time =  9406.12 ns  Last event time =  9428.04 ns  Last event time =  9455.49 ns  Last event time =   9485.6 ns  Last event time =  9541.18 ns  Last event time =  9574.96 ns  Last event time =  9617.65 ns  Last event time =  9737.19 ns  Last event time =   9828.9 ns  Last event time =   9873.4 ns  Last event time =  9903.55 ns  Last event time =  9946.21 ns  Last event time =  9963.74 ns  Last event time =  9979.92 ns  Last event time =  10008.9 ns  Last event time =  10040.8 ns  Last event time =  10066.2 ns  Last event time =  10085.3 ns  Last event time =  10129.1 ns  Last event time =  10161.5 ns  Last event time =  10219.4 ns  Last event time =  10278.4 ns  Last event time =  10322.3 ns  Last event time =  10355.3 ns  Last event time =  10410.5 ns  Last event time =  10429.6 ns  Last event time =  10460.6 ns  Last event time =  10489.2 ns  Last event time =  10505.1 ns  Last event time =  10521.9 ns  Last event time =  10549.9 ns  Last event time =  10580.1 ns  Last event time =  10596.9 ns  Last event time =  10622.6 ns  Last event time =  10652.2 ns  Last event time =    10683 ns  Last event time =    10715 ns  Last event time =  10771.3 ns  Last event time =  10804.2 ns  Last event time =  10837.2 ns  Last event time =  10986.2 ns  Last event time =  11060.5 ns  Last event time =  11103.1 ns  Last event time =  11147.4 ns  Last event time =  11176.9 ns  Last event time =  11192.9 ns  Last event time =  11210.6 ns  Last event time =  11252.5 ns  Last event time =  11271.6 ns  Last event time =  11299.3 ns  Last event time =  11344.4 ns  Last event time =  11387.6 ns  Last event time =  11450.2 ns  Last event time =    11510 ns  Last event time =  11553.4 ns  Last event time =  11599.5 ns  Last event time =    11630 ns  Last event time =    11659 ns  Last event time =    11691 ns  Last event time =  11718.2 ns  Last event time =  11734.1 ns  Last event time =  11762.8 ns  Last event time =  11793.9 ns  Last event time =  11810.8 ns  Last event time =  11835.9 ns  Last event time =  11866.4 ns  Last event time =  11898.7 ns  Last event time =  11929.9 ns  Last event time =  11988.7 ns  Last event time =  12033.2 ns  Last event time =  12062.9 ns exit
+Information: Defining new variable 'DESIGN'. (CMD-041)
+Information: Defining new variable 'synthetic_library'. (CMD-041)
+
+Timing updates: 1 (1 implicit, 0 explicit) (0 incremental, 1 full, 0 logical)
+Noise updates: 0 (0 implicit, 0 explicit) (0 incremental, 0 full)
+Maximum memory usage for this session: 1366.79 MB
+CPU usage for this session: 19 seconds 
+Elapsed time for this session: 28 seconds
+Diagnostics summary: 2 warnings, 15 informationals
+
+Thank you for using pt_shell!

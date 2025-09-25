@@ -1,0 +1,375 @@
+
+                           Design Compiler Graphical 
+                                 DC Ultra (TM)
+                                  DFTMAX (TM)
+                              Power Compiler (TM)
+                                 DesignWare (R)
+                                 DC Expert (TM)
+                               Design Vision (TM)
+                               HDL Compiler (TM)
+                               VHDL Compiler (TM)
+                                  DFT Compiler
+                               Design Compiler(R)
+
+                 Version R-2020.09 for linux64 - Aug 26, 2020 
+
+                    Copyright (c) 1988 - 2020 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+            or distribution of this software is strictly prohibited.
+Initializing...
+#======================================================
+#
+# Synopsys Synthesis Scripts (Design Vision dctcl mode)
+#
+#======================================================
+#======================================================
+#  Set Libraries
+#======================================================
+set search_path {./../01_RTL                    ~iclabta01/umc018/Synthesis}
+./../01_RTL                    ~iclabta01/umc018/Synthesis
+#/usr/syn/libraries/syn/                    #/usr/syn/dw/ }
+set synthetic_library {dw_foundation.sldb}
+dw_foundation.sldb
+set link_library {* dw_foundation.sldb standard.sldb slow.db}
+* dw_foundation.sldb standard.sldb slow.db
+set target_library {slow.db}
+slow.db
+#======================================================
+#  Global Parameters
+#======================================================
+set DESIGN "CC"
+CC
+set MAX_Delay 20
+20
+#======================================================
+#  Read RTL Code
+#======================================================
+read_sverilog {$DESIGN\.v}
+Loading db file '/RAID2/EDA/synopsys/synthesis/2020.09/libraries/syn/dw_foundation.sldb'
+Loading db file '/RAID2/EDA/synopsys/synthesis/2020.09/libraries/syn/standard.sldb'
+Loading db file '/RAID2/COURSE/iclab/iclabta01/umc018/Synthesis/slow.db'
+Loading db file '/RAID2/EDA/synopsys/synthesis/2020.09/libraries/syn/gtech.db'
+  Loading link library 'slow'
+  Loading link library 'gtech'
+Loading sverilog file '/RAID2/COURSE/iclab/iclab081/Lab01/Exercise/01_RTL/CC.v'
+Detecting input file type automatically (-rtl or -netlist).
+Reading with Presto HDL Compiler (equivalent to -rtl option).
+Running PRESTO HDLC
+Compiling source file /RAID2/COURSE/iclab/iclab081/Lab01/Exercise/01_RTL/CC.v
+Warning:  /RAID2/COURSE/iclab/iclab081/Lab01/Exercise/01_RTL/CC.v:54: unsigned to signed assignment occurs. (VER-318)
+Warning:  /RAID2/COURSE/iclab/iclab081/Lab01/Exercise/01_RTL/CC.v:55: unsigned to signed assignment occurs. (VER-318)
+Warning:  /RAID2/COURSE/iclab/iclab081/Lab01/Exercise/01_RTL/CC.v:56: unsigned to signed assignment occurs. (VER-318)
+Warning:  /RAID2/COURSE/iclab/iclab081/Lab01/Exercise/01_RTL/CC.v:57: unsigned to signed assignment occurs. (VER-318)
+Warning:  /RAID2/COURSE/iclab/iclab081/Lab01/Exercise/01_RTL/CC.v:58: unsigned to signed assignment occurs. (VER-318)
+Warning:  /RAID2/COURSE/iclab/iclab081/Lab01/Exercise/01_RTL/CC.v:59: unsigned to signed assignment occurs. (VER-318)
+Warning:  /RAID2/COURSE/iclab/iclab081/Lab01/Exercise/01_RTL/CC.v:60: unsigned to signed assignment occurs. (VER-318)
+Warning:  /RAID2/COURSE/iclab/iclab081/Lab01/Exercise/01_RTL/CC.v:68: unsigned to signed assignment occurs. (VER-318)
+Warning:  /RAID2/COURSE/iclab/iclab081/Lab01/Exercise/01_RTL/CC.v:69: unsigned to signed assignment occurs. (VER-318)
+Warning:  /RAID2/COURSE/iclab/iclab081/Lab01/Exercise/01_RTL/CC.v:91: signed to unsigned part selection occurs. (VER-318)
+Warning:  /RAID2/COURSE/iclab/iclab081/Lab01/Exercise/01_RTL/CC.v:92: signed to unsigned part selection occurs. (VER-318)
+Warning:  /RAID2/COURSE/iclab/iclab081/Lab01/Exercise/01_RTL/CC.v:93: signed to unsigned part selection occurs. (VER-318)
+Warning:  /RAID2/COURSE/iclab/iclab081/Lab01/Exercise/01_RTL/CC.v:94: signed to unsigned part selection occurs. (VER-318)
+Warning:  /RAID2/COURSE/iclab/iclab081/Lab01/Exercise/01_RTL/CC.v:95: signed to unsigned part selection occurs. (VER-318)
+Warning:  /RAID2/COURSE/iclab/iclab081/Lab01/Exercise/01_RTL/CC.v:96: signed to unsigned part selection occurs. (VER-318)
+Warning:  /RAID2/COURSE/iclab/iclab081/Lab01/Exercise/01_RTL/CC.v:97: signed to unsigned part selection occurs. (VER-318)
+Warning:  /RAID2/COURSE/iclab/iclab081/Lab01/Exercise/01_RTL/CC.v:91: signed to unsigned part selection occurs. (VER-318)
+
+Statistics for case statements in always block at line 72 in file
+	'/RAID2/COURSE/iclab/iclab081/Lab01/Exercise/01_RTL/CC.v'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|            73            |    auto/auto     |
+===============================================
+Presto compilation completed successfully.
+Current design is now '/RAID2/COURSE/iclab/iclab081/Lab01/Exercise/01_RTL/CC.db:CC'
+Loaded 3 designs.
+Current design is 'CC'.
+CC sorting comparator
+current_design $DESIGN
+Current design is 'CC'.
+{CC}
+#======================================================
+#  Global Setting
+#======================================================
+#set_operating_conditions -max slow -min fast
+#======================================================
+#  Set Design Constraints
+#======================================================
+set_max_delay $MAX_Delay -from [all_inputs] -to [all_outputs]
+1
+#======================================================
+#  Optimization
+#======================================================
+uniquify
+Information: Uniquified 19 instances of design 'comparator'. (OPT-1056)
+1
+set_fix_multiple_port_nets -all -buffer_constants
+1
+compile_ultra
+Information: Performing power optimization. (PWR-850)
+Alib files are up-to-date.
+Information: Evaluating DesignWare library utilization. (UISN-27)
+
+============================================================================
+| DesignWare Building Block Library  |         Version         | Available |
+============================================================================
+| Basic DW Building Blocks           | Q-2019.12-DWBB_201912.0 |     *     |
+| Licensed DW Building Blocks        | Q-2019.12-DWBB_201912.0 |     *     |
+============================================================================
+
+Information: Sequential output inversion is enabled.  SVF file must be used for formal verification. (OPT-1208)
+
+Information: There are 158 potential problems in your design. Please run 'check_design' for more information. (LINT-99)
+
+  Simplifying Design 'CC'
+
+Loaded alib file './alib-52/slow.db.alib'
+  Building model 'DW01_NAND2'
+Information: Ungrouping hierarchy my_sorting before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy my_sorting/cp1 before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy my_sorting/cp19 before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy my_sorting/cp18 before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy my_sorting/cp17 before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy my_sorting/cp16 before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy my_sorting/cp15 before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy my_sorting/cp14 before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy my_sorting/cp13 before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy my_sorting/cp12 before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy my_sorting/cp11 before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy my_sorting/cp10 before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy my_sorting/cp9 before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy my_sorting/cp8 before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy my_sorting/cp7 before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy my_sorting/cp6 before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy my_sorting/cp5 before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy my_sorting/cp4 before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy my_sorting/cp3 before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy my_sorting/cp2 before Pass 1 (OPT-776)
+Information: Ungrouping 20 of 21 hierarchies before Pass 1 (OPT-775)
+Information: State dependent leakage is now switched from on to off.
+
+  Beginning Pass 1 Mapping
+  ------------------------
+  Processing 'CC'
+Information: Added key list 'DesignWare' to design 'CC'. (DDB-72)
+ Implement Synthetic for 'CC'.
+  Processing 'CC_DW_div_tc_J1_0'
+  Processing 'CC_DW01_absval_J1_0'
+  Processing 'CC_DW01_inc_J1_0'
+
+  Updating timing information
+Information: Updating design information... (UID-85)
+Information: The library cell 'HOLDX1' in the library 'slow' is not characterized for internal power. (PWR-536)
+Information: The target library(s) contains cell(s), other than black boxes, that are not characterized for internal power. (PWR-24)
+
+  Beginning Mapping Optimizations  (Ultra High effort)
+  -------------------------------
+Information: Updating design information... (UID-85)
+
+                                  TOTAL                                                
+   ELAPSED            WORST NEG   SETUP    DESIGN                              LEAKAGE 
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT            POWER  
+  --------- --------- --------- --------- --------- ------------------------- ---------
+    0:00:09   28883.1      0.00       0.0       0.0                           3146095.5000
+    0:00:09   28360.9      0.00       0.0       0.0                           3095156.2500
+
+  Beginning Constant Register Removal
+  -----------------------------------
+    0:00:09   28360.9      0.00       0.0       0.0                           3095156.2500
+    0:00:09   28330.9      0.00       0.0       0.0                           3092847.5000
+
+  Beginning Global Optimizations
+  ------------------------------
+  Numerical Synthesis (Phase 1)
+  Numerical Synthesis (Phase 2)
+  Global Optimization (Phase 1)
+  Global Optimization (Phase 2)
+  Global Optimization (Phase 3)
+  Global Optimization (Phase 4)
+  Global Optimization (Phase 5)
+  Global Optimization (Phase 6)
+  Global Optimization (Phase 7)
+  Global Optimization (Phase 8)
+  Global Optimization (Phase 9)
+  Global Optimization (Phase 10)
+  Global Optimization (Phase 11)
+  Global Optimization (Phase 12)
+  Global Optimization (Phase 13)
+  Global Optimization (Phase 14)
+  Global Optimization (Phase 15)
+  Global Optimization (Phase 16)
+  Global Optimization (Phase 17)
+  Global Optimization (Phase 18)
+  Global Optimization (Phase 19)
+  Global Optimization (Phase 20)
+  Global Optimization (Phase 21)
+  Global Optimization (Phase 22)
+  Global Optimization (Phase 23)
+  Global Optimization (Phase 24)
+  Global Optimization (Phase 25)
+  Global Optimization (Phase 26)
+  Global Optimization (Phase 27)
+  Global Optimization (Phase 28)
+  Global Optimization (Phase 29)
+  Global Optimization (Phase 30)
+
+  Beginning Isolate Ports
+  -----------------------
+
+  Beginning Delay Optimization
+  ----------------------------
+    0:00:09   22579.6      0.00       0.0       0.0                           1974436.3750
+    0:00:09   22579.6      0.00       0.0       0.0                           1974436.3750
+    0:00:09   22579.6      0.00       0.0       0.0                           1974436.3750
+    0:00:10   22579.6      0.00       0.0       0.0                           1974436.3750
+    0:00:10   22459.9      0.00       0.0       0.0                           1974920.8750
+    0:00:10   22459.9      0.00       0.0       0.0                           1974920.8750
+
+  Beginning WLM Backend Optimization
+  --------------------------------------
+    0:00:10   22300.2      0.00       0.0       0.0                           1927982.3750
+    0:00:10   22300.2      0.00       0.0       0.0                           1927982.3750
+    0:00:10   22300.2      0.00       0.0       0.0                           1927982.3750
+    0:00:10   22270.2      0.00       0.0       0.0                           1736734.1250
+    0:00:10   22270.2      0.00       0.0       0.0                           1736734.1250
+    0:00:10   22270.2      0.00       0.0       0.0                           1736734.1250
+    0:00:10   22270.2      0.00       0.0       0.0                           1736734.1250
+    0:00:10   22270.2      0.00       0.0       0.0                           1736734.1250
+    0:00:10   22270.2      0.00       0.0       0.0                           1736734.1250
+    0:00:10   22270.2      0.00       0.0       0.0                           1736734.1250
+    0:00:10   22270.2      0.00       0.0       0.0                           1736734.1250
+    0:00:10   22270.2      0.00       0.0       0.0                           1736734.1250
+    0:00:10   22270.2      0.00       0.0       0.0                           1736734.1250
+    0:00:10   22270.2      0.00       0.0       0.0                           1736734.1250
+    0:00:10   22270.2      0.00       0.0       0.0                           1736734.1250
+    0:00:10   22270.2      0.00       0.0       0.0                           1736734.1250
+    0:00:10   22270.2      0.00       0.0       0.0                           1736734.1250
+    0:00:10   22270.2      0.00       0.0       0.0                           1736734.1250
+    0:00:10   22270.2      0.00       0.0       0.0                           1736734.1250
+    0:00:10   22270.2      0.00       0.0       0.0                           1736734.1250
+    0:00:10   22270.2      0.00       0.0       0.0                           1736734.1250
+    0:00:10   22270.2      0.00       0.0       0.0                           1736734.1250
+    0:00:10   22270.2      0.00       0.0       0.0                           1736734.1250
+    0:00:10   22270.2      0.00       0.0       0.0                           1736734.1250
+
+
+  Beginning Leakage Power Optimization  (max_leakage_power 0)
+  ------------------------------------
+
+                                  TOTAL                                                
+   ELAPSED            WORST NEG   SETUP    DESIGN                              LEAKAGE 
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT            POWER  
+  --------- --------- --------- --------- --------- ------------------------- ---------
+    0:00:10   22270.2      0.00       0.0       0.0                           1736734.1250
+  Global Optimization (Phase 31)
+  Global Optimization (Phase 32)
+  Global Optimization (Phase 33)
+  Global Optimization (Phase 34)
+  Global Optimization (Phase 35)
+  Global Optimization (Phase 36)
+  Global Optimization (Phase 37)
+  Global Optimization (Phase 38)
+  Global Optimization (Phase 39)
+  Global Optimization (Phase 40)
+  Global Optimization (Phase 41)
+  Global Optimization (Phase 42)
+  Global Optimization (Phase 43)
+    0:00:11   22626.2      0.00       0.0       0.0                           1547595.8750
+    0:00:11   22626.2      0.00       0.0       0.0                           1547595.8750
+    0:00:11   22626.2      0.00       0.0       0.0                           1547595.8750
+    0:00:11   22426.6      0.00       0.0       0.0                           1560234.3750
+    0:00:11   22426.6      0.00       0.0       0.0                           1560234.3750
+    0:00:11   22426.6      0.00       0.0       0.0                           1560234.3750
+    0:00:11   22426.6      0.00       0.0       0.0                           1560234.3750
+    0:00:11   22426.6      0.00       0.0       0.0                           1560234.3750
+    0:00:11   22426.6      0.00       0.0       0.0                           1560234.3750
+    0:00:11   22426.6      0.00       0.0       0.0                           1560234.3750
+    0:00:11   22426.6      0.00       0.0       0.0                           1560234.3750
+    0:00:11   22426.6      0.00       0.0       0.0                           1560234.3750
+    0:00:11   22426.6      0.00       0.0       0.0                           1560234.3750
+    0:00:11   22426.6      0.00       0.0       0.0                           1560234.3750
+    0:00:11   22426.6      0.00       0.0       0.0                           1560234.3750
+    0:00:11   22426.6      0.00       0.0       0.0                           1560234.3750
+    0:00:11   22426.6      0.00       0.0       0.0                           1560234.3750
+    0:00:11   22426.6      0.00       0.0       0.0                           1560234.3750
+    0:00:11   22426.6      0.00       0.0       0.0                           1560234.3750
+    0:00:11   22426.6      0.00       0.0       0.0                           1560234.3750
+    0:00:11   22426.6      0.00       0.0       0.0                           1560234.3750
+    0:00:11   22426.6      0.00       0.0       0.0                           1560234.3750
+
+                                  TOTAL                                                
+   ELAPSED            WORST NEG   SETUP    DESIGN                              LEAKAGE 
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT            POWER  
+  --------- --------- --------- --------- --------- ------------------------- ---------
+    0:00:11   22426.6      0.00       0.0       0.0                           1560234.3750
+    0:00:11   22120.6      0.00       0.0       0.0                           1562736.5000
+    0:00:11   22120.6      0.00       0.0       0.0                           1562736.5000
+    0:00:11   22120.6      0.00       0.0       0.0                           1562736.5000
+    0:00:11   22120.6      0.00       0.0       0.0                           1562736.5000
+    0:00:11   22286.9      0.00       0.0       0.0                           1550287.5000
+    0:00:11   22286.9      0.00       0.0       0.0                           1550287.5000
+    0:00:11   22286.9      0.00       0.0       0.0                           1550287.5000
+    0:00:11   22286.9      0.00       0.0       0.0                           1550287.5000
+    0:00:11   22286.9      0.00       0.0       0.0                           1550287.5000
+    0:00:11   22286.9      0.00       0.0       0.0                           1550287.5000
+Loading db file '/RAID2/COURSE/iclab/iclabta01/umc018/Synthesis/slow.db'
+
+
+Note: Symbol # after min delay cost means estimated hold TNS across all active scenarios 
+
+
+  Optimization Complete
+  ---------------------
+Information: State dependent leakage is now switched from off to on.
+Information: Propagating switching activity (low effort zero delay simulation). (PWR-6)
+Warning: There is no defined clock in the design. (PWR-80)
+1
+#======================================================
+#  Output Reports 
+#======================================================
+report_timing >  Report/$DESIGN\.timing
+report_area -designware >  Report/$DESIGN\.area
+report_resource >  Report/$DESIGN\.resource
+#======================================================
+#  Change Naming Rule
+#======================================================
+set bus_inference_style "%s\[%d\]"
+%s[%d]
+set bus_naming_style "%s\[%d\]"
+%s[%d]
+set hdlout_internal_busses true
+true
+change_names -hierarchy -rule verilog
+1
+define_name_rules name_rule -allowed "a-z A-Z 0-9 _" -max_length 255 -type cell
+1
+define_name_rules name_rule -allowed "a-z A-Z 0-9 _[]" -max_length 255 -type net
+1
+define_name_rules name_rule -map {{"\\*cell\\*" "cell"}}
+1
+change_names -hierarchy -rules name_rule
+1
+#======================================================
+#  Output Results
+#======================================================
+set verilogout_higher_designs_first true
+true
+write -format verilog -output Netlist/$DESIGN\_SYN.v -hierarchy
+Writing verilog file '/RAID2/COURSE/iclab/iclab081/Lab01/Exercise/02_SYN/Netlist/CC_SYN.v'.
+1
+write_sdf -version 3.0 -context verilog -load_delay cell Netlist/$DESIGN\_SYN.sdf -significant_digits 6
+Information: Writing timing information to file '/RAID2/COURSE/iclab/iclab081/Lab01/Exercise/02_SYN/Netlist/CC_SYN.sdf'. (WT-3)
+1
+#======================================================
+#  Finish and Quit
+#======================================================
+exit
+Memory usage for this session 185 Mbytes.
+Memory usage for this session including child processes 205 Mbytes.
+CPU usage for this session 14 seconds ( 0.00 hours ).
+Elapsed time for this session 17 seconds ( 0.00 hours ).
+
+Thank you...

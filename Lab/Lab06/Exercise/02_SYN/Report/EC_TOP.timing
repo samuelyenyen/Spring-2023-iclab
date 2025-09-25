@@ -1,0 +1,165 @@
+Information: Updating design information... (UID-85)
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : EC_TOP
+Version: R-2020.09
+Date   : Mon Apr  3 20:40:37 2023
+****************************************
+
+Operating Conditions: slow   Library: slow
+Wire Load Model Mode: top
+
+  Startpoint: x_r_reg[2] (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: out_Ry_reg[5]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  x_r_reg[2]/CK (EDFFXL)                   0.00       0.00 r
+  x_r_reg[2]/QN (EDFFXL)                   0.76       0.76 f
+  U6034/Y (XOR2X1)                         0.35       1.11 r
+  U6035/Y (XNOR2X1)                        0.34       1.45 r
+  U1713/Y (XOR2X2)                         0.38       1.83 r
+  U6041/Y (NAND2X2)                        0.15       1.98 f
+  U6081/Y (OAI22X1)                        0.19       2.18 r
+  U6098/S (ADDHX1)                         0.25       2.42 f
+  U6104/S (ADDFX1)                         0.59       3.01 f
+  U6100/Y (NOR2X1)                         0.12       3.14 r
+  U3072/Y (INVXL)                          0.09       3.22 f
+  U6126/Y (NAND2XL)                        0.13       3.36 r
+  U4347/Y (XOR2XL)                         0.42       3.77 r
+  U6128/Y (NAND2XL)                        0.16       3.93 f
+  U6132/Y (NOR2X1)                         0.15       4.08 r
+  U6133/Y (NAND2X1)                        0.12       4.20 f
+  U6135/Y (NOR2X1)                         0.18       4.38 r
+  U2652/Y (NAND2X1)                        0.15       4.53 f
+  U2917/Y (NOR2X2)                         0.14       4.67 r
+  U6150/Y (NAND2X1)                        0.12       4.79 f
+  U859/Y (NOR2X1)                          0.18       4.97 r
+  U3014/Y (AND2X2)                         0.20       5.17 r
+  U2624/Y (XOR2X1)                         0.25       5.41 r
+  U860/Y (OAI2BB1X1)                       0.20       5.62 r
+  U6157/Y (NAND2X1)                        0.09       5.71 f
+  U6158/Y (INVXL)                          0.09       5.80 r
+  U2601/Y (NAND2XL)                        0.08       5.87 f
+  U6159/Y (NAND2X1)                        0.10       5.97 r
+  U6160/Y (NAND2X1)                        0.07       6.05 f
+  U6161/Y (OAI2BB1X4)                      0.19       6.24 f
+  U1599/Y (MXI2X2)                         0.17       6.41 f
+  U1595/Y (OAI22X1)                        0.18       6.59 r
+  U2554/Y (INVX1)                          0.07       6.67 f
+  U1580/Y (OAI21X1)                        0.18       6.84 r
+  U2967/Y (NAND2X1)                        0.08       6.93 f
+  U6165/Y (OAI2BB1X4)                      0.20       7.13 f
+  U1094/Y (MXI2X2)                         0.20       7.33 f
+  U1089/Y (NAND2X1)                        0.12       7.45 r
+  U1088/Y (NAND3X1)                        0.15       7.60 f
+  U2526/Y (AOI2BB2X1)                      0.19       7.79 r
+  U3017/Y (OAI22X1)                        0.12       7.91 f
+  U6171/Y (OAI2BB1X4)                      0.20       8.11 f
+  U2916/Y (NAND2X4)                        0.10       8.21 r
+  U6175/Y (MXI2X1)                         0.23       8.44 f
+  U6186/CO (ADDFX1)                        0.47       8.91 f
+  U2496/CO (ADDFHX1)                       0.28       9.19 f
+  U3458/CO (ADDFHX1)                       0.26       9.45 f
+  U1073/CO (ADDFHX1)                       0.29       9.74 f
+  U6181/CO (ADDFHX4)                       0.31      10.04 f
+  U631/Y (MXI2X1)                          0.21      10.25 f
+  U6202/CO (ADDFX1)                        0.50      10.75 f
+  U2467/CO (ADDFHX2)                       0.25      11.01 f
+  U2458/CO (ADDFHX2)                       0.23      11.24 f
+  U2453/CO (ADDFHX2)                       0.23      11.46 f
+  U6189/CO (ADDFHX4)                       0.26      11.72 f
+  U6190/Y (NOR2X4)                         0.16      11.88 r
+  U2440/Y (MXI2X1)                         0.23      12.12 f
+  U6205/CO (ADDFX1)                        0.47      12.59 f
+  U3533/CO (ADDFHX1)                       0.30      12.89 f
+  U2419/CO (ADDFHX2)                       0.24      13.13 f
+  U2407/CO (ADDFHX2)                       0.23      13.36 f
+  U1516/CO (ADDFHX4)                       0.26      13.62 f
+  U6207/Y (NOR2X4)                         0.17      13.79 r
+  U2390/Y (MXI2X1)                         0.24      14.04 f
+  U6222/CO (ADDFX1)                        0.50      14.54 f
+  U2385/CO (ADDFHX2)                       0.25      14.79 f
+  U2377/CO (ADDFHX2)                       0.23      15.02 f
+  U2375/CO (ADDFHX2)                       0.23      15.25 f
+  U1042/CO (ADDFHX4)                       0.26      15.51 f
+  U6221/Y (NOR2X4)                         0.17      15.68 r
+  U2351/Y (MXI2X1)                         0.24      15.92 f
+  U6239/CO (ADDFX1)                        0.47      16.40 f
+  U2338/CO (ADDFHX1)                       0.30      16.70 f
+  U2318/CO (ADDFHX2)                       0.24      16.94 f
+  U2312/CO (ADDFHX2)                       0.23      17.17 f
+  U1031/CO (ADDFHX4)                       0.26      17.43 f
+  U6236/Y (NOR2X4)                         0.17      17.60 r
+  U2294/Y (MXI2X1)                         0.24      17.84 f
+  U6255/CO (ADDFX1)                        0.50      18.34 f
+  U2285/CO (ADDFHX2)                       0.25      18.60 f
+  U2276/CO (ADDFHX2)                       0.23      18.83 f
+  U2271/CO (ADDFHX2)                       0.23      19.06 f
+  U1018/CO (ADDFHX4)                       0.26      19.32 f
+  U6251/Y (NOR2X4)                         0.17      19.49 r
+  U2245/Y (MXI2X1)                         0.24      19.73 f
+  U2237/CO (ADDFX1)                        0.49      20.22 f
+  U2231/CO (ADDFX1)                        0.32      20.54 f
+  U585/CO (ADDFHX1)                        0.30      20.84 f
+  U2216/CO (ADDFHX2)                       0.24      21.08 f
+  U1006/CO (ADDFHX4)                       0.26      21.34 f
+  U1421/Y (NOR2X4)                         0.17      21.51 r
+  U2190/Y (MXI2X1)                         0.24      21.75 f
+  U6272/CO (ADDFX1)                        0.47      22.23 f
+  U1406/CO (ADDFHX1)                       0.28      22.50 f
+  U990/CO (ADDFHX1)                        0.26      22.76 f
+  U985/CO (ADDFHX1)                        0.29      23.05 f
+  U1385/CO (ADDFHX4)                       0.27      23.32 f
+  U6274/Y (NOR2X4)                         0.17      23.49 r
+  U2128/Y (MXI2X1)                         0.27      23.76 f
+  U2121/Y (OAI21XL)                        0.20      23.96 r
+  U2110/Y (OAI2BB1XL)                      0.10      24.06 f
+  U2936/CO (ADDFHX1)                       0.28      24.34 f
+  U2105/CO (ADDFX1)                        0.31      24.65 f
+  U6284/CO (ADDFHX1)                       0.28      24.92 f
+  U540/CO (ADDFHX1)                        0.30      25.22 f
+  U6281/Y (OR2X4)                          0.27      25.49 f
+  U1352/Y (MXI2X1)                         0.19      25.67 f
+  U2089/Y (XNOR2X1)                        0.32      26.00 r
+  U3421/CO (ADDHXL)                        0.21      26.21 r
+  U1342/CO (ADDHXL)                        0.21      26.42 r
+  U2065/CO (ADDHXL)                        0.25      26.67 r
+  U2061/Y (AND2X2)                         0.20      26.86 r
+  U2053/Y (AND2X2)                         0.18      27.05 r
+  U1331/Y (NAND2X1)                        0.10      27.14 f
+  U2049/Y (XOR2X2)                         0.31      27.46 r
+  U2045/Y (NAND2X1)                        0.10      27.56 f
+  U2040/Y (NOR2X1)                         0.18      27.74 r
+  U2034/Y (NAND2XL)                        0.09      27.84 f
+  U4383/Y (NAND2X1)                        0.15      27.99 r
+  U2027/Y (OAI2BB1X2)                      0.21      28.19 r
+  U1313/Y (NAND2XL)                        0.08      28.28 f
+  U2024/Y (NAND2X1)                        0.10      28.37 r
+  U1308/Y (XOR2X1)                         0.27      28.65 r
+  U2020/Y (NOR2X1)                         0.06      28.71 f
+  out_Ry_reg[5]/D (DFFRHQXL)               0.00      28.71 f
+  data arrival time                                  28.71
+
+  clock clk (rise edge)                   29.00      29.00
+  clock network delay (ideal)              0.00      29.00
+  out_Ry_reg[5]/CK (DFFRHQXL)              0.00      29.00 r
+  library setup time                      -0.29      28.71
+  data required time                                 28.71
+  -----------------------------------------------------------
+  data required time                                 28.71
+  data arrival time                                 -28.71
+  -----------------------------------------------------------
+  slack (MET)                                         0.00
+
+
+1

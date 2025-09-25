@@ -1,0 +1,30 @@
+ 
+****************************************
+Report : area
+Design : QUEEN
+Version: R-2020.09
+Date   : Sun Mar  5 16:33:08 2023
+****************************************
+
+Library(s) Used:
+
+    slow (File: /RAID2/COURSE/iclab/iclabta01/umc018/Synthesis/slow.db)
+
+Number of ports:                           21
+Number of nets:                          2822
+Number of cells:                         2765
+Number of combinational cells:           2256
+Number of sequential cells:               509
+Number of macros/black boxes:               0
+Number of buf/inv:                        314
+Number of references:                      90
+
+Combinational area:              39387.903051
+Buf/Inv area:                     3173.385712
+Noncombinational area:           32332.608322
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (No wire load specified)
+
+Total cell area:                 71720.511374
+Total area:                 undefined
+1

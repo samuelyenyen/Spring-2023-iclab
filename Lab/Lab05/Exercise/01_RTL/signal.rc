@@ -1,0 +1,129 @@
+Magic 271485
+Revision Verdi_P-2019.06
+
+; Window Layout <x> <y> <width> <height> <signalwidth> <valuewidth>
+viewPort 0 23 1920 1017 196 136
+
+; File list:
+; openDirFile [-d delimiter] [-s time_offset] [-rf auto_bus_rule_file] path_name file_name
+openDirFile -d / "" "/RAID2/COURSE/iclab/iclab081/Lab05/Exercise/01_RTL/MMT.fsdb"
+
+; file time scale:
+; fileTimeScale ### s|ms|us|ns|ps
+
+; signal spacing:
+signalSpacing 5
+
+; windowTimeUnit is used for zoom, cursor & marker
+; waveform viewport range
+zoom 1037242.512122 1067282.867602
+cursor 1051000.000000
+marker 0.000000
+
+; user define markers
+; userMarker time_pos marker_name color linestyle
+; visible top row signal index
+top 7
+; marker line index
+markerPos 30
+
+; event list
+; addEvent event_name event_expression
+; curEvent event_name
+
+
+
+COMPLEX_EVENT_BEGIN
+
+
+COMPLEX_EVENT_END
+
+
+
+; toolbar current search type
+; curSTATUS search_type
+curSTATUS ByChange
+
+
+addGroup "G1"
+addGroup "G7"
+activeDirFile "" "/RAID2/COURSE/iclab/iclab081/Lab05/Exercise/01_RTL/MMT.fsdb"
+addSignal -h 15 /TESTBED/U_MMT/in_valid
+addSignal -h 15 -UNSIGNED -UDEC -holdScope input_counter1[3:0]
+addSignal -h 15 -UNSIGNED -UDEC -holdScope input_counter2[7:0]
+addSignal -h 15 -2COMP -UDEC -holdScope matrix[7:0]
+addSignal -h 15 -UNSIGNED -UDEC -holdScope row_idx[3:0]
+addSignal -h 15 -UNSIGNED -UDEC -holdScope matrix_num[4:0]
+addSignal -h 15 -holdScope w_r
+addSignal -h 15 -holdScope matrix_size[1:0]
+addSignal -h 15 -holdScope matrix_size_temp[1:0]
+addGroup "G2"
+addSignal -h 15 /TESTBED/U_MMT/clk
+addSignal -h 15 -holdScope rst_n
+addSignal -h 15 -UNSIGNED -UDEC -holdScope curr_state[3:0]
+addSignal -h 15 -UNSIGNED -UDEC -holdScope next_state[3:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope mode[1:0]
+addSignal -h 15 -holdScope in_valid2
+addSignal -h 15 -UNSIGNED -UDEC -holdScope matrix_idx[4:0]
+addSignal -h 15 -holdScope input_counter3[1:0]
+addSignal -h 15 -UNSIGNED -UDEC -holdScope first_matrix[4:0]
+addSignal -h 15 -UNSIGNED -UDEC -holdScope second_matrix[4:0]
+addSignal -h 15 -UNSIGNED -UDEC -holdScope third_matrix[4:0]
+addGroup "G8"
+addGroup "G3"
+addSignal -h 15 -UNSIGNED -UDEC /TESTBED/U_MMT/addr[9:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope r_data[127:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope r_data_temp[127:0]
+addSignal -h 15 -2COMP -UDEC -holdScope add_result[10:0]
+addSignal -h 15 -2COMP -UDEC -holdScope mult_in1[7:0]
+addSignal -h 15 -2COMP -UDEC -holdScope mult_in2[10:0]
+addSignal -h 15 -2COMP -UDEC -holdScope mult_out[18:0]
+addSignal -h 15 -2COMP -UDEC -holdScope w_data[127:0]
+addSignal -h 15 -holdScope idx_A[4:0]
+addSignal -h 15 -UNSIGNED -UDEC -holdScope idx_B[4:0]
+addSignal -h 15 -holdScope idx_C[3:0]
+addSignal -h 15 -holdScope wait_counter[3:0]
+addGroup "G4"
+addSignal -h 15 /TESTBED/U_MMT/my_SRAM/mem[511:0]
+addGroup "G5"
+addSignal -h 15 /TESTBED/U_MMT/out_valid
+addSignal -h 15 -2COMP -UDEC -holdScope out_value[49:0]
+addGroup "G6"
+addSignal -h 15 -2COMP -UDEC /TESTBED/U_MMT/mult1_out[15:0]
+addSignal -h 15 -2COMP -UDEC -holdScope mult2_out[15:0]
+addSignal -h 15 -2COMP -UDEC -holdScope mult3_out[15:0]
+addSignal -h 15 -2COMP -UDEC -holdScope mult4_out[15:0]
+addSignal -h 15 -2COMP -UDEC -holdScope mult5_out[15:0]
+addSignal -h 15 -2COMP -UDEC -holdScope mult6_out[15:0]
+addSignal -h 15 -2COMP -UDEC -holdScope mult7_out[15:0]
+addSignal -h 15 -2COMP -UDEC -holdScope mult8_out[15:0]
+addSignal -h 15 -2COMP -UDEC -holdScope mult9_out[15:0]
+addSignal -h 15 -2COMP -UDEC -holdScope mult10_out[15:0]
+addSignal -h 15 -2COMP -UDEC -holdScope mult11_out[15:0]
+addSignal -h 15 -2COMP -UDEC -holdScope mult12_out[15:0]
+addSignal -h 15 -2COMP -UDEC -holdScope mult13_out[15:0]
+addSignal -h 15 -2COMP -UDEC -holdScope mult14_out[15:0]
+addSignal -h 15 -2COMP -UDEC -holdScope mult15_out[15:0]
+addSignal -h 15 -2COMP -UDEC -holdScope mult16_out[15:0]
+addGroup "G9"
+
+; getSignalForm Scope Hierarchy Status
+; active file of getSignalForm
+activeDirFile "" "/RAID2/COURSE/iclab/iclab081/Lab05/Exercise/01_RTL/MMT.fsdb"
+
+GETSIGNALFORM_SCOPE_HIERARCHY_BEGIN
+getSignalForm close
+
+"/TESTBED"
+"/TESTBED/U_MMT"
+
+SCOPE_LIST_BEGIN
+"/TESTBED"
+"/TESTBED/U_PATTERN"
+"/TESTBED/U_MMT"
+"/TESTBED/U_MMT/my_SRAM"
+SCOPE_LIST_END
+
+GETSIGNALFORM_SCOPE_HIERARCHY_END
+
+

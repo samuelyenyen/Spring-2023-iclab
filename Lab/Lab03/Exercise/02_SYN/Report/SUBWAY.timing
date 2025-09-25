@@ -1,0 +1,50 @@
+Information: Updating design information... (UID-85)
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : SUBWAY
+Version: R-2020.09
+Date   : Mon Mar 13 09:38:03 2023
+****************************************
+
+Operating Conditions: slow   Library: slow
+Wire Load Model Mode: top
+
+  Startpoint: in_valid (input port clocked by clk)
+  Endpoint: movement_array_roads_reg[20][0]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    5.00       5.00 f
+  in_valid (in)                                           0.00       5.00 f
+  U265/Y (OAI33XL)                                        0.54       5.54 r
+  U258/Y (NOR2X1)                                         0.33       5.87 f
+  U247/Y (NOR2XL)                                         0.44       6.31 r
+  U254/Y (AOI32XL)                                        0.33       6.63 f
+  U283/Y (INVXL)                                          1.22       7.86 r
+  U249/Y (NOR2XL)                                         0.96       8.82 f
+  U341/Y (OAI2BB2XL)                                      0.51       9.33 f
+  movement_array_roads_reg[20][0]/D (DFFHQX1)             0.00       9.33 f
+  data arrival time                                                  9.33
+
+  clock clk (rise edge)                                  10.00      10.00
+  clock network delay (ideal)                             0.00      10.00
+  movement_array_roads_reg[20][0]/CK (DFFHQX1)            0.00      10.00 r
+  library setup time                                     -0.41       9.59
+  data required time                                                 9.59
+  --------------------------------------------------------------------------
+  data required time                                                 9.59
+  data arrival time                                                 -9.33
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.26
+
+
+1

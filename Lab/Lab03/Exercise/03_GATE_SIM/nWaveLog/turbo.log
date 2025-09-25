@@ -1,0 +1,3 @@
+Command Line: /RAID2/EDA/synopsys/verdi/2019.06/platform/LINUXAMD64/bin/Novas -nWave
+uname(Linux linux28 2.6.32-573.el6.x86_64 #1 SMP Thu Jul 23 15:44:03 UTC 2015 x86_64)
+au time 178588.842097 1144.240049 1541.687628 delta 224694272 224694272 total 654176256 654176256

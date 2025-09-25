@@ -1,0 +1,1065 @@
+irun: 15.20-s084: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+TOOL:	irun	15.20-s084: Started on Apr 03, 2023 at 20:21:40 CST
+irun
+	TESTBED.v
+	-define RTL_TOP
+	-debug
+Recompiling... reason: file './PATTERN.v' is newer than expected.
+	expected: Sun Apr  2 20:46:41 2023
+	actual:   Mon Apr  3 11:22:17 2023
+file: TESTBED.v
+    $fscanf(fileIN, "PAT_NUM=%d\n", PAT_NUM);
+          |
+ncvlog: *W,NOSYST (PATTERN.v,68|10): System function '$fscanf' invoked as a task. Return value will be ignored.
+(`include file: PATTERN.v line 68, file: TESTBED.v line 24)
+    $fscanf(fileIN, "%d %d %d %d %d %d\n", in_prime, in_Px, in_Py, in_Qx, in_Qy, in_a);
+          |
+ncvlog: *W,NOSYST (PATTERN.v,138|10): System function '$fscanf' invoked as a task. Return value will be ignored.
+(`include file: PATTERN.v line 138, file: TESTBED.v line 24)
+    $fscanf(fileOUT, "%d %d s = %d", golden_Rx, golden_Ry, golden_s);
+          |
+ncvlog: *W,NOSYST (PATTERN.v,189|10): System function '$fscanf' invoked as a task. Return value will be ignored.
+(`include file: PATTERN.v line 189, file: TESTBED.v line 24)
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		TESTBED
+	Building instance overlay tables: .................... Done
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                 4       4
+		Registers:              44      44
+		Scalar wires:            5       -
+		Vectored wires:         83       -
+		Always blocks:          12      12
+		Initial blocks:          5       5
+		Cont. assignments:      72      22
+		Pseudo assignments:      2       2
+		Simulation timescale:  1ps
+	Writing initial simulation snapshot: worklib.TESTBED:v
+Loading snapshot worklib.TESTBED:v .................... Done
+SVSEED default: 1
+*Verdi* Loading libsscore_ius152.so
+ncsim> source /RAID2/EDA/cadence/INCISIV/INCISIVE_15.20.084/tools/inca/files/ncsimrc
+ncsim> run
+FSDB Dumper for IUS, Release Verdi_P-2019.06, Linux, 05/26/2019
+(C) 1996 - 2019 by Synopsys, Inc.
+*Verdi* FSDB WARNING: The FSDB file already exists. Overwriting the FSDB file may crash the programs that are using this file.
+*Verdi* : Create FSDB file 'EC_TOP.fsdb'
+*Verdi* : Begin traversing the scopes, layer (0).
+*Verdi* : Enable +mda dumping.
+*Verdi* : End of traversing.
+Pass Pattern No.  1, latency         240 ns
+Pass Pattern No.  2, latency         240 ns
+Pass Pattern No.  3, latency         240 ns
+Pass Pattern No.  4, latency         240 ns
+Pass Pattern No.  5, latency         240 ns
+Pass Pattern No.  6, latency         240 ns
+Pass Pattern No.  7, latency         240 ns
+Pass Pattern No.  8, latency         240 ns
+Pass Pattern No.  9, latency         240 ns
+Pass Pattern No. 10, latency         240 ns
+Pass Pattern No. 11, latency         240 ns
+Pass Pattern No. 12, latency         240 ns
+Pass Pattern No. 13, latency         240 ns
+Pass Pattern No. 14, latency         240 ns
+Pass Pattern No. 15, latency         240 ns
+Pass Pattern No. 16, latency         240 ns
+Pass Pattern No. 17, latency         240 ns
+Pass Pattern No. 18, latency         240 ns
+Pass Pattern No. 19, latency         240 ns
+Pass Pattern No. 20, latency         240 ns
+Pass Pattern No. 21, latency         240 ns
+Pass Pattern No. 22, latency         240 ns
+Pass Pattern No. 23, latency         240 ns
+Pass Pattern No. 24, latency         240 ns
+Pass Pattern No. 25, latency         240 ns
+Pass Pattern No. 26, latency         240 ns
+Pass Pattern No. 27, latency         240 ns
+Pass Pattern No. 28, latency         240 ns
+Pass Pattern No. 29, latency         240 ns
+Pass Pattern No. 30, latency         240 ns
+Pass Pattern No. 31, latency         240 ns
+Pass Pattern No. 32, latency         240 ns
+Pass Pattern No. 33, latency         240 ns
+Pass Pattern No. 34, latency         240 ns
+Pass Pattern No. 35, latency         240 ns
+Pass Pattern No. 36, latency         240 ns
+Pass Pattern No. 37, latency         240 ns
+Pass Pattern No. 38, latency         240 ns
+Pass Pattern No. 39, latency         240 ns
+Pass Pattern No. 40, latency         240 ns
+Pass Pattern No. 41, latency         240 ns
+Pass Pattern No. 42, latency         240 ns
+Pass Pattern No. 43, latency         240 ns
+Pass Pattern No. 44, latency         240 ns
+Pass Pattern No. 45, latency         240 ns
+Pass Pattern No. 46, latency         240 ns
+Pass Pattern No. 47, latency         240 ns
+Pass Pattern No. 48, latency         240 ns
+Pass Pattern No. 49, latency         240 ns
+Pass Pattern No. 50, latency         240 ns
+Pass Pattern No. 51, latency         240 ns
+Pass Pattern No. 52, latency         240 ns
+Pass Pattern No. 53, latency         240 ns
+Pass Pattern No. 54, latency         240 ns
+Pass Pattern No. 55, latency         240 ns
+Pass Pattern No. 56, latency         240 ns
+Pass Pattern No. 57, latency         240 ns
+Pass Pattern No. 58, latency         240 ns
+Pass Pattern No. 59, latency         240 ns
+Pass Pattern No. 60, latency         240 ns
+Pass Pattern No. 61, latency         240 ns
+Pass Pattern No. 62, latency         240 ns
+Pass Pattern No. 63, latency         240 ns
+Pass Pattern No. 64, latency         240 ns
+Pass Pattern No. 65, latency         240 ns
+Pass Pattern No. 66, latency         240 ns
+Pass Pattern No. 67, latency         240 ns
+Pass Pattern No. 68, latency         240 ns
+Pass Pattern No. 69, latency         240 ns
+Pass Pattern No. 70, latency         240 ns
+Pass Pattern No. 71, latency         240 ns
+Pass Pattern No. 72, latency         240 ns
+Pass Pattern No. 73, latency         240 ns
+Pass Pattern No. 74, latency         240 ns
+Pass Pattern No. 75, latency         240 ns
+Pass Pattern No. 76, latency         240 ns
+Pass Pattern No. 77, latency         240 ns
+Pass Pattern No. 78, latency         240 ns
+Pass Pattern No. 79, latency         240 ns
+Pass Pattern No. 80, latency         240 ns
+Pass Pattern No. 81, latency         240 ns
+Pass Pattern No. 82, latency         240 ns
+Pass Pattern No. 83, latency         240 ns
+Pass Pattern No. 84, latency         240 ns
+Pass Pattern No. 85, latency         240 ns
+Pass Pattern No. 86, latency         240 ns
+Pass Pattern No. 87, latency         240 ns
+Pass Pattern No. 88, latency         240 ns
+Pass Pattern No. 89, latency         240 ns
+Pass Pattern No. 90, latency         240 ns
+Pass Pattern No. 91, latency         240 ns
+Pass Pattern No. 92, latency         240 ns
+Pass Pattern No. 93, latency         240 ns
+Pass Pattern No. 94, latency         240 ns
+Pass Pattern No. 95, latency         240 ns
+Pass Pattern No. 96, latency         240 ns
+Pass Pattern No. 97, latency         240 ns
+Pass Pattern No. 98, latency         240 ns
+Pass Pattern No. 99, latency         240 ns
+Pass Pattern No.100, latency         240 ns
+Pass Pattern No.101, latency         240 ns
+Pass Pattern No.102, latency         240 ns
+Pass Pattern No.103, latency         240 ns
+Pass Pattern No.104, latency         240 ns
+Pass Pattern No.105, latency         240 ns
+Pass Pattern No.106, latency         240 ns
+Pass Pattern No.107, latency         240 ns
+Pass Pattern No.108, latency         240 ns
+Pass Pattern No.109, latency         240 ns
+Pass Pattern No.110, latency         240 ns
+Pass Pattern No.111, latency         240 ns
+Pass Pattern No.112, latency         240 ns
+Pass Pattern No.113, latency         240 ns
+Pass Pattern No.114, latency         240 ns
+Pass Pattern No.115, latency         240 ns
+Pass Pattern No.116, latency         240 ns
+Pass Pattern No.117, latency         240 ns
+Pass Pattern No.118, latency         240 ns
+Pass Pattern No.119, latency         240 ns
+Pass Pattern No.120, latency         240 ns
+Pass Pattern No.121, latency         240 ns
+Pass Pattern No.122, latency         240 ns
+Pass Pattern No.123, latency         240 ns
+Pass Pattern No.124, latency         240 ns
+Pass Pattern No.125, latency         240 ns
+Pass Pattern No.126, latency         240 ns
+Pass Pattern No.127, latency         240 ns
+Pass Pattern No.128, latency         240 ns
+Pass Pattern No.129, latency         240 ns
+Pass Pattern No.130, latency         240 ns
+Pass Pattern No.131, latency         240 ns
+Pass Pattern No.132, latency         240 ns
+Pass Pattern No.133, latency         240 ns
+Pass Pattern No.134, latency         240 ns
+Pass Pattern No.135, latency         240 ns
+Pass Pattern No.136, latency         240 ns
+Pass Pattern No.137, latency         240 ns
+Pass Pattern No.138, latency         240 ns
+Pass Pattern No.139, latency         240 ns
+Pass Pattern No.140, latency         240 ns
+Pass Pattern No.141, latency         240 ns
+Pass Pattern No.142, latency         240 ns
+Pass Pattern No.143, latency         240 ns
+Pass Pattern No.144, latency         240 ns
+Pass Pattern No.145, latency         240 ns
+Pass Pattern No.146, latency         240 ns
+Pass Pattern No.147, latency         240 ns
+Pass Pattern No.148, latency         240 ns
+Pass Pattern No.149, latency         240 ns
+Pass Pattern No.150, latency         240 ns
+Pass Pattern No.151, latency         240 ns
+Pass Pattern No.152, latency         240 ns
+Pass Pattern No.153, latency         240 ns
+Pass Pattern No.154, latency         240 ns
+Pass Pattern No.155, latency         240 ns
+Pass Pattern No.156, latency         240 ns
+Pass Pattern No.157, latency         240 ns
+Pass Pattern No.158, latency         240 ns
+Pass Pattern No.159, latency         240 ns
+Pass Pattern No.160, latency         240 ns
+Pass Pattern No.161, latency         240 ns
+Pass Pattern No.162, latency         240 ns
+Pass Pattern No.163, latency         240 ns
+Pass Pattern No.164, latency         240 ns
+Pass Pattern No.165, latency         240 ns
+Pass Pattern No.166, latency         240 ns
+Pass Pattern No.167, latency         240 ns
+Pass Pattern No.168, latency         240 ns
+Pass Pattern No.169, latency         240 ns
+Pass Pattern No.170, latency         240 ns
+Pass Pattern No.171, latency         240 ns
+Pass Pattern No.172, latency         240 ns
+Pass Pattern No.173, latency         240 ns
+Pass Pattern No.174, latency         240 ns
+Pass Pattern No.175, latency         240 ns
+Pass Pattern No.176, latency         240 ns
+Pass Pattern No.177, latency         240 ns
+Pass Pattern No.178, latency         240 ns
+Pass Pattern No.179, latency         240 ns
+Pass Pattern No.180, latency         240 ns
+Pass Pattern No.181, latency         240 ns
+Pass Pattern No.182, latency         240 ns
+Pass Pattern No.183, latency         240 ns
+Pass Pattern No.184, latency         240 ns
+Pass Pattern No.185, latency         240 ns
+Pass Pattern No.186, latency         240 ns
+Pass Pattern No.187, latency         240 ns
+Pass Pattern No.188, latency         240 ns
+Pass Pattern No.189, latency         240 ns
+Pass Pattern No.190, latency         240 ns
+Pass Pattern No.191, latency         240 ns
+Pass Pattern No.192, latency         240 ns
+Pass Pattern No.193, latency         240 ns
+Pass Pattern No.194, latency         240 ns
+Pass Pattern No.195, latency         240 ns
+Pass Pattern No.196, latency         240 ns
+Pass Pattern No.197, latency         240 ns
+Pass Pattern No.198, latency         240 ns
+Pass Pattern No.199, latency         240 ns
+Pass Pattern No.200, latency         240 ns
+Pass Pattern No.201, latency         240 ns
+Pass Pattern No.202, latency         240 ns
+Pass Pattern No.203, latency         240 ns
+Pass Pattern No.204, latency         240 ns
+Pass Pattern No.205, latency         240 ns
+Pass Pattern No.206, latency         240 ns
+Pass Pattern No.207, latency         240 ns
+Pass Pattern No.208, latency         240 ns
+Pass Pattern No.209, latency         240 ns
+Pass Pattern No.210, latency         240 ns
+Pass Pattern No.211, latency         240 ns
+Pass Pattern No.212, latency         240 ns
+Pass Pattern No.213, latency         240 ns
+Pass Pattern No.214, latency         240 ns
+Pass Pattern No.215, latency         240 ns
+Pass Pattern No.216, latency         240 ns
+Pass Pattern No.217, latency         240 ns
+Pass Pattern No.218, latency         240 ns
+Pass Pattern No.219, latency         240 ns
+Pass Pattern No.220, latency         240 ns
+Pass Pattern No.221, latency         240 ns
+Pass Pattern No.222, latency         240 ns
+Pass Pattern No.223, latency         240 ns
+Pass Pattern No.224, latency         240 ns
+Pass Pattern No.225, latency         240 ns
+Pass Pattern No.226, latency         240 ns
+Pass Pattern No.227, latency         240 ns
+Pass Pattern No.228, latency         240 ns
+Pass Pattern No.229, latency         240 ns
+Pass Pattern No.230, latency         240 ns
+Pass Pattern No.231, latency         240 ns
+Pass Pattern No.232, latency         240 ns
+Pass Pattern No.233, latency         240 ns
+Pass Pattern No.234, latency         240 ns
+Pass Pattern No.235, latency         240 ns
+Pass Pattern No.236, latency         240 ns
+Pass Pattern No.237, latency         240 ns
+Pass Pattern No.238, latency         240 ns
+Pass Pattern No.239, latency         240 ns
+Pass Pattern No.240, latency         240 ns
+Pass Pattern No.241, latency         240 ns
+Pass Pattern No.242, latency         240 ns
+Pass Pattern No.243, latency         240 ns
+Pass Pattern No.244, latency         240 ns
+Pass Pattern No.245, latency         240 ns
+Pass Pattern No.246, latency         240 ns
+Pass Pattern No.247, latency         240 ns
+Pass Pattern No.248, latency         240 ns
+Pass Pattern No.249, latency         240 ns
+Pass Pattern No.250, latency         240 ns
+Pass Pattern No.251, latency         240 ns
+Pass Pattern No.252, latency         240 ns
+Pass Pattern No.253, latency         240 ns
+Pass Pattern No.254, latency         240 ns
+Pass Pattern No.255, latency         240 ns
+Pass Pattern No.256, latency         240 ns
+Pass Pattern No.257, latency         240 ns
+Pass Pattern No.258, latency         240 ns
+Pass Pattern No.259, latency         240 ns
+Pass Pattern No.260, latency         240 ns
+Pass Pattern No.261, latency         240 ns
+Pass Pattern No.262, latency         240 ns
+Pass Pattern No.263, latency         240 ns
+Pass Pattern No.264, latency         240 ns
+Pass Pattern No.265, latency         240 ns
+Pass Pattern No.266, latency         240 ns
+Pass Pattern No.267, latency         240 ns
+Pass Pattern No.268, latency         240 ns
+Pass Pattern No.269, latency         240 ns
+Pass Pattern No.270, latency         240 ns
+Pass Pattern No.271, latency         240 ns
+Pass Pattern No.272, latency         240 ns
+Pass Pattern No.273, latency         240 ns
+Pass Pattern No.274, latency         240 ns
+Pass Pattern No.275, latency         240 ns
+Pass Pattern No.276, latency         240 ns
+Pass Pattern No.277, latency         240 ns
+Pass Pattern No.278, latency         240 ns
+Pass Pattern No.279, latency         240 ns
+Pass Pattern No.280, latency         240 ns
+Pass Pattern No.281, latency         240 ns
+Pass Pattern No.282, latency         240 ns
+Pass Pattern No.283, latency         240 ns
+Pass Pattern No.284, latency         240 ns
+Pass Pattern No.285, latency         240 ns
+Pass Pattern No.286, latency         240 ns
+Pass Pattern No.287, latency         240 ns
+Pass Pattern No.288, latency         240 ns
+Pass Pattern No.289, latency         240 ns
+Pass Pattern No.290, latency         240 ns
+Pass Pattern No.291, latency         240 ns
+Pass Pattern No.292, latency         240 ns
+Pass Pattern No.293, latency         240 ns
+Pass Pattern No.294, latency         240 ns
+Pass Pattern No.295, latency         240 ns
+Pass Pattern No.296, latency         240 ns
+Pass Pattern No.297, latency         240 ns
+Pass Pattern No.298, latency         240 ns
+Pass Pattern No.299, latency         240 ns
+Pass Pattern No.300, latency         240 ns
+Pass Pattern No.301, latency         240 ns
+Pass Pattern No.302, latency         240 ns
+Pass Pattern No.303, latency         240 ns
+Pass Pattern No.304, latency         240 ns
+Pass Pattern No.305, latency         240 ns
+Pass Pattern No.306, latency         240 ns
+Pass Pattern No.307, latency         240 ns
+Pass Pattern No.308, latency         240 ns
+Pass Pattern No.309, latency         240 ns
+Pass Pattern No.310, latency         240 ns
+Pass Pattern No.311, latency         240 ns
+Pass Pattern No.312, latency         240 ns
+Pass Pattern No.313, latency         240 ns
+Pass Pattern No.314, latency         240 ns
+Pass Pattern No.315, latency         240 ns
+Pass Pattern No.316, latency         240 ns
+Pass Pattern No.317, latency         240 ns
+Pass Pattern No.318, latency         240 ns
+Pass Pattern No.319, latency         240 ns
+Pass Pattern No.320, latency         240 ns
+Pass Pattern No.321, latency         240 ns
+Pass Pattern No.322, latency         240 ns
+Pass Pattern No.323, latency         240 ns
+Pass Pattern No.324, latency         240 ns
+Pass Pattern No.325, latency         240 ns
+Pass Pattern No.326, latency         240 ns
+Pass Pattern No.327, latency         240 ns
+Pass Pattern No.328, latency         240 ns
+Pass Pattern No.329, latency         240 ns
+Pass Pattern No.330, latency         240 ns
+Pass Pattern No.331, latency         240 ns
+Pass Pattern No.332, latency         240 ns
+Pass Pattern No.333, latency         240 ns
+Pass Pattern No.334, latency         240 ns
+Pass Pattern No.335, latency         240 ns
+Pass Pattern No.336, latency         240 ns
+Pass Pattern No.337, latency         240 ns
+Pass Pattern No.338, latency         240 ns
+Pass Pattern No.339, latency         240 ns
+Pass Pattern No.340, latency         240 ns
+Pass Pattern No.341, latency         240 ns
+Pass Pattern No.342, latency         240 ns
+Pass Pattern No.343, latency         240 ns
+Pass Pattern No.344, latency         240 ns
+Pass Pattern No.345, latency         240 ns
+Pass Pattern No.346, latency         240 ns
+Pass Pattern No.347, latency         240 ns
+Pass Pattern No.348, latency         240 ns
+Pass Pattern No.349, latency         240 ns
+Pass Pattern No.350, latency         240 ns
+Pass Pattern No.351, latency         240 ns
+Pass Pattern No.352, latency         240 ns
+Pass Pattern No.353, latency         240 ns
+Pass Pattern No.354, latency         240 ns
+Pass Pattern No.355, latency         240 ns
+Pass Pattern No.356, latency         240 ns
+Pass Pattern No.357, latency         240 ns
+Pass Pattern No.358, latency         240 ns
+Pass Pattern No.359, latency         240 ns
+Pass Pattern No.360, latency         240 ns
+Pass Pattern No.361, latency         240 ns
+Pass Pattern No.362, latency         240 ns
+Pass Pattern No.363, latency         240 ns
+Pass Pattern No.364, latency         240 ns
+Pass Pattern No.365, latency         240 ns
+Pass Pattern No.366, latency         240 ns
+Pass Pattern No.367, latency         240 ns
+Pass Pattern No.368, latency         240 ns
+Pass Pattern No.369, latency         240 ns
+Pass Pattern No.370, latency         240 ns
+Pass Pattern No.371, latency         240 ns
+Pass Pattern No.372, latency         240 ns
+Pass Pattern No.373, latency         240 ns
+Pass Pattern No.374, latency         240 ns
+Pass Pattern No.375, latency         240 ns
+Pass Pattern No.376, latency         240 ns
+Pass Pattern No.377, latency         240 ns
+Pass Pattern No.378, latency         240 ns
+Pass Pattern No.379, latency         240 ns
+Pass Pattern No.380, latency         240 ns
+Pass Pattern No.381, latency         240 ns
+Pass Pattern No.382, latency         240 ns
+Pass Pattern No.383, latency         240 ns
+Pass Pattern No.384, latency         240 ns
+Pass Pattern No.385, latency         240 ns
+Pass Pattern No.386, latency         240 ns
+Pass Pattern No.387, latency         240 ns
+Pass Pattern No.388, latency         240 ns
+Pass Pattern No.389, latency         240 ns
+Pass Pattern No.390, latency         240 ns
+Pass Pattern No.391, latency         240 ns
+Pass Pattern No.392, latency         240 ns
+Pass Pattern No.393, latency         240 ns
+Pass Pattern No.394, latency         240 ns
+Pass Pattern No.395, latency         240 ns
+Pass Pattern No.396, latency         240 ns
+Pass Pattern No.397, latency         240 ns
+Pass Pattern No.398, latency         240 ns
+Pass Pattern No.399, latency         240 ns
+Pass Pattern No.400, latency         240 ns
+Pass Pattern No.401, latency         240 ns
+Pass Pattern No.402, latency         240 ns
+Pass Pattern No.403, latency         240 ns
+Pass Pattern No.404, latency         240 ns
+Pass Pattern No.405, latency         240 ns
+Pass Pattern No.406, latency         240 ns
+Pass Pattern No.407, latency         240 ns
+Pass Pattern No.408, latency         240 ns
+Pass Pattern No.409, latency         240 ns
+Pass Pattern No.410, latency         240 ns
+Pass Pattern No.411, latency         240 ns
+Pass Pattern No.412, latency         240 ns
+Pass Pattern No.413, latency         240 ns
+Pass Pattern No.414, latency         240 ns
+Pass Pattern No.415, latency         240 ns
+Pass Pattern No.416, latency         240 ns
+Pass Pattern No.417, latency         240 ns
+Pass Pattern No.418, latency         240 ns
+Pass Pattern No.419, latency         240 ns
+Pass Pattern No.420, latency         240 ns
+Pass Pattern No.421, latency         240 ns
+Pass Pattern No.422, latency         240 ns
+Pass Pattern No.423, latency         240 ns
+Pass Pattern No.424, latency         240 ns
+Pass Pattern No.425, latency         240 ns
+Pass Pattern No.426, latency         240 ns
+Pass Pattern No.427, latency         240 ns
+Pass Pattern No.428, latency         240 ns
+Pass Pattern No.429, latency         240 ns
+Pass Pattern No.430, latency         240 ns
+Pass Pattern No.431, latency         240 ns
+Pass Pattern No.432, latency         240 ns
+Pass Pattern No.433, latency         240 ns
+Pass Pattern No.434, latency         240 ns
+Pass Pattern No.435, latency         240 ns
+Pass Pattern No.436, latency         240 ns
+Pass Pattern No.437, latency         240 ns
+Pass Pattern No.438, latency         240 ns
+Pass Pattern No.439, latency         240 ns
+Pass Pattern No.440, latency         240 ns
+Pass Pattern No.441, latency         240 ns
+Pass Pattern No.442, latency         240 ns
+Pass Pattern No.443, latency         240 ns
+Pass Pattern No.444, latency         240 ns
+Pass Pattern No.445, latency         240 ns
+Pass Pattern No.446, latency         240 ns
+Pass Pattern No.447, latency         240 ns
+Pass Pattern No.448, latency         240 ns
+Pass Pattern No.449, latency         240 ns
+Pass Pattern No.450, latency         240 ns
+Pass Pattern No.451, latency         240 ns
+Pass Pattern No.452, latency         240 ns
+Pass Pattern No.453, latency         240 ns
+Pass Pattern No.454, latency         240 ns
+Pass Pattern No.455, latency         240 ns
+Pass Pattern No.456, latency         240 ns
+Pass Pattern No.457, latency         240 ns
+Pass Pattern No.458, latency         240 ns
+Pass Pattern No.459, latency         240 ns
+Pass Pattern No.460, latency         240 ns
+Pass Pattern No.461, latency         240 ns
+Pass Pattern No.462, latency         240 ns
+Pass Pattern No.463, latency         240 ns
+Pass Pattern No.464, latency         240 ns
+Pass Pattern No.465, latency         240 ns
+Pass Pattern No.466, latency         240 ns
+Pass Pattern No.467, latency         240 ns
+Pass Pattern No.468, latency         240 ns
+Pass Pattern No.469, latency         240 ns
+Pass Pattern No.470, latency         240 ns
+Pass Pattern No.471, latency         240 ns
+Pass Pattern No.472, latency         240 ns
+Pass Pattern No.473, latency         240 ns
+Pass Pattern No.474, latency         240 ns
+Pass Pattern No.475, latency         240 ns
+Pass Pattern No.476, latency         240 ns
+Pass Pattern No.477, latency         240 ns
+Pass Pattern No.478, latency         240 ns
+Pass Pattern No.479, latency         240 ns
+Pass Pattern No.480, latency         240 ns
+Pass Pattern No.481, latency         240 ns
+Pass Pattern No.482, latency         240 ns
+Pass Pattern No.483, latency         240 ns
+Pass Pattern No.484, latency         240 ns
+Pass Pattern No.485, latency         240 ns
+Pass Pattern No.486, latency         240 ns
+Pass Pattern No.487, latency         240 ns
+Pass Pattern No.488, latency         240 ns
+Pass Pattern No.489, latency         240 ns
+Pass Pattern No.490, latency         240 ns
+Pass Pattern No.491, latency         240 ns
+Pass Pattern No.492, latency         240 ns
+Pass Pattern No.493, latency         240 ns
+Pass Pattern No.494, latency         240 ns
+Pass Pattern No.495, latency         240 ns
+Pass Pattern No.496, latency         240 ns
+Pass Pattern No.497, latency         240 ns
+Pass Pattern No.498, latency         240 ns
+Pass Pattern No.499, latency         240 ns
+Pass Pattern No.500, latency         240 ns
+Pass Pattern No.501, latency         240 ns
+Pass Pattern No.502, latency         240 ns
+Pass Pattern No.503, latency         240 ns
+Pass Pattern No.504, latency         240 ns
+Pass Pattern No.505, latency         240 ns
+Pass Pattern No.506, latency         240 ns
+Pass Pattern No.507, latency         240 ns
+Pass Pattern No.508, latency         240 ns
+Pass Pattern No.509, latency         240 ns
+Pass Pattern No.510, latency         240 ns
+Pass Pattern No.511, latency         240 ns
+Pass Pattern No.512, latency         240 ns
+Pass Pattern No.513, latency         240 ns
+Pass Pattern No.514, latency         240 ns
+Pass Pattern No.515, latency         240 ns
+Pass Pattern No.516, latency         240 ns
+Pass Pattern No.517, latency         240 ns
+Pass Pattern No.518, latency         240 ns
+Pass Pattern No.519, latency         240 ns
+Pass Pattern No.520, latency         240 ns
+Pass Pattern No.521, latency         240 ns
+Pass Pattern No.522, latency         240 ns
+Pass Pattern No.523, latency         240 ns
+Pass Pattern No.524, latency         240 ns
+Pass Pattern No.525, latency         240 ns
+Pass Pattern No.526, latency         240 ns
+Pass Pattern No.527, latency         240 ns
+Pass Pattern No.528, latency         240 ns
+Pass Pattern No.529, latency         240 ns
+Pass Pattern No.530, latency         240 ns
+Pass Pattern No.531, latency         240 ns
+Pass Pattern No.532, latency         240 ns
+Pass Pattern No.533, latency         240 ns
+Pass Pattern No.534, latency         240 ns
+Pass Pattern No.535, latency         240 ns
+Pass Pattern No.536, latency         240 ns
+Pass Pattern No.537, latency         240 ns
+Pass Pattern No.538, latency         240 ns
+Pass Pattern No.539, latency         240 ns
+Pass Pattern No.540, latency         240 ns
+Pass Pattern No.541, latency         240 ns
+Pass Pattern No.542, latency         240 ns
+Pass Pattern No.543, latency         240 ns
+Pass Pattern No.544, latency         240 ns
+Pass Pattern No.545, latency         240 ns
+Pass Pattern No.546, latency         240 ns
+Pass Pattern No.547, latency         240 ns
+Pass Pattern No.548, latency         240 ns
+Pass Pattern No.549, latency         240 ns
+Pass Pattern No.550, latency         240 ns
+Pass Pattern No.551, latency         240 ns
+Pass Pattern No.552, latency         240 ns
+Pass Pattern No.553, latency         240 ns
+Pass Pattern No.554, latency         240 ns
+Pass Pattern No.555, latency         240 ns
+Pass Pattern No.556, latency         240 ns
+Pass Pattern No.557, latency         240 ns
+Pass Pattern No.558, latency         240 ns
+Pass Pattern No.559, latency         240 ns
+Pass Pattern No.560, latency         240 ns
+Pass Pattern No.561, latency         240 ns
+Pass Pattern No.562, latency         240 ns
+Pass Pattern No.563, latency         240 ns
+Pass Pattern No.564, latency         240 ns
+Pass Pattern No.565, latency         240 ns
+Pass Pattern No.566, latency         240 ns
+Pass Pattern No.567, latency         240 ns
+Pass Pattern No.568, latency         240 ns
+Pass Pattern No.569, latency         240 ns
+Pass Pattern No.570, latency         240 ns
+Pass Pattern No.571, latency         240 ns
+Pass Pattern No.572, latency         240 ns
+Pass Pattern No.573, latency         240 ns
+Pass Pattern No.574, latency         240 ns
+Pass Pattern No.575, latency         240 ns
+Pass Pattern No.576, latency         240 ns
+Pass Pattern No.577, latency         240 ns
+Pass Pattern No.578, latency         240 ns
+Pass Pattern No.579, latency         240 ns
+Pass Pattern No.580, latency         240 ns
+Pass Pattern No.581, latency         240 ns
+Pass Pattern No.582, latency         240 ns
+Pass Pattern No.583, latency         240 ns
+Pass Pattern No.584, latency         240 ns
+Pass Pattern No.585, latency         240 ns
+Pass Pattern No.586, latency         240 ns
+Pass Pattern No.587, latency         240 ns
+Pass Pattern No.588, latency         240 ns
+Pass Pattern No.589, latency         240 ns
+Pass Pattern No.590, latency         240 ns
+Pass Pattern No.591, latency         240 ns
+Pass Pattern No.592, latency         240 ns
+Pass Pattern No.593, latency         240 ns
+Pass Pattern No.594, latency         240 ns
+Pass Pattern No.595, latency         240 ns
+Pass Pattern No.596, latency         240 ns
+Pass Pattern No.597, latency         240 ns
+Pass Pattern No.598, latency         240 ns
+Pass Pattern No.599, latency         240 ns
+Pass Pattern No.600, latency         240 ns
+Pass Pattern No.601, latency         240 ns
+Pass Pattern No.602, latency         240 ns
+Pass Pattern No.603, latency         240 ns
+Pass Pattern No.604, latency         240 ns
+Pass Pattern No.605, latency         240 ns
+Pass Pattern No.606, latency         240 ns
+Pass Pattern No.607, latency         240 ns
+Pass Pattern No.608, latency         240 ns
+Pass Pattern No.609, latency         240 ns
+Pass Pattern No.610, latency         240 ns
+Pass Pattern No.611, latency         240 ns
+Pass Pattern No.612, latency         240 ns
+Pass Pattern No.613, latency         240 ns
+Pass Pattern No.614, latency         240 ns
+Pass Pattern No.615, latency         240 ns
+Pass Pattern No.616, latency         240 ns
+Pass Pattern No.617, latency         240 ns
+Pass Pattern No.618, latency         240 ns
+Pass Pattern No.619, latency         240 ns
+Pass Pattern No.620, latency         240 ns
+Pass Pattern No.621, latency         240 ns
+Pass Pattern No.622, latency         240 ns
+Pass Pattern No.623, latency         240 ns
+Pass Pattern No.624, latency         240 ns
+Pass Pattern No.625, latency         240 ns
+Pass Pattern No.626, latency         240 ns
+Pass Pattern No.627, latency         240 ns
+Pass Pattern No.628, latency         240 ns
+Pass Pattern No.629, latency         240 ns
+Pass Pattern No.630, latency         240 ns
+Pass Pattern No.631, latency         240 ns
+Pass Pattern No.632, latency         240 ns
+Pass Pattern No.633, latency         240 ns
+Pass Pattern No.634, latency         240 ns
+Pass Pattern No.635, latency         240 ns
+Pass Pattern No.636, latency         240 ns
+Pass Pattern No.637, latency         240 ns
+Pass Pattern No.638, latency         240 ns
+Pass Pattern No.639, latency         240 ns
+Pass Pattern No.640, latency         240 ns
+Pass Pattern No.641, latency         240 ns
+Pass Pattern No.642, latency         240 ns
+Pass Pattern No.643, latency         240 ns
+Pass Pattern No.644, latency         240 ns
+Pass Pattern No.645, latency         240 ns
+Pass Pattern No.646, latency         240 ns
+Pass Pattern No.647, latency         240 ns
+Pass Pattern No.648, latency         240 ns
+Pass Pattern No.649, latency         240 ns
+Pass Pattern No.650, latency         240 ns
+Pass Pattern No.651, latency         240 ns
+Pass Pattern No.652, latency         240 ns
+Pass Pattern No.653, latency         240 ns
+Pass Pattern No.654, latency         240 ns
+Pass Pattern No.655, latency         240 ns
+Pass Pattern No.656, latency         240 ns
+Pass Pattern No.657, latency         240 ns
+Pass Pattern No.658, latency         240 ns
+Pass Pattern No.659, latency         240 ns
+Pass Pattern No.660, latency         240 ns
+Pass Pattern No.661, latency         240 ns
+Pass Pattern No.662, latency         240 ns
+Pass Pattern No.663, latency         240 ns
+Pass Pattern No.664, latency         240 ns
+Pass Pattern No.665, latency         240 ns
+Pass Pattern No.666, latency         240 ns
+Pass Pattern No.667, latency         240 ns
+Pass Pattern No.668, latency         240 ns
+Pass Pattern No.669, latency         240 ns
+Pass Pattern No.670, latency         240 ns
+Pass Pattern No.671, latency         240 ns
+Pass Pattern No.672, latency         240 ns
+Pass Pattern No.673, latency         240 ns
+Pass Pattern No.674, latency         240 ns
+Pass Pattern No.675, latency         240 ns
+Pass Pattern No.676, latency         240 ns
+Pass Pattern No.677, latency         240 ns
+Pass Pattern No.678, latency         240 ns
+Pass Pattern No.679, latency         240 ns
+Pass Pattern No.680, latency         240 ns
+Pass Pattern No.681, latency         240 ns
+Pass Pattern No.682, latency         240 ns
+Pass Pattern No.683, latency         240 ns
+Pass Pattern No.684, latency         240 ns
+Pass Pattern No.685, latency         240 ns
+Pass Pattern No.686, latency         240 ns
+Pass Pattern No.687, latency         240 ns
+Pass Pattern No.688, latency         240 ns
+Pass Pattern No.689, latency         240 ns
+Pass Pattern No.690, latency         240 ns
+Pass Pattern No.691, latency         240 ns
+Pass Pattern No.692, latency         240 ns
+Pass Pattern No.693, latency         240 ns
+Pass Pattern No.694, latency         240 ns
+Pass Pattern No.695, latency         240 ns
+Pass Pattern No.696, latency         240 ns
+Pass Pattern No.697, latency         240 ns
+Pass Pattern No.698, latency         240 ns
+Pass Pattern No.699, latency         240 ns
+Pass Pattern No.700, latency         240 ns
+Pass Pattern No.701, latency         240 ns
+Pass Pattern No.702, latency         240 ns
+Pass Pattern No.703, latency         240 ns
+Pass Pattern No.704, latency         240 ns
+Pass Pattern No.705, latency         240 ns
+Pass Pattern No.706, latency         240 ns
+Pass Pattern No.707, latency         240 ns
+Pass Pattern No.708, latency         240 ns
+Pass Pattern No.709, latency         240 ns
+Pass Pattern No.710, latency         240 ns
+Pass Pattern No.711, latency         240 ns
+Pass Pattern No.712, latency         240 ns
+Pass Pattern No.713, latency         240 ns
+Pass Pattern No.714, latency         240 ns
+Pass Pattern No.715, latency         240 ns
+Pass Pattern No.716, latency         240 ns
+Pass Pattern No.717, latency         240 ns
+Pass Pattern No.718, latency         240 ns
+Pass Pattern No.719, latency         240 ns
+Pass Pattern No.720, latency         240 ns
+Pass Pattern No.721, latency         240 ns
+Pass Pattern No.722, latency         240 ns
+Pass Pattern No.723, latency         240 ns
+Pass Pattern No.724, latency         240 ns
+Pass Pattern No.725, latency         240 ns
+Pass Pattern No.726, latency         240 ns
+Pass Pattern No.727, latency         240 ns
+Pass Pattern No.728, latency         240 ns
+Pass Pattern No.729, latency         240 ns
+Pass Pattern No.730, latency         240 ns
+Pass Pattern No.731, latency         240 ns
+Pass Pattern No.732, latency         240 ns
+Pass Pattern No.733, latency         240 ns
+Pass Pattern No.734, latency         240 ns
+Pass Pattern No.735, latency         240 ns
+Pass Pattern No.736, latency         240 ns
+Pass Pattern No.737, latency         240 ns
+Pass Pattern No.738, latency         240 ns
+Pass Pattern No.739, latency         240 ns
+Pass Pattern No.740, latency         240 ns
+Pass Pattern No.741, latency         240 ns
+Pass Pattern No.742, latency         240 ns
+Pass Pattern No.743, latency         240 ns
+Pass Pattern No.744, latency         240 ns
+Pass Pattern No.745, latency         240 ns
+Pass Pattern No.746, latency         240 ns
+Pass Pattern No.747, latency         240 ns
+Pass Pattern No.748, latency         240 ns
+Pass Pattern No.749, latency         240 ns
+Pass Pattern No.750, latency         240 ns
+Pass Pattern No.751, latency         240 ns
+Pass Pattern No.752, latency         240 ns
+Pass Pattern No.753, latency         240 ns
+Pass Pattern No.754, latency         240 ns
+Pass Pattern No.755, latency         240 ns
+Pass Pattern No.756, latency         240 ns
+Pass Pattern No.757, latency         240 ns
+Pass Pattern No.758, latency         240 ns
+Pass Pattern No.759, latency         240 ns
+Pass Pattern No.760, latency         240 ns
+Pass Pattern No.761, latency         240 ns
+Pass Pattern No.762, latency         240 ns
+Pass Pattern No.763, latency         240 ns
+Pass Pattern No.764, latency         240 ns
+Pass Pattern No.765, latency         240 ns
+Pass Pattern No.766, latency         240 ns
+Pass Pattern No.767, latency         240 ns
+Pass Pattern No.768, latency         240 ns
+Pass Pattern No.769, latency         240 ns
+Pass Pattern No.770, latency         240 ns
+Pass Pattern No.771, latency         240 ns
+Pass Pattern No.772, latency         240 ns
+Pass Pattern No.773, latency         240 ns
+Pass Pattern No.774, latency         240 ns
+Pass Pattern No.775, latency         240 ns
+Pass Pattern No.776, latency         240 ns
+Pass Pattern No.777, latency         240 ns
+Pass Pattern No.778, latency         240 ns
+Pass Pattern No.779, latency         240 ns
+Pass Pattern No.780, latency         240 ns
+Pass Pattern No.781, latency         240 ns
+Pass Pattern No.782, latency         240 ns
+Pass Pattern No.783, latency         240 ns
+Pass Pattern No.784, latency         240 ns
+Pass Pattern No.785, latency         240 ns
+Pass Pattern No.786, latency         240 ns
+Pass Pattern No.787, latency         240 ns
+Pass Pattern No.788, latency         240 ns
+Pass Pattern No.789, latency         240 ns
+Pass Pattern No.790, latency         240 ns
+Pass Pattern No.791, latency         240 ns
+Pass Pattern No.792, latency         240 ns
+Pass Pattern No.793, latency         240 ns
+Pass Pattern No.794, latency         240 ns
+Pass Pattern No.795, latency         240 ns
+Pass Pattern No.796, latency         240 ns
+Pass Pattern No.797, latency         240 ns
+Pass Pattern No.798, latency         240 ns
+Pass Pattern No.799, latency         240 ns
+Pass Pattern No.800, latency         240 ns
+Pass Pattern No.801, latency         240 ns
+Pass Pattern No.802, latency         240 ns
+Pass Pattern No.803, latency         240 ns
+Pass Pattern No.804, latency         240 ns
+Pass Pattern No.805, latency         240 ns
+Pass Pattern No.806, latency         240 ns
+Pass Pattern No.807, latency         240 ns
+Pass Pattern No.808, latency         240 ns
+Pass Pattern No.809, latency         240 ns
+Pass Pattern No.810, latency         240 ns
+Pass Pattern No.811, latency         240 ns
+Pass Pattern No.812, latency         240 ns
+Pass Pattern No.813, latency         240 ns
+Pass Pattern No.814, latency         240 ns
+Pass Pattern No.815, latency         240 ns
+Pass Pattern No.816, latency         240 ns
+Pass Pattern No.817, latency         240 ns
+Pass Pattern No.818, latency         240 ns
+Pass Pattern No.819, latency         240 ns
+Pass Pattern No.820, latency         240 ns
+Pass Pattern No.821, latency         240 ns
+Pass Pattern No.822, latency         240 ns
+Pass Pattern No.823, latency         240 ns
+Pass Pattern No.824, latency         240 ns
+Pass Pattern No.825, latency         240 ns
+Pass Pattern No.826, latency         240 ns
+Pass Pattern No.827, latency         240 ns
+Pass Pattern No.828, latency         240 ns
+Pass Pattern No.829, latency         240 ns
+Pass Pattern No.830, latency         240 ns
+Pass Pattern No.831, latency         240 ns
+Pass Pattern No.832, latency         240 ns
+Pass Pattern No.833, latency         240 ns
+Pass Pattern No.834, latency         240 ns
+Pass Pattern No.835, latency         240 ns
+Pass Pattern No.836, latency         240 ns
+Pass Pattern No.837, latency         240 ns
+Pass Pattern No.838, latency         240 ns
+Pass Pattern No.839, latency         240 ns
+Pass Pattern No.840, latency         240 ns
+Pass Pattern No.841, latency         240 ns
+Pass Pattern No.842, latency         240 ns
+Pass Pattern No.843, latency         240 ns
+Pass Pattern No.844, latency         240 ns
+Pass Pattern No.845, latency         240 ns
+Pass Pattern No.846, latency         240 ns
+Pass Pattern No.847, latency         240 ns
+Pass Pattern No.848, latency         240 ns
+Pass Pattern No.849, latency         240 ns
+Pass Pattern No.850, latency         240 ns
+Pass Pattern No.851, latency         240 ns
+Pass Pattern No.852, latency         240 ns
+Pass Pattern No.853, latency         240 ns
+Pass Pattern No.854, latency         240 ns
+Pass Pattern No.855, latency         240 ns
+Pass Pattern No.856, latency         240 ns
+Pass Pattern No.857, latency         240 ns
+Pass Pattern No.858, latency         240 ns
+Pass Pattern No.859, latency         240 ns
+Pass Pattern No.860, latency         240 ns
+Pass Pattern No.861, latency         240 ns
+Pass Pattern No.862, latency         240 ns
+Pass Pattern No.863, latency         240 ns
+Pass Pattern No.864, latency         240 ns
+Pass Pattern No.865, latency         240 ns
+Pass Pattern No.866, latency         240 ns
+Pass Pattern No.867, latency         240 ns
+Pass Pattern No.868, latency         240 ns
+Pass Pattern No.869, latency         240 ns
+Pass Pattern No.870, latency         240 ns
+Pass Pattern No.871, latency         240 ns
+Pass Pattern No.872, latency         240 ns
+Pass Pattern No.873, latency         240 ns
+Pass Pattern No.874, latency         240 ns
+Pass Pattern No.875, latency         240 ns
+Pass Pattern No.876, latency         240 ns
+Pass Pattern No.877, latency         240 ns
+Pass Pattern No.878, latency         240 ns
+Pass Pattern No.879, latency         240 ns
+Pass Pattern No.880, latency         240 ns
+Pass Pattern No.881, latency         240 ns
+Pass Pattern No.882, latency         240 ns
+Pass Pattern No.883, latency         240 ns
+Pass Pattern No.884, latency         240 ns
+Pass Pattern No.885, latency         240 ns
+Pass Pattern No.886, latency         240 ns
+Pass Pattern No.887, latency         240 ns
+Pass Pattern No.888, latency         240 ns
+Pass Pattern No.889, latency         240 ns
+Pass Pattern No.890, latency         240 ns
+Pass Pattern No.891, latency         240 ns
+Pass Pattern No.892, latency         240 ns
+Pass Pattern No.893, latency         240 ns
+Pass Pattern No.894, latency         240 ns
+Pass Pattern No.895, latency         240 ns
+Pass Pattern No.896, latency         240 ns
+Pass Pattern No.897, latency         240 ns
+Pass Pattern No.898, latency         240 ns
+Pass Pattern No.899, latency         240 ns
+Pass Pattern No.900, latency         240 ns
+Pass Pattern No.901, latency         240 ns
+Pass Pattern No.902, latency         240 ns
+Pass Pattern No.903, latency         240 ns
+Pass Pattern No.904, latency         240 ns
+Pass Pattern No.905, latency         240 ns
+Pass Pattern No.906, latency         240 ns
+Pass Pattern No.907, latency         240 ns
+Pass Pattern No.908, latency         240 ns
+Pass Pattern No.909, latency         240 ns
+Pass Pattern No.910, latency         240 ns
+Pass Pattern No.911, latency         240 ns
+Pass Pattern No.912, latency         240 ns
+Pass Pattern No.913, latency         240 ns
+Pass Pattern No.914, latency         240 ns
+Pass Pattern No.915, latency         240 ns
+Pass Pattern No.916, latency         240 ns
+Pass Pattern No.917, latency         240 ns
+Pass Pattern No.918, latency         240 ns
+Pass Pattern No.919, latency         240 ns
+Pass Pattern No.920, latency         240 ns
+Pass Pattern No.921, latency         240 ns
+Pass Pattern No.922, latency         240 ns
+Pass Pattern No.923, latency         240 ns
+Pass Pattern No.924, latency         240 ns
+Pass Pattern No.925, latency         240 ns
+Pass Pattern No.926, latency         240 ns
+Pass Pattern No.927, latency         240 ns
+Pass Pattern No.928, latency         240 ns
+Pass Pattern No.929, latency         240 ns
+Pass Pattern No.930, latency         240 ns
+Pass Pattern No.931, latency         240 ns
+Pass Pattern No.932, latency         240 ns
+Pass Pattern No.933, latency         240 ns
+Pass Pattern No.934, latency         240 ns
+Pass Pattern No.935, latency         240 ns
+Pass Pattern No.936, latency         240 ns
+Pass Pattern No.937, latency         240 ns
+Pass Pattern No.938, latency         240 ns
+Pass Pattern No.939, latency         240 ns
+Pass Pattern No.940, latency         240 ns
+Pass Pattern No.941, latency         240 ns
+Pass Pattern No.942, latency         240 ns
+Pass Pattern No.943, latency         240 ns
+Pass Pattern No.944, latency         240 ns
+Pass Pattern No.945, latency         240 ns
+Pass Pattern No.946, latency         240 ns
+Pass Pattern No.947, latency         240 ns
+Pass Pattern No.948, latency         240 ns
+Pass Pattern No.949, latency         240 ns
+Pass Pattern No.950, latency         240 ns
+Pass Pattern No.951, latency         240 ns
+Pass Pattern No.952, latency         240 ns
+Pass Pattern No.953, latency         240 ns
+Pass Pattern No.954, latency         240 ns
+Pass Pattern No.955, latency         240 ns
+Pass Pattern No.956, latency         240 ns
+Pass Pattern No.957, latency         240 ns
+Pass Pattern No.958, latency         240 ns
+Pass Pattern No.959, latency         240 ns
+Pass Pattern No.960, latency         240 ns
+Pass Pattern No.961, latency         240 ns
+Pass Pattern No.962, latency         240 ns
+Pass Pattern No.963, latency         240 ns
+Pass Pattern No.964, latency         240 ns
+Pass Pattern No.965, latency         240 ns
+Pass Pattern No.966, latency         240 ns
+Pass Pattern No.967, latency         240 ns
+Pass Pattern No.968, latency         240 ns
+Pass Pattern No.969, latency         240 ns
+Pass Pattern No.970, latency         240 ns
+Pass Pattern No.971, latency         240 ns
+Pass Pattern No.972, latency         240 ns
+Pass Pattern No.973, latency         240 ns
+Pass Pattern No.974, latency         240 ns
+Pass Pattern No.975, latency         240 ns
+Pass Pattern No.976, latency         240 ns
+Pass Pattern No.977, latency         240 ns
+Pass Pattern No.978, latency         240 ns
+Pass Pattern No.979, latency         240 ns
+Pass Pattern No.980, latency         240 ns
+Pass Pattern No.981, latency         240 ns
+Pass Pattern No.982, latency         240 ns
+Pass Pattern No.983, latency         240 ns
+Pass Pattern No.984, latency         240 ns
+Pass Pattern No.985, latency         240 ns
+Pass Pattern No.986, latency         240 ns
+Pass Pattern No.987, latency         240 ns
+Pass Pattern No.988, latency         240 ns
+Pass Pattern No.989, latency         240 ns
+Pass Pattern No.990, latency         240 ns
+Pass Pattern No.991, latency         240 ns
+Pass Pattern No.992, latency         240 ns
+Pass Pattern No.993, latency         240 ns
+Pass Pattern No.994, latency         240 ns
+Pass Pattern No.995, latency         240 ns
+Pass Pattern No.996, latency         240 ns
+Pass Pattern No.997, latency         240 ns
+Pass Pattern No.998, latency         240 ns
+Pass Pattern No.999, latency         240 ns
+Pass Pattern No.1000, latency         240 ns
+--------------------------------------------------------------------
+             ~(￣▽￣)~(＿△＿)~(￣▽￣)~(＿△＿)~(￣▽￣)~                 
+                                                                    
+                         Congratulations!                           
+                  You have passed all patterns!                     
+                                                                    
+                  Total Latency =      240000 ns                         
+--------------------------------------------------------------------
+Simulation complete via $finish(1) at time 540660 NS + 0
+./PATTERN.v:218   $finish;
+ncsim> exit
+TOOL:	irun	15.20-s084: Exiting on Apr 03, 2023 at 20:21:42 CST  (total: 00:00:02)

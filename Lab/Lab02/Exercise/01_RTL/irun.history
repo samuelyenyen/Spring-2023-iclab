@@ -1,0 +1,20 @@
+s1(22Feb2023:13:50:30):  irun TESTBED.v -define RTL -debug -notimingchecks -loadpli1 debpli:novas_pli_boot 
+s2(22Feb2023:13:51:15):  irun TESTBED.v -define RTL -debug -notimingchecks -loadpli1 debpli:novas_pli_boot 
+s3(22Feb2023:13:55:30):  irun TESTBED.v -define RTL -debug -notimingchecks -loadpli1 debpli:novas_pli_boot 
+s4(22Feb2023:13:55:35):  irun TESTBED.v -define RTL -debug -notimingchecks -loadpli1 debpli:novas_pli_boot 
+s5(22Feb2023:13:56:42):  irun TESTBED.v -define RTL -debug -notimingchecks -loadpli1 debpli:novas_pli_boot 
+s6(04Mar2023:23:53:34):  irun TESTBED.v -define RTL -debug 
+s7(05Mar2023:00:03:45):  irun TESTBED.v -define RTL -debug 
+s8(05Mar2023:00:07:13):  irun TESTBED.v -define RTL -debug 
+s9(05Mar2023:00:17:19):  irun TESTBED.v -define RTL -debug 
+s10(05Mar2023:00:17:43):  irun TESTBED.v -define RTL -debug 
+s11(05Mar2023:00:23:29):  irun TESTBED.v -define RTL -debug 
+s12(05Mar2023:00:34:30):  irun TESTBED.v -define RTL -debug 
+s13(05Mar2023:15:09:29):  irun TESTBED.v -define RTL -debug 
+s14(05Mar2023:15:10:20):  irun TESTBED.v -define RTL -debug 
+s15(05Mar2023:15:11:57):  irun TESTBED.v -define RTL -debug 
+s16(05Mar2023:15:13:57):  irun TESTBED.v -define RTL -debug 
+s17(05Mar2023:15:15:13):  irun TESTBED.v -define RTL -debug 
+s18(05Mar2023:16:11:17):  irun TESTBED.v -define RTL -debug 
+s19(05Mar2023:16:32:16):  irun TESTBED.v -define RTL -debug 
+s20(06Mar2023:19:23:21):  irun TESTBED.v -define RTL -debug 

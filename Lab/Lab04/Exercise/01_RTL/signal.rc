@@ -1,0 +1,155 @@
+Magic 271485
+Revision Verdi_P-2019.06
+
+; Window Layout <x> <y> <width> <height> <signalwidth> <valuewidth>
+viewPort 8 31 1920 1017 231 145
+
+; File list:
+; openDirFile [-d delimiter] [-s time_offset] [-rf auto_bus_rule_file] path_name file_name
+openDirFile -d / "" "/RAID2/COURSE/iclab/iclab081/Lab04/Exercise/01_RTL/NN.fsdb"
+
+; file time scale:
+; fileTimeScale ### s|ms|us|ns|ps
+
+; signal spacing:
+signalSpacing 5
+
+; windowTimeUnit is used for zoom, cursor & marker
+; waveform viewport range
+zoom 2599302621.740955 2599776404.331367
+cursor 2599350000.000000
+marker 0.000000
+
+; user define markers
+; userMarker time_pos marker_name color linestyle
+; visible top row signal index
+top 30
+; marker line index
+markerPos 72
+
+; event list
+; addEvent event_name event_expression
+; curEvent event_name
+
+
+
+COMPLEX_EVENT_BEGIN
+
+
+COMPLEX_EVENT_END
+
+
+
+; toolbar current search type
+; curSTATUS search_type
+curSTATUS ByChange
+
+
+addGroup "G1"
+activeDirFile "" "/RAID2/COURSE/iclab/iclab081/Lab04/Exercise/01_RTL/NN.fsdb"
+addSignal -h 15 /TESTBED/I_NN/cal_h_flag
+addSignal -h 15 -holdScope in_valid
+addSignal -h 15 -holdScope rst_n
+addSignal -h 15 -UNSIGNED -UDEC -holdScope input_counter[3:0]
+addSignal -h 15 -UNSIGNED -IEEE754 -holdScope weight_v[31:0]
+addSignal -h 15 -UNSIGNED -IEEE754 -holdScope U_FIFO[0:8]
+addSignal -h 15 -UNSIGNED -IEEE754 -holdScope W_FIFO[0:8]
+addSignal -h 15 -UNSIGNED -IEEE754 -holdScope data_x3_temp[0:2]
+addSignal -h 15 -holdScope x_counter[1:0]
+addSignal -expanded -h 15 -UNSIGNED -IEEE754 -holdScope data_h_temp[0:2]
+addSignal -h 15 -UNSIGNED -IEEE754 -holdScope data_h_temp[0][31:0]
+addSignal -h 15 -UNSIGNED -IEEE754 -holdScope data_h_temp[1][31:0]
+addSignal -h 15 -UNSIGNED -IEEE754 -holdScope data_h_temp[2][31:0]
+addGroup "G2"
+addSignal -h 15 -UNSIGNED -IEEE754 /TESTBED/I_NN/acc_Ux[31:0]
+addSignal -h 15 -UNSIGNED -IEEE754 -holdScope acc_Wh[31:0]
+addGroup "G3"
+addSignal -h 15 -UNSIGNED -IEEE754 /TESTBED/I_NN/mac1_in1[31:0]
+addSignal -h 15 -UNSIGNED -IEEE754 -holdScope mac1_in2[31:0]
+addSignal -h 15 -UNSIGNED -IEEE754 -holdScope mac1_in3[31:0]
+addSignal -h 15 -UNSIGNED -IEEE754 -holdScope mac1_out[31:0]
+addGroup "G4"
+addSignal -h 15 -UNSIGNED -IEEE754 /TESTBED/I_NN/mac2_in1[31:0]
+addSignal -h 15 -UNSIGNED -IEEE754 -holdScope mac2_in2[31:0]
+addSignal -h 15 -UNSIGNED -IEEE754 -holdScope mac2_in3[31:0]
+addSignal -h 15 -UNSIGNED -IEEE754 -holdScope mac2_out[31:0]
+addGroup "G5"
+addSignal -h 15 -UNSIGNED -IEEE754 /TESTBED/I_NN/add1_in1[31:0]
+addSignal -h 15 -UNSIGNED -IEEE754 -holdScope add1_in2[31:0]
+addSignal -h 15 -UNSIGNED -IEEE754 -holdScope add1_out[31:0]
+addGroup "G6"
+addSignal -h 15 -UNSIGNED -IEEE754 /TESTBED/I_NN/mult1_in1[31:0]
+addSignal -h 15 -UNSIGNED -IEEE754 -holdScope mult1_in2[31:0]
+addSignal -h 15 -UNSIGNED -IEEE754 -holdScope mult1_out[31:0]
+addGroup "G7"
+addSignal -h 15 -UNSIGNED -IEEE754 /TESTBED/I_NN/h[0][0:2]
+addSignal -h 15 -UNSIGNED -IEEE754 -holdScope h[1][0:2]
+addSignal -h 15 -UNSIGNED -IEEE754 -holdScope h[2][0:2]
+addSignal -h 15 -holdScope col_counter[1:0]
+addSignal -h 15 -holdScope row_counter[1:0]
+addGroup "G8"
+addSignal -h 15 /TESTBED/I_NN/clk
+addSignal -h 15 -holdScope cal_y_flag
+addSignal -h 15 -UNSIGNED -IEEE754 -holdScope V_FIFO[0:8]
+addSignal -expanded -h 15 -UNSIGNED -IEEE754 -holdScope h[0:2]
+addSignal -h 15 -holdScope col_counter_h[1:0]
+addSignal -h 15 -holdScope row_counter_h[1:0]
+addSignal -h 15 -UNSIGNED -IEEE754 -holdScope acc_Vh[31:0]
+addGroup "G9"
+addSignal -h 15 -UNSIGNED -IEEE754 /TESTBED/I_NN/mac3_in1[31:0]
+addSignal -h 15 -UNSIGNED -IEEE754 -holdScope mac3_in2[31:0]
+addSignal -h 15 -UNSIGNED -IEEE754 -holdScope mac3_in3[31:0]
+addSignal -h 15 -UNSIGNED -IEEE754 -holdScope mac3_out[31:0]
+addSignal -h 15 -UNSIGNED -IEEE754 -holdScope exp1_in1[31:0]
+addSignal -h 15 -UNSIGNED -IEEE754 -holdScope exp1_out[31:0]
+addSignal -h 15 -UNSIGNED -IEEE754 -holdScope add2_in1[31:0]
+addSignal -h 15 -UNSIGNED -IEEE754 -holdScope add2_out[31:0]
+addSignal -h 15 -UNSIGNED -IEEE754 -holdScope recip1_out[31:0]
+addSignal -h 15 -holdScope col_counter_y[1:0]
+addSignal -h 15 -holdScope row_counter_y[1:0]
+addSignal -expanded -h 15 -holdScope y[0:2]
+addSignal -h 15 -UNSIGNED -IEEE754 -holdScope y[0][0:2]
+addSignal -h 15 -UNSIGNED -IEEE754 -holdScope y[1][0:2]
+addSignal -h 15 -UNSIGNED -IEEE754 -holdScope y[2][0:2]
+addGroup "G10"
+addSignal -h 15 -UNSIGNED -IEEE754 /TESTBED/I_NN/out[31:0]
+addSignal -h 15 -holdScope out_valid
+addSignal -h 15 -holdScope curr_state[1:0]
+addSignal -h 15 -holdScope next_state[1:0]
+addSignal -h 15 -holdScope output_counter[3:0]
+addGroup "G11"
+addGroup "G12"
+addGroup "G13"
+
+; getSignalForm Scope Hierarchy Status
+; active file of getSignalForm
+activeDirFile "" "/RAID2/COURSE/iclab/iclab081/Lab04/Exercise/01_RTL/NN.fsdb"
+
+GETSIGNALFORM_SCOPE_HIERARCHY_BEGIN
+getSignalForm close
+
+"/DW_fp_dp3"
+"/TESTBED"
+"/TESTBED/I_NN"
+"/TESTBED/I_PATTERN"
+"/TESTBED/I_PATTERN/cmp1"
+
+SCOPE_LIST_BEGIN
+"/DW_fp_cmp"
+"/DW_fp_dp3"
+"/DW_fp_add"
+"/TESTBED/I_NN"
+"/TESTBED"
+"/TESTBED/I_PATTERN"
+"/TESTBED/I_NN/add1"
+"/TESTBED/I_NN/mult1"
+"/TESTBED/I_NN/mac1"
+"/TESTBED/I_NN/mac2"
+"/TESTBED/I_NN/MULT1"
+"/TESTBED/I_PATTERN/cmp1"
+"/TESTBED/I_PATTERN/cmp1/parameter_check"
+SCOPE_LIST_END
+
+GETSIGNALFORM_SCOPE_HIERARCHY_END
+
+

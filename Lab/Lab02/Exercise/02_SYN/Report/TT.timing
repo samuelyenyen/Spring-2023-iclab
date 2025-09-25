@@ -1,0 +1,52 @@
+Information: Updating design information... (UID-85)
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : QUEEN
+Version: R-2020.09
+Date   : Sun Mar  5 16:33:08 2023
+****************************************
+
+Operating Conditions: slow   Library: slow
+Wire Load Model Mode: top
+
+  Startpoint: col[3] (input port clocked by clk)
+  Endpoint: cross4_reg[3]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     3.00       3.00 r
+  col[3] (in)                              0.00       3.00 r
+  U3825/Y (NAND2X4)                        0.05       3.05 f
+  U3828/Y (NAND2X4)                        0.14       3.19 r
+  U2351/Y (INVX2)                          0.12       3.31 f
+  U3135/CO (ADDFXL)                        1.28       4.60 f
+  U3139/Y (XNOR2XL)                        0.35       4.95 r
+  U2330/Y (OR2X2)                          0.20       5.15 r
+  U3235/Y (NOR3XL)                         0.14       5.30 f
+  U4186/Y (AOI22XL)                        0.19       5.49 r
+  U2873/Y (OAI21XL)                        0.11       5.60 f
+  cross4_reg[3]/D (DFFHQX1)                0.00       5.60 f
+  data arrival time                                   5.60
+
+  clock clk (rise edge)                    6.00       6.00
+  clock network delay (ideal)              0.00       6.00
+  cross4_reg[3]/CK (DFFHQX1)               0.00       6.00 r
+  library setup time                      -0.40       5.60
+  data required time                                  5.60
+  -----------------------------------------------------------
+  data required time                                  5.60
+  data arrival time                                  -5.60
+  -----------------------------------------------------------
+  slack (MET)                                         0.00
+
+
+1

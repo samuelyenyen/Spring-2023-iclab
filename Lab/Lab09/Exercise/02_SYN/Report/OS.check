@@ -1,0 +1,46 @@
+ 
+****************************************
+check_design summary:
+Version:     T-2022.03
+Date:        Wed May  3 02:11:22 2023
+****************************************
+
+                   Name                                            Total
+--------------------------------------------------------------------------------
+Cells                                                              32
+    Cells do not drive (LINT-1)                                    32
+--------------------------------------------------------------------------------
+
+Warning: In design 'OS', cell 'C44142' does not drive any nets. (LINT-1)
+Warning: In design 'OS', cell 'B_3765' does not drive any nets. (LINT-1)
+Warning: In design 'OS', cell 'C44154' does not drive any nets. (LINT-1)
+Warning: In design 'OS', cell 'B_3767' does not drive any nets. (LINT-1)
+Warning: In design 'OS', cell 'B_3768' does not drive any nets. (LINT-1)
+Warning: In design 'OS', cell 'B_3769' does not drive any nets. (LINT-1)
+Warning: In design 'OS', cell 'B_3770' does not drive any nets. (LINT-1)
+Warning: In design 'OS', cell 'B_3771' does not drive any nets. (LINT-1)
+Warning: In design 'OS', cell 'B_3772' does not drive any nets. (LINT-1)
+Warning: In design 'OS', cell 'C44695' does not drive any nets. (LINT-1)
+Warning: In design 'OS', cell 'C44960' does not drive any nets. (LINT-1)
+Warning: In design 'OS', cell 'C45223' does not drive any nets. (LINT-1)
+Warning: In design 'OS', cell 'C45747' does not drive any nets. (LINT-1)
+Warning: In design 'OS', cell 'C46012' does not drive any nets. (LINT-1)
+Warning: In design 'OS', cell 'C46275' does not drive any nets. (LINT-1)
+Warning: In design 'OS', cell 'C46799' does not drive any nets. (LINT-1)
+Warning: In design 'OS', cell 'C47064' does not drive any nets. (LINT-1)
+Warning: In design 'OS', cell 'C47327' does not drive any nets. (LINT-1)
+Warning: In design 'OS', cell 'C47587' does not drive any nets. (LINT-1)
+Warning: In design 'OS', cell 'B_3793' does not drive any nets. (LINT-1)
+Warning: In design 'OS', cell 'B_3794' does not drive any nets. (LINT-1)
+Warning: In design 'OS', cell 'B_3795' does not drive any nets. (LINT-1)
+Warning: In design 'OS', cell 'B_3796' does not drive any nets. (LINT-1)
+Warning: In design 'OS', cell 'B_3797' does not drive any nets. (LINT-1)
+Warning: In design 'OS', cell 'B_3798' does not drive any nets. (LINT-1)
+Warning: In design 'OS', cell 'B_3799' does not drive any nets. (LINT-1)
+Warning: In design 'OS', cell 'B_3800' does not drive any nets. (LINT-1)
+Warning: In design 'OS', cell 'B_3801' does not drive any nets. (LINT-1)
+Warning: In design 'OS', cell 'B_3802' does not drive any nets. (LINT-1)
+Warning: In design 'OS', cell 'B_3803' does not drive any nets. (LINT-1)
+Warning: In design 'OS', cell 'B_3804' does not drive any nets. (LINT-1)
+Warning: In design 'OS', cell 'B_3805' does not drive any nets. (LINT-1)
+1

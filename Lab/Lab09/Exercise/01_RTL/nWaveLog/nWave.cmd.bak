@@ -1,0 +1,564 @@
+wvResizeWindow -win $_nWave1 8 31 893 202
+wvResizeWindow -win $_nWave1 0 23 1920 1017
+wvResizeWindow -win $_nWave1 24 31 893 202
+wvResizeWindow -win $_nWave1 0 23 1920 1017
+wvResizeWindow -win $_nWave1 0 23 1920 1017
+wvResizeWindow -win $_nWave1 0 23 1920 1017
+wvResizeWindow -win $_nWave1 0 23 1920 1017
+wvResizeWindow -win $_nWave1 24 31 893 202
+wvResizeWindow -win $_nWave1 24 31 893 202
+wvResizeWindow -win $_nWave1 24 31 893 202
+wvResizeWindow -win $_nWave1 24 31 893 202
+wvResizeWindow -win $_nWave1 8 31 1920 1017
+wvSetPosition -win $_nWave1 {("G1" 0)}
+wvOpenFile -win $_nWave1 \
+           {/RAID2/COURSE/iclab/iclab081/Lab09/Exercise/01_RTL/OSB.fsdb}
+wvGetSignalOpen -win $_nWave1
+wvGetSignalSetScope -win $_nWave1 "/\$unit_0x08175a18"
+wvGetSignalSetScope -win $_nWave1 "/TESTBED"
+wvGetSignalSetScope -win $_nWave1 "/TESTBED/inf"
+wvGetSignalSetScope -win $_nWave1 "/TESTBED/dut_p"
+wvGetSignalSetScope -win $_nWave1 "/TESTBED/inf"
+wvGetSignalSetScope -win $_nWave1 "/TESTBED/dut_p"
+wvSetPosition -win $_nWave1 {("G1" 2)}
+wvSetPosition -win $_nWave1 {("G1" 2)}
+wvAddSignal -win $_nWave1 -clear
+wvAddSignal -win $_nWave1 -group {"G1" \
+{/TESTBED/dut_p/curr_state\[4:0\]} \
+{/TESTBED/dut_p/next_state\[4:0\]} \
+}
+wvAddSignal -win $_nWave1 -group {"G2" \
+}
+wvSelectSignal -win $_nWave1 {( "G1" 1 2 )} 
+wvSetPosition -win $_nWave1 {("G1" 2)}
+wvGetSignalClose -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomIn -win $_nWave1
+wvZoomOut -win $_nWave1
+wvGetSignalOpen -win $_nWave1
+wvGetSignalSetScope -win $_nWave1 "/\$unit_0x08175a18"
+wvGetSignalSetScope -win $_nWave1 "/TESTBED"
+wvGetSignalSetScope -win $_nWave1 "/TESTBED/dut_p"
+wvSetPosition -win $_nWave1 {("G1" 5)}
+wvSetPosition -win $_nWave1 {("G1" 5)}
+wvAddSignal -win $_nWave1 -clear
+wvAddSignal -win $_nWave1 -group {"G1" \
+{/TESTBED/dut_p/curr_state\[4:0\]} \
+{/TESTBED/dut_p/next_state\[4:0\]} \
+{/TESTBED/dut_p/full} \
+{/TESTBED/dut_p/lack} \
+{/TESTBED/dut_p/lack_money} \
+}
+wvAddSignal -win $_nWave1 -group {"G2" \
+}
+wvSelectSignal -win $_nWave1 {( "G1" 3 4 5 )} 
+wvSetPosition -win $_nWave1 {("G1" 5)}
+wvGetSignalClose -win $_nWave1
+wvSetPosition -win $_nWave1 {("G1" 3)}
+wvSetPosition -win $_nWave1 {("G1" 5)}
+wvSetPosition -win $_nWave1 {("G2" 0)}
+wvMoveSelected -win $_nWave1
+wvSetPosition -win $_nWave1 {("G2" 3)}
+wvSetPosition -win $_nWave1 {("G2" 3)}
+wvGetSignalOpen -win $_nWave1
+wvGetSignalSetScope -win $_nWave1 "/\$unit_0x08175a18"
+wvGetSignalSetScope -win $_nWave1 "/TESTBED"
+wvGetSignalSetScope -win $_nWave1 "/TESTBED/dut_p"
+wvGetSignalSetScope -win $_nWave1 "/TESTBED/dut_p"
+wvSetPosition -win $_nWave1 {("G2" 4)}
+wvSetPosition -win $_nWave1 {("G2" 4)}
+wvAddSignal -win $_nWave1 -clear
+wvAddSignal -win $_nWave1 -group {"G1" \
+{/TESTBED/dut_p/curr_state\[4:0\]} \
+{/TESTBED/dut_p/next_state\[4:0\]} \
+}
+wvAddSignal -win $_nWave1 -group {"G2" \
+{/TESTBED/dut_p/full} \
+{/TESTBED/dut_p/lack} \
+{/TESTBED/dut_p/lack_money} \
+{/TESTBED/dut_p/user_stocks\[17:0\]} \
+}
+wvAddSignal -win $_nWave1 -group {"G3" \
+}
+wvSelectSignal -win $_nWave1 {( "G2" 4 )} 
+wvSetPosition -win $_nWave1 {("G2" 4)}
+wvGetSignalClose -win $_nWave1
+wvSetPosition -win $_nWave1 {("G3" 0)}
+wvMoveSelected -win $_nWave1
+wvSetPosition -win $_nWave1 {("G3" 1)}
+wvSetPosition -win $_nWave1 {("G3" 1)}
+wvSetCursor -win $_nWave1 155379.587012 -snap {("G3" 1)}
+wvSetCursor -win $_nWave1 185112.717860 -snap {("G2" 2)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvZoomIn -win $_nWave1
+wvGetSignalOpen -win $_nWave1
+wvSetPosition -win $_nWave1 {("G3" 2)}
+wvSetPosition -win $_nWave1 {("G3" 2)}
+wvAddSignal -win $_nWave1 -clear
+wvAddSignal -win $_nWave1 -group {"G1" \
+{/TESTBED/dut_p/curr_state\[4:0\]} \
+{/TESTBED/dut_p/next_state\[4:0\]} \
+}
+wvAddSignal -win $_nWave1 -group {"G2" \
+{/TESTBED/dut_p/full} \
+{/TESTBED/dut_p/lack} \
+{/TESTBED/dut_p/lack_money} \
+}
+wvAddSignal -win $_nWave1 -group {"G3" \
+{/TESTBED/dut_p/user_stocks\[17:0\]} \
+{/TESTBED/dut_p/clk} \
+}
+wvAddSignal -win $_nWave1 -group {"G4" \
+}
+wvSelectSignal -win $_nWave1 {( "G3" 2 )} 
+wvSetPosition -win $_nWave1 {("G3" 2)}
+wvGetSignalClose -win $_nWave1
+wvSetPosition -win $_nWave1 {("G2" 3)}
+wvSetPosition -win $_nWave1 {("G1" 1)}
+wvSetPosition -win $_nWave1 {("G1" 0)}
+wvMoveSelected -win $_nWave1
+wvSetPosition -win $_nWave1 {("G1" 0)}
+wvSetPosition -win $_nWave1 {("G1" 1)}
+wvSelectSignal -win $_nWave1 {( "G2" 1 )} 
+wvSetCursor -win $_nWave1 25322674.654712 -snap {("G2" 1)}
+wvGetSignalOpen -win $_nWave1
+wvGetSignalSetScope -win $_nWave1 "/\$unit_0x08175a18"
+wvGetSignalSetScope -win $_nWave1 "/TESTBED"
+wvGetSignalSetScope -win $_nWave1 "/TESTBED/dut_p"
+wvGetSignalSetScope -win $_nWave1 "/TESTBED/dut_p"
+wvSetPosition -win $_nWave1 {("G4" 0)}
+wvSetPosition -win $_nWave1 {("G3" 1)}
+wvGetSignalSetScope -win $_nWave1 "/TESTBED/dut_p"
+wvSetPosition -win $_nWave1 {("G1" 2)}
+wvSetPosition -win $_nWave1 {("G1" 2)}
+wvAddSignal -win $_nWave1 -clear
+wvAddSignal -win $_nWave1 -group {"G1" \
+{/TESTBED/dut_p/clk} \
+{/TESTBED/dut_p/item_t\[1:0\]} \
+{/TESTBED/dut_p/curr_state\[4:0\]} \
+{/TESTBED/dut_p/next_state\[4:0\]} \
+}
+wvAddSignal -win $_nWave1 -group {"G2" \
+{/TESTBED/dut_p/full} \
+{/TESTBED/dut_p/lack} \
+{/TESTBED/dut_p/lack_money} \
+}
+wvAddSignal -win $_nWave1 -group {"G3" \
+{/TESTBED/dut_p/user_stocks\[17:0\]} \
+}
+wvAddSignal -win $_nWave1 -group {"G4" \
+}
+wvSelectSignal -win $_nWave1 {( "G1" 2 )} 
+wvSetPosition -win $_nWave1 {("G1" 2)}
+wvGetSignalClose -win $_nWave1
+wvSetPosition -win $_nWave1 {("G1" 3)}
+wvSetPosition -win $_nWave1 {("G1" 4)}
+wvSetPosition -win $_nWave1 {("G2" 0)}
+wvSetPosition -win $_nWave1 {("G2" 1)}
+wvSetPosition -win $_nWave1 {("G2" 2)}
+wvSetPosition -win $_nWave1 {("G2" 3)}
+wvSetPosition -win $_nWave1 {("G3" 0)}
+wvMoveSelected -win $_nWave1
+wvSetPosition -win $_nWave1 {("G3" 1)}
+wvSaveSignal -win $_nWave1 \
+           "/RAID2/COURSE/iclab/iclab081/Lab09/Exercise/01_RTL/signal.rc"
+wvOpenFile -win $_nWave1 \
+           {/RAID2/COURSE/iclab/iclab081/Lab09/Exercise/03_GATE/OS_TA_SYN.fsdb}
+wvGetSignalOpen -win $_nWave1
+wvGetSignalSetScope -win $_nWave1 "/\$unit_0x08175a18"
+wvGetSignalSetScope -win $_nWave1 "/TESTBED"
+wvGetSignalSetScope -win $_nWave1 "/TESTBED/dut_p"
+wvGetSignalSetScope -win $_nWave1 "/TESTBED/dut_p/OS"
+wvSetPosition -win $_nWave1 {("G4" 0)}
+wvSetPosition -win $_nWave1 {("G1" 2)}
+wvSetPosition -win $_nWave1 {("G6" 14)}
+wvSetPosition -win $_nWave1 {("G6" 14)}
+wvAddSignal -win $_nWave1 -clear
+wvAddSignal -win $_nWave1 -group {"G1" \
+}
+wvSetActiveFile -win $_nWave1 \
+           {/RAID2/COURSE/iclab/iclab081/Lab09/Exercise/01_RTL/OSB.fsdb}
+wvAddSignal -win $_nWave1 -group {"G1" {/TESTBED/dut_p/clk} \
+{/TESTBED/dut_p/curr_state\[4:0\]} \
+{/TESTBED/dut_p/next_state\[4:0\]} \
+}
+wvAddSignal -win $_nWave1 -group {"G2" \
+{/TESTBED/dut_p/full} \
+{/TESTBED/dut_p/lack} \
+{/TESTBED/dut_p/lack_money} \
+}
+wvAddSignal -win $_nWave1 -group {"G3" \
+{/TESTBED/dut_p/item_t\[1:0\]} \
+{/TESTBED/dut_p/user_stocks\[17:0\]} \
+}
+wvAddSignal -win $_nWave1 -group {"G4" \
+}
+wvSetActiveFile -win $_nWave1 \
+           {/RAID2/COURSE/iclab/iclab081/Lab09/Exercise/03_GATE/OS_TA_SYN.fsdb}
+wvAddSignal -win $_nWave1 -group {"G4" {/TESTBED/dut_p/OS/item_num_t\[5:0\]} \
+{/TESTBED/dut_p/OS/item_t\[1:0\]} \
+{/TESTBED/dut_p/OS/lack_money} \
+{/TESTBED/dut_p/OS/money_t\[15:0\]} \
+}
+wvAddSignal -win $_nWave1 -group {"G5" \
+{/TESTBED/dut_p/OS/act_valid_t} \
+{/TESTBED/dut_p/OS/amnt_valid_t} \
+{/TESTBED/dut_p/OS/check_count\[2:0\]} \
+{/TESTBED/dut_p/OS/clk} \
+{/TESTBED/dut_p/OS/curr_state\[4:0\]} \
+{/TESTBED/dut_p/OS/full} \
+{/TESTBED/dut_p/OS/id_flag} \
+{/TESTBED/dut_p/OS/id_t1\[7:0\]} \
+{/TESTBED/dut_p/OS/id_t2\[7:0\]} \
+{/TESTBED/dut_p/OS/id_valid_t} \
+{/TESTBED/dut_p/OS/inf_C_addr\[7:0\]} \
+{/TESTBED/dut_p/OS/inf_C_data_r\[63:0\]} \
+{/TESTBED/dut_p/OS/inf_C_data_w\[63:0\]} \
+{/TESTBED/dut_p/OS/inf_C_in_valid} \
+{/TESTBED/dut_p/OS/inf_C_out_valid} \
+{/TESTBED/dut_p/OS/inf_C_r_wb} \
+{/TESTBED/dut_p/OS/inf_D\[15:0\]} \
+{/TESTBED/dut_p/OS/inf_act_valid} \
+{/TESTBED/dut_p/OS/inf_amnt_valid} \
+{/TESTBED/dut_p/OS/inf_complete} \
+{/TESTBED/dut_p/OS/inf_err_msg\[3:0\]} \
+{/TESTBED/dut_p/OS/inf_id_valid} \
+{/TESTBED/dut_p/OS/inf_item_valid} \
+{/TESTBED/dut_p/OS/inf_num_valid} \
+{/TESTBED/dut_p/OS/inf_out_info\[31:0\]} \
+{/TESTBED/dut_p/OS/inf_out_valid} \
+{/TESTBED/dut_p/OS/inf_rst_n} \
+}
+wvAddSignal -win $_nWave1 -group {"G6" \
+{/TESTBED/dut_p/OS/next_state\[3:0\]} \
+{/TESTBED/dut_p/OS/return_qua\[255:0\]} \
+{/TESTBED/dut_p/OS/sell_exp\[11:0\]} \
+{/TESTBED/dut_p/OS/sell_history\[15:0\]} \
+{/TESTBED/dut_p/OS/sell_history_array\[2047:0\]} \
+{/TESTBED/dut_p/OS/sell_level_b\[1:0\]} \
+{/TESTBED/dut_p/OS/sell_money_b\[15:0\]} \
+{/TESTBED/dut_p/OS/sell_stocks\[17:0\]} \
+{/TESTBED/dut_p/OS/user_exp\[11:2\]} \
+{/TESTBED/dut_p/OS/user_history\[15:0\]} \
+{/TESTBED/dut_p/OS/user_level_b\[1:0\]} \
+{/TESTBED/dut_p/OS/user_money\[15:0\]} \
+{/TESTBED/dut_p/OS/user_money_b\[15:0\]} \
+{/TESTBED/dut_p/OS/user_stocks\[17:0\]} \
+}
+wvAddSignal -win $_nWave1 -group {"G7" \
+}
+wvSelectSignal -win $_nWave1 {( "G6" 1 2 3 4 5 6 7 8 9 10 11 12 13 14 )} 
+wvSetPosition -win $_nWave1 {("G6" 14)}
+wvGetSignalClose -win $_nWave1
+wvScrollUp -win $_nWave1 16
+wvSelectSignal -win $_nWave1 {( "G3" 2 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 1 2 3 )} {( "G2" 1 2 3 )} {( "G3" 1 2 )} \
+           
+wvCut -win $_nWave1
+wvSetPosition -win $_nWave1 {("G6" 14)}
+wvSelectSignal -win $_nWave1 {( "G5" 4 )} 
+wvSetPosition -win $_nWave1 {("G5" 4)}
+wvSetPosition -win $_nWave1 {("G5" 2)}
+wvSetPosition -win $_nWave1 {("G4" 4)}
+wvSetPosition -win $_nWave1 {("G4" 3)}
+wvSetPosition -win $_nWave1 {("G4" 2)}
+wvSetPosition -win $_nWave1 {("G4" 1)}
+wvSetPosition -win $_nWave1 {("G4" 0)}
+wvSetPosition -win $_nWave1 {("G3" 0)}
+wvSetPosition -win $_nWave1 {("G2" 0)}
+wvSetPosition -win $_nWave1 {("G1" 0)}
+wvMoveSelected -win $_nWave1
+wvSetPosition -win $_nWave1 {("G1" 0)}
+wvSetPosition -win $_nWave1 {("G1" 1)}
+wvScrollDown -win $_nWave1 2
+wvScrollDown -win $_nWave1 6
+wvSelectSignal -win $_nWave1 {( "G5" 26 )} 
+wvSetPosition -win $_nWave1 {("G5" 26)}
+wvSetPosition -win $_nWave1 {("G5" 24)}
+wvSetPosition -win $_nWave1 {("G5" 22)}
+wvSetPosition -win $_nWave1 {("G5" 21)}
+wvSetPosition -win $_nWave1 {("G5" 20)}
+wvSetPosition -win $_nWave1 {("G5" 19)}
+wvSetPosition -win $_nWave1 {("G5" 17)}
+wvSetPosition -win $_nWave1 {("G5" 16)}
+wvSetPosition -win $_nWave1 {("G5" 15)}
+wvSetPosition -win $_nWave1 {("G5" 13)}
+wvSetPosition -win $_nWave1 {("G5" 12)}
+wvSetPosition -win $_nWave1 {("G5" 10)}
+wvSetPosition -win $_nWave1 {("G5" 9)}
+wvSetPosition -win $_nWave1 {("G5" 8)}
+wvSetPosition -win $_nWave1 {("G5" 7)}
+wvSetPosition -win $_nWave1 {("G5" 6)}
+wvSetPosition -win $_nWave1 {("G5" 4)}
+wvSetPosition -win $_nWave1 {("G5" 2)}
+wvSetPosition -win $_nWave1 {("G5" 1)}
+wvSetPosition -win $_nWave1 {("G5" 0)}
+wvSetPosition -win $_nWave1 {("G4" 4)}
+wvSetPosition -win $_nWave1 {("G4" 3)}
+wvSetPosition -win $_nWave1 {("G4" 2)}
+wvSetPosition -win $_nWave1 {("G4" 1)}
+wvSetPosition -win $_nWave1 {("G4" 0)}
+wvSetPosition -win $_nWave1 {("G3" 0)}
+wvSetPosition -win $_nWave1 {("G2" 0)}
+wvSetPosition -win $_nWave1 {("G1" 1)}
+wvSetPosition -win $_nWave1 {("G1" 0)}
+wvSetPosition -win $_nWave1 {("G1" 1)}
+wvSetPosition -win $_nWave1 {("G2" 0)}
+wvSetPosition -win $_nWave1 {("G1" 1)}
+wvMoveSelected -win $_nWave1
+wvSetPosition -win $_nWave1 {("G1" 1)}
+wvSetPosition -win $_nWave1 {("G1" 2)}
+wvSelectSignal -win $_nWave1 {( "G5" 4 )} 
+wvSetPosition -win $_nWave1 {("G5" 4)}
+wvSetPosition -win $_nWave1 {("G5" 1)}
+wvSetPosition -win $_nWave1 {("G4" 3)}
+wvSetPosition -win $_nWave1 {("G4" 2)}
+wvSetPosition -win $_nWave1 {("G4" 1)}
+wvSetPosition -win $_nWave1 {("G4" 0)}
+wvSetPosition -win $_nWave1 {("G3" 0)}
+wvSetPosition -win $_nWave1 {("G2" 0)}
+wvSetPosition -win $_nWave1 {("G1" 2)}
+wvMoveSelected -win $_nWave1
+wvSetPosition -win $_nWave1 {("G1" 2)}
+wvSetPosition -win $_nWave1 {("G1" 3)}
+wvScrollDown -win $_nWave1 6
+wvScrollDown -win $_nWave1 2
+wvSelectSignal -win $_nWave1 {( "G6" 1 )} 
+wvSetPosition -win $_nWave1 {("G6" 1)}
+wvSetPosition -win $_nWave1 {("G5" 23)}
+wvSetPosition -win $_nWave1 {("G5" 20)}
+wvSetPosition -win $_nWave1 {("G5" 18)}
+wvSetPosition -win $_nWave1 {("G5" 17)}
+wvSetPosition -win $_nWave1 {("G5" 16)}
+wvSetPosition -win $_nWave1 {("G5" 15)}
+wvSetPosition -win $_nWave1 {("G5" 14)}
+wvSetPosition -win $_nWave1 {("G5" 13)}
+wvSetPosition -win $_nWave1 {("G5" 11)}
+wvSetPosition -win $_nWave1 {("G5" 10)}
+wvSetPosition -win $_nWave1 {("G5" 8)}
+wvSetPosition -win $_nWave1 {("G5" 7)}
+wvSetPosition -win $_nWave1 {("G5" 6)}
+wvSetPosition -win $_nWave1 {("G5" 5)}
+wvSetPosition -win $_nWave1 {("G5" 4)}
+wvSetPosition -win $_nWave1 {("G5" 3)}
+wvSetPosition -win $_nWave1 {("G5" 2)}
+wvSetPosition -win $_nWave1 {("G5" 1)}
+wvSetPosition -win $_nWave1 {("G5" 0)}
+wvSetPosition -win $_nWave1 {("G4" 4)}
+wvSetPosition -win $_nWave1 {("G4" 3)}
+wvSetPosition -win $_nWave1 {("G4" 2)}
+wvSetPosition -win $_nWave1 {("G4" 1)}
+wvSetPosition -win $_nWave1 {("G4" 0)}
+wvSetPosition -win $_nWave1 {("G3" 0)}
+wvSetPosition -win $_nWave1 {("G4" 0)}
+wvSetPosition -win $_nWave1 {("G4" 1)}
+wvSetPosition -win $_nWave1 {("G4" 0)}
+wvSetPosition -win $_nWave1 {("G3" 0)}
+wvSetPosition -win $_nWave1 {("G2" 0)}
+wvSetPosition -win $_nWave1 {("G1" 3)}
+wvSetPosition -win $_nWave1 {("G1" 2)}
+wvSetPosition -win $_nWave1 {("G1" 1)}
+wvSetPosition -win $_nWave1 {("G1" 0)}
+wvSetPosition -win $_nWave1 {("G1" 2)}
+wvSetPosition -win $_nWave1 {("G1" 3)}
+wvSetPosition -win $_nWave1 {("G2" 0)}
+wvSetPosition -win $_nWave1 {("G1" 3)}
+wvMoveSelected -win $_nWave1
+wvSetPosition -win $_nWave1 {("G1" 3)}
+wvSetPosition -win $_nWave1 {("G1" 4)}
+wvSetCursor -win $_nWave1 45023420.943667 -snap {("G1" 4)}
+wvSelectSignal -win $_nWave1 {( "G5" 12 )} 
+wvSelectSignal -win $_nWave1 {( "G5" 14 )} 
+wvSelectSignal -win $_nWave1 {( "G5" 12 )} 
+wvSetCursor -win $_nWave1 198830.959528 -snap {("G1" 1)}
+wvZoomIn -win $_nWave1
+wvScrollDown -win $_nWave1 8
+wvScrollUp -win $_nWave1 8
+wvScrollDown -win $_nWave1 8
+wvScrollUp -win $_nWave1 6
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 1
+wvSelectSignal -win $_nWave1 {( "G4" 3 )} 
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollUp -win $_nWave1 1
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G5" 12 )} 
+wvSelectSignal -win $_nWave1 {( "G5" 11 )} 
+wvSetCursor -win $_nWave1 26654.022230 -snap {("G5" 11)}
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSearchNext -win $_nWave1
+wvSetCursor -win $_nWave1 203231.061805 -snap {("G1" 1)}
+wvGoToTime -win $_nWave1 252750
+wvSelectSignal -win $_nWave1 {( "G1" 4 )} 
+wvSelectSignal -win $_nWave1 {( "G5" 13 )} 
+wvSetCursor -win $_nWave1 245108.697431 -snap {("G5" 13)}
+wvSetCursor -win $_nWave1 248947.456068 -snap {("G5" 13)}
+wvGetSignalOpen -win $_nWave1
+wvSetCursor -win $_nWave1 248223.161985 -snap {("G1" 1)}
+wvSetCursor -win $_nWave1 250685.761865 -snap {("G1" 4)}
+wvSetCursor -win $_nWave1 248440.450210 -snap {("G1" 1)}
+wvSetCursor -win $_nWave1 250830.620682 -snap {("G1" 4)}
+wvSetCursor -win $_nWave1 253148.361745 -snap {("G1" 1)}
+wvSelectSignal -win $_nWave1 {( "G5" 11 )} 
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvGoToTime -win $_nWave1 81450
+wvSelectSignal -win $_nWave1 {( "G5" 9 )} 
+wvSetCursor -win $_nWave1 81730.690854 -snap {("G1" 1)}
+wvSetCursor -win $_nWave1 77317.069148 -snap {("G1" 1)}
+wvSetCursor -win $_nWave1 81846.838794 -snap {("G1" 1)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSelectSignal -win $_nWave1 {( "G5" 9 )} 
+wvSelectSignal -win $_nWave1 {( "G5" 9 )} 
+wvGoToTime -win $_nWave1 203250
+wvSelectSignal -win $_nWave1 {( "G1" 3 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 3 )} 
+wvSetRadix -win $_nWave1 -format UDec
+wvSelectSignal -win $_nWave1 {( "G1" 4 )} 
+wvSelectSignal -win $_nWave1 {( "G1" 4 )} 
+wvSetRadix -win $_nWave1 -format UDec
+wvSetCursor -win $_nWave1 198826.699299 -snap {("G1" 1)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvUnknownSaveResult -win $_nWave1 -clear
+wvGetSignalOpen -win $_nWave1
+wvGetSignalClose -win $_nWave1
+wvSetCursor -win $_nWave1 207727.941722 -snap {("G1" 1)}
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvZoomOut -win $_nWave1
+wvSetCursor -win $_nWave1 194520.090023 -snap {("G1" 1)}
+wvSetCursor -win $_nWave1 197975.153788 -snap {("G1" 1)}
+wvSetCursor -win $_nWave1 203330.502626 -snap {("G1" 1)}
+wvSetCursor -win $_nWave1 206612.813203 -snap {("G1" 1)}
+wvSetCursor -win $_nWave1 207994.838710 -snap {("G1" 1)}
+wvDisplayGridCount -win $_nWave1 -off
+wvGetSignalClose -win $_nWave1
+wvReloadFile -win $_nWave1
+wvSetCursor -win $_nWave1 32477.599400 -snap {("G4" 3)}
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 1
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvScrollDown -win $_nWave1 0
+wvGetSignalOpen -win $_nWave1
+wvSetPosition -win $_nWave1 {("G2" 13)}
+wvSetPosition -win $_nWave1 {("G2" 13)}
+wvAddSignal -win $_nWave1 -clear
+wvAddSignal -win $_nWave1 -group {"G1" \
+{/TESTBED/dut_p/OS/clk} \
+{/TESTBED/dut_p/OS/inf_rst_n} \
+{/TESTBED/dut_p/OS/curr_state\[4:0\]} \
+}
+wvAddSignal -win $_nWave1 -group {"G2" \
+{/TESTBED/dut_p/OS/C_data_r_t\[63:0\]} \
+{/TESTBED/dut_p/OS/C_out_valid_t} \
+{/TESTBED/dut_p/OS/D_t\[2:0\]} \
+{/TESTBED/dut_p/OS/buy_count} \
+{/TESTBED/dut_p/OS/lack} \
+{/TESTBED/dut_p/OS/lack_money_t} \
+{/TESTBED/dut_p/OS/stock_ab1\[5:0\]} \
+{/TESTBED/dut_p/OS/stock_ab2\[5:0\]} \
+{/TESTBED/dut_p/OS/stocks_sell_ab\[17:0\]} \
+{/TESTBED/dut_p/OS/stocks_user_ab\[17:0\]} \
+{/TESTBED/dut_p/OS/user_exp_ab\[12:0\]} \
+{/TESTBED/dut_p/OS/user_exp_abb\[11:0\]} \
+{/TESTBED/dut_p/OS/user_level_ab\[1:0\]} \
+}
+wvAddSignal -win $_nWave1 -group {"G3" \
+}
+wvAddSignal -win $_nWave1 -group {"G4" \
+{/TESTBED/dut_p/OS/item_num_t\[5:0\]} \
+{/TESTBED/dut_p/OS/item_t\[1:0\]} \
+{/TESTBED/dut_p/OS/lack_money} \
+{/TESTBED/dut_p/OS/money_t\[15:0\]} \
+}
+wvAddSignal -win $_nWave1 -group {"G5" \
+{/TESTBED/dut_p/OS/act_valid_t} \
+{/TESTBED/dut_p/OS/amnt_valid_t} \
+{/TESTBED/dut_p/OS/check_count\[2:0\]} \
+{/TESTBED/dut_p/OS/full} \
+{/TESTBED/dut_p/OS/id_flag} \
+{/TESTBED/dut_p/OS/id_t1\[7:0\]} \
+{/TESTBED/dut_p/OS/id_t2\[7:0\]} \
+{/TESTBED/dut_p/OS/id_valid_t} \
+{/TESTBED/dut_p/OS/inf_C_addr\[7:0\]} \
+{/TESTBED/dut_p/OS/inf_C_data_r\[63:0\]} \
+{/TESTBED/dut_p/OS/inf_C_data_w\[63:0\]} \
+{/TESTBED/dut_p/OS/inf_C_in_valid} \
+{/TESTBED/dut_p/OS/inf_C_out_valid} \
+{/TESTBED/dut_p/OS/inf_C_r_wb} \
+{/TESTBED/dut_p/OS/inf_D\[15:0\]} \
+{/TESTBED/dut_p/OS/inf_act_valid} \
+{/TESTBED/dut_p/OS/inf_amnt_valid} \
+{/TESTBED/dut_p/OS/inf_complete} \
+{/TESTBED/dut_p/OS/inf_err_msg\[3:0\]} \
+{/TESTBED/dut_p/OS/inf_id_valid} \
+{/TESTBED/dut_p/OS/inf_item_valid} \
+{/TESTBED/dut_p/OS/inf_num_valid} \
+{/TESTBED/dut_p/OS/inf_out_info\[31:0\]} \
+{/TESTBED/dut_p/OS/inf_out_valid} \
+}
+wvAddSignal -win $_nWave1 -group {"G6" \
+{/TESTBED/dut_p/OS/sell_exp\[11:0\]} \
+{/TESTBED/dut_p/OS/sell_history\[15:0\]} \
+{/TESTBED/dut_p/OS/sell_level_b\[1:0\]} \
+{/TESTBED/dut_p/OS/sell_money_b\[15:0\]} \
+{/TESTBED/dut_p/OS/sell_stocks\[17:0\]} \
+{/TESTBED/dut_p/OS/user_exp\[11:2\]} \
+{/TESTBED/dut_p/OS/user_history\[15:0\]} \
+{/TESTBED/dut_p/OS/user_level_b\[1:0\]} \
+{/TESTBED/dut_p/OS/user_money\[15:0\]} \
+{/TESTBED/dut_p/OS/user_money_b\[15:0\]} \
+{/TESTBED/dut_p/OS/user_stocks\[17:0\]} \
+}
+wvAddSignal -win $_nWave1 -group {"G7" \
+}
+wvSelectSignal -win $_nWave1 {( "G2" 1 2 3 4 5 6 7 8 9 10 11 12 13 )} 
+wvSetPosition -win $_nWave1 {("G2" 13)}
+wvGetSignalClose -win $_nWave1
+wvScrollUp -win $_nWave1 17
+wvSetCursor -win $_nWave1 194692.843211 -snap {("G1" 3)}
+wvSelectSignal -win $_nWave1 {( "G5" 4 )} 
+wvScrollDown -win $_nWave1 17
+wvScrollDown -win $_nWave1 1
+wvScrollUp -win $_nWave1 18
+wvSelectSignal -win $_nWave1 {( "G2" 5 )} 
+wvSetCursor -win $_nWave1 199529.932483 -snap {("G2" 5)}
+wvSetCursor -win $_nWave1 203848.762191 -snap {("G2" 4)}
+wvExit

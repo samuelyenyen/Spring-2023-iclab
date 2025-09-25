@@ -1,0 +1,53 @@
+ 
+****************************************
+Report : area
+Design : NN
+Version: R-2020.09
+Date   : Sun Mar 19 00:16:51 2023
+****************************************
+
+Library(s) Used:
+
+    slow (File: /RAID2/COURSE/iclab/iclabta01/umc018/Synthesis/slow.db)
+
+Number of ports:                          196
+Number of nets:                         39818
+Number of cells:                        37365
+Number of combinational cells:          35078
+Number of sequential cells:              2285
+Number of macros/black boxes:               0
+Number of buf/inv:                       5891
+Number of references:                     168
+
+Combinational area:             720797.624213
+Buf/Inv area:                    63278.109213
+Noncombinational area:          132866.397114
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (No wire load specified)
+
+Total cell area:                853664.021327
+Total area:                 undefined
+
+Area of detected synthetic parts
+--------------------------------
+  No DW parts to report!
+
+Estimated area of ungrouped synthetic parts
+-------------------------------------------
+                                Estimated  Perc. of
+  Module      Implem.  Count         Area cell area
+  ----------- -------  ----- ------------ ---------
+  DW01_inc    apparch      9      97.7962      0.0%
+  DW_cmp      apparch      5     125.0726      0.0%
+  DW_div_uns      cla      2     765.0721      0.1%
+  DW_fp_add       rtl      5   78715.9541      9.2%
+  DW_fp_exp       rtl      1  144573.3281     16.9%
+  DW_fp_mult      rtl      1   18627.8574      2.2%
+  DW_fp_mult      str      3  206196.5625     24.2%
+  DW_fp_recip     rtl      1   80043.1406      9.4%
+  ----------- -------  ----- ------------ ---------
+  Total:                  27  529144.7837     62.0%
+
+Total synthetic cell area:              529144.7837  62.0%  (estimated)
+
+1

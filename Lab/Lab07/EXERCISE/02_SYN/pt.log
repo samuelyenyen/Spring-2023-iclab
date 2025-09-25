@@ -1,0 +1,195 @@
+
+                                 PrimeTime (R)
+
+              Version P-2019.03-SP5-1 for linux64 - Dec 13, 2019 
+
+                    Copyright (c) 1988 - 2019 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+            or distribution of this software is strictly prohibited.
+# specify parameters
+set DESIGN "CDC"
+CDC
+#Step 1 Read in the design data, which includes a gate-level netlist and associated logic libraries.
+set search_path " ../02_SYN/Netlist 			./ 			~iclabta01/umc018/Synthesis/ 			/usr/synthesis/libraries/syn/ " 
+ ../02_SYN/Netlist    ./    ~iclabta01/umc018/Synthesis/    /usr/synthesis/libraries/syn/ 
+#set link_library { slow.db dw_foundation.sldb }
+set link_path "* slow.db"
+* slow.db
+read_verilog Netlist/$DESIGN\_SYN.v
+1
+current_design $DESIGN
+Information: current_design won't return any data before link (DES-071)
+link_design -keep_sub_designs $DESIGN
+Loading verilog file '/RAID2/COURSE/iclab/iclab081/Lab07/EXERCISE/02_SYN/Netlist/CDC_SYN.v'
+Loading db file '/RAID2/COURSE/iclab/iclabta01/umc018/Synthesis/slow.db'
+Warning: -keep_sub_design option of link_design will be made obsolete and removed from future releases of PrimeTime starting with the 2017.12 release. (PT-007)
+Linking design CDC...
+Information: 351 (74.68%) library cells are unused in library slow..... (LNK-045)
+Information: total 351 library cells are unused (LNK-046)
+Design 'CDC' was successfully linked.
+Information: There are 3350 leaf cells, ports, hiers and 3633 nets in the design (LNK-047)
+1
+#create_clock -period $CLK_period CLK
+read_sdc Netlist/$DESIGN\_SYN.sdc
+
+Reading SDC version 2.1...
+Warning: Setting input delay on clock port (clk1) relative to a clock (clk1) defined at the same port. Command is ignored. (UITE-489)
+Warning: Setting input delay on clock port (clk2) relative to a clock (clk2) defined at the same port. Command is ignored. (UITE-489)
+1
+1
+#Step 6 Specify case and mode analysis settings.
+#Step 7 Back-annotate delay and parasitics.
+read_sdf Netlist/$DESIGN\_SYN.sdf
+
+****************************************
+Report : read_sdf /RAID2/COURSE/iclab/iclab081/Lab07/EXERCISE/02_SYN/Netlist/CDC_SYN.sdf
+	-load_delay cell
+	-analysis_type on_chip_variation
+	-min_type sdf_min
+	-max_type sdf_max
+Design : CDC
+Version: P-2019.03-SP5-1
+Date   : Mon Apr 17 20:53:50 2023
+****************************************
+
+        0 error(s)
+        Number of annotated cell delay arcs :     24891
+        Number of annotated net delay arcs  :      7339
+        Number of annotated timing checks   :      1986
+        Number of annotated constraints     :       859
+        TEMPERATURE: 125.00 (min)  125.00 (max)
+        VOLTAGE    : 1.62 (min)  1.62 (max)
+        PROCESS    : slow (min)  slow (max)
+1
+# set_annotated_check 
+foreach_in_collection x [get_cells */rq1_wptr_reg*] {
+  set_annotated_check -0 -setup -from [get_object_name $x]/CK -to [get_object_name $x]/D -clock rise
+  set_annotated_check -0 -hold  -from [get_object_name $x]/CK -to [get_object_name $x]/D -clock rise
+}
+foreach_in_collection x [get_cell */wq1_rptr_reg*] {
+  set_annotated_check -0 -setup -from [get_object_name $x]/CK -to [get_object_name $x]/D -clock rise
+  set_annotated_check -0 -hold  -from [get_object_name $x]/CK -to [get_object_name $x]/D -clock rise
+}
+foreach_in_collection x [get_cells */rq2_wptr_reg*] {
+  set_annotated_check -0 -setup -from [get_object_name $x]/CK -to [get_object_name $x]/D -clock rise
+  set_annotated_check -0 -hold  -from [get_object_name $x]/CK -to [get_object_name $x]/D -clock rise
+}
+foreach_in_collection x [get_cell */wq2_rptr_reg*] {
+  set_annotated_check -0 -setup -from [get_object_name $x]/CK -to [get_object_name $x]/D -clock rise
+  set_annotated_check -0 -hold  -from [get_object_name $x]/CK -to [get_object_name $x]/D -clock rise
+}
+write_sdf Netlist/$DESIGN\_SYN_pt.sdf
+Warning: Zero transition time will be used at to pins of annotated arcs. Delays on not annotated delay arcs will be estimated using best available slew.  (PTE-066)
+Information: Building multi voltage information for entire design. (MV-022)
+Information: Zero transition time used at to pin of annotated arcs. Delays on not annotated delay arcs will be estimated using best available slew.  (PTE-054)
+Information: Zero transition time used at to pin of annotated arcs. Delays on not annotated delay arcs will be estimated using best available slew.  (PTE-054)
+1
+#Step 8 (Optional) Apply variation.
+#Step 9 Specify power information
+#Step 10 (Optional) Specify options and data for signal integrity analysis.
+#Step 11 (Optional) Apply options for specific design techniques.
+#Step 12 Check the design data and analysis setup.
+check_timing
+Information: Checking 'no_input_delay'.
+Information: Checking 'no_driving_cell'.
+Information: Checking 'unconstrained_endpoints'.
+Information: Checking 'unexpandable_clocks'.
+Information: Checking 'latch_fanout'.
+Information: Checking 'no_clock'.
+Information: Checking 'partial_input_delay'.
+Information: Checking 'generic'.
+Information: Checking 'loops'.
+Information: Checking 'generated_clocks'.
+Information: Checking 'pulse_clock_non_pulse_clock_merge'.
+Information: Checking 'pll_configuration'.
+check_timing succeeded.
+1
+#Step 13 Perform a full timing analysis and examine the results.
+report_timing
+****************************************
+Report : timing
+	-path_type full
+	-delay_type max
+	-max_paths 1
+	-sort_by slack
+Design : CDC
+Version: P-2019.03-SP5-1
+Date   : Mon Apr 17 20:53:50 2023
+****************************************
+
+
+  Startpoint: size_weight_r_reg_1_
+               (rising edge-triggered flip-flop clocked by clk1)
+  Endpoint: w_data_temp2_reg_4_
+               (rising edge-triggered flip-flop clocked by clk1)
+  Path Group: clk1
+  Path Type: max
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock clk1 (rise edge)                                  0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  size_weight_r_reg_1_/CK (DFFHQX4)                       0.00       0.00 r
+  size_weight_r_reg_1_/Q (DFFHQX4)                        0.33 *     0.33 r
+  U2509/Y (INVX4)                                         0.14 *     0.46 f
+  U1639/Y (BUFX4)                                         0.23 *     0.69 f
+  U1110/Y (NOR2X2)                                        0.20 *     0.89 r
+  U1523/CO (ADDFHX2)                                      0.34 *     1.23 r
+  U2955/S (ADDFHX4)                                       0.49 *     1.72 f
+  U2945/Y (XOR2X4)                                        0.24 *     1.96 r
+  U2946/Y (XOR2X4)                                        0.24 *     2.20 r
+  DP_OP_108J1_122_7983_U147/S (CMPR42X2)                  1.07 *     3.27 f
+  U2382/Y (NOR2X4)                                        0.14 *     3.41 r
+  U2379/Y (OAI21X4)                                       0.10 *     3.51 f
+  U3035/Y (AOI21X4)                                       0.15 *     3.66 r
+  U3036/Y (OAI21X4)                                       0.12 *     3.78 f
+  U3037/Y (BUFX20)                                        0.18 *     3.96 f
+  U1277/Y (MX2X4)                                         0.27 *     4.23 r
+  U2691/Y (AOI21X4)                                       0.07 *     4.30 f
+  U2690/Y (NOR2X2)                                        0.15 *     4.45 r
+  U3094/Y (NOR2X4)                                        0.09 *     4.54 f
+  U2291/Y (NAND2X4)                                       0.08 *     4.62 r
+  U2290/Y (NAND3X4)                                       0.09 *     4.71 f
+  U2683/Y (NAND2X4)                                       0.10 *     4.81 r
+  U2473/Y (NAND2X4)                                       0.10 *     4.91 f
+  U2482/Y (INVX4)                                         0.07 *     4.99 r
+  U938/Y (NOR2X2)                                         0.08 *     5.07 f
+  U2222/Y (BUFX4)                                         0.16 *     5.23 f
+  U931/Y (NAND2X2)                                        0.09 *     5.32 r
+  U1266/Y (NAND2X2)                                       0.09 *     5.41 f
+  U2706/Y (NOR2X1)                                        0.11 *     5.53 r
+  U1389/Y (AOI21X1)                                       0.11 *     5.63 f
+  w_data_temp2_reg_4_/D (DFFHQX4)                         0.00 *     5.63 f
+  data arrival time                                                  5.63
+
+  clock clk1 (rise edge)                                  6.00       6.00
+  clock network delay (ideal)                             0.00       6.00
+  clock reconvergence pessimism                           0.00       6.00
+  w_data_temp2_reg_4_/CK (DFFHQX4)                                   6.00 r
+  library setup time                                     -0.37 *     5.63
+  data required time                                                 5.63
+  ------------------------------------------------------------------------------
+  data required time                                                 5.63
+  data arrival time                                                 -5.63
+  ------------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+1
+#Step 14 (Optional) Perform ECO to fix timing violations and recover power.
+#Step 15 Save the PrimeTime session.
+#save_session
+exit
+Information: Defining new variable 'x'. (CMD-041)
+Information: Defining new variable 'DESIGN'. (CMD-041)
+
+Timing updates: 1 (1 implicit, 0 explicit) (0 incremental, 1 full, 0 logical)
+Noise updates: 0 (0 implicit, 0 explicit) (0 incremental, 0 full)
+Maximum memory usage for this session: 1129.12 MB
+CPU usage for this session: 3 seconds 
+Elapsed time for this session: 4 seconds
+Diagnostics summary: 4 warnings, 9 informationals
+
+Thank you for using pt_shell!

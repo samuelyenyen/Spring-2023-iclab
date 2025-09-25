@@ -1,0 +1,16 @@
+1679156725 /RAID2/COURSE/iclab/iclab081/Lab04/Exercise/00_TESTBED/TESTBED.v
+1596562691 /RAID2/EDA/synopsys/synthesis/2020.09/dw/sim_ver/DW_fp_exp.v
+1596562693 /RAID2/EDA/synopsys/synthesis/2020.09/dw/sim_ver/DW_fp_recip.v
+1674996242 /RAID2/COURSE/iclab/iclabta01/umc018/Verilog/umc18_neg.v
+1596562692 /RAID2/EDA/synopsys/synthesis/2020.09/dw/sim_ver/DW_ifp_mult.v
+1596562693 /RAID2/EDA/synopsys/synthesis/2020.09/dw/sim_ver/DW_exp2.v
+1596562692 /RAID2/EDA/synopsys/synthesis/2020.09/dw/sim_ver/DW_fp_dp3.v
+1596562693 /RAID2/EDA/synopsys/synthesis/2020.09/dw/sim_ver/DW_fp_sub.v
+1596562693 /RAID2/EDA/synopsys/synthesis/2020.09/dw/sim_ver/DW_fp_add.v
+1596562667 /RAID2/EDA/synopsys/synthesis/2020.09/dw/sim_ver/DW_fp_mult.v
+1596562693 /RAID2/EDA/synopsys/synthesis/2020.09/dw/sim_ver/DW_fp_div.v
+1596562692 /RAID2/EDA/synopsys/synthesis/2020.09/dw/sim_ver/DW_ifp_fp_conv.v
+1596562692 /RAID2/EDA/synopsys/synthesis/2020.09/dw/sim_ver/DW_fp_ifp_conv.v
+1596562667 /RAID2/EDA/synopsys/synthesis/2020.09/dw/sim_ver/DW_fp_addsub.v
+1596562667 /RAID2/EDA/synopsys/synthesis/2020.09/dw/sim_ver/DW_fp_cmp.v
+1596562692 /RAID2/EDA/synopsys/synthesis/2020.09/dw/sim_ver/DW_ifp_addsub.v

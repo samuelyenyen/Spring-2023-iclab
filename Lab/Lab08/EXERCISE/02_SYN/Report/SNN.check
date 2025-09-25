@@ -1,0 +1,43 @@
+ 
+****************************************
+check_design summary:
+Version:     T-2022.03
+Date:        Mon Apr 24 19:07:51 2023
+****************************************
+
+                   Name                                            Total
+--------------------------------------------------------------------------------
+Cells                                                              29
+    Cells do not drive (LINT-1)                                    29
+--------------------------------------------------------------------------------
+
+Warning: In design 'SNN', cell 'B_411' does not drive any nets. (LINT-1)
+Warning: In design 'SNN', cell 'B_412' does not drive any nets. (LINT-1)
+Warning: In design 'SNN', cell 'B_413' does not drive any nets. (LINT-1)
+Warning: In design 'SNN', cell 'B_415' does not drive any nets. (LINT-1)
+Warning: In design 'SNN', cell 'C28268' does not drive any nets. (LINT-1)
+Warning: In design 'SNN', cell 'C28272' does not drive any nets. (LINT-1)
+Warning: In design 'SNN', cell 'C28292' does not drive any nets. (LINT-1)
+Warning: In design 'SNN', cell 'C28312' does not drive any nets. (LINT-1)
+Warning: In design 'SNN', cell 'C28332' does not drive any nets. (LINT-1)
+Warning: In design 'SNN', cell 'C28352' does not drive any nets. (LINT-1)
+Warning: In design 'SNN', cell 'C28372' does not drive any nets. (LINT-1)
+Warning: In design 'SNN', cell 'C28392' does not drive any nets. (LINT-1)
+Warning: In design 'SNN', cell 'C28412' does not drive any nets. (LINT-1)
+Warning: In design 'SNN', cell 'C28444' does not drive any nets. (LINT-1)
+Warning: In design 'SNN', cell 'C28448' does not drive any nets. (LINT-1)
+Warning: In design 'SNN', cell 'C28468' does not drive any nets. (LINT-1)
+Warning: In design 'SNN', cell 'C28488' does not drive any nets. (LINT-1)
+Warning: In design 'SNN', cell 'C28508' does not drive any nets. (LINT-1)
+Warning: In design 'SNN', cell 'C28528' does not drive any nets. (LINT-1)
+Warning: In design 'SNN', cell 'C28548' does not drive any nets. (LINT-1)
+Warning: In design 'SNN', cell 'C28568' does not drive any nets. (LINT-1)
+Warning: In design 'SNN', cell 'C28588' does not drive any nets. (LINT-1)
+Warning: In design 'SNN', cell 'B_418' does not drive any nets. (LINT-1)
+Warning: In design 'SNN', cell 'B_419' does not drive any nets. (LINT-1)
+Warning: In design 'SNN', cell 'B_420' does not drive any nets. (LINT-1)
+Warning: In design 'SNN', cell 'B_421' does not drive any nets. (LINT-1)
+Warning: In design 'SNN', cell 'B_422' does not drive any nets. (LINT-1)
+Warning: In design 'SNN', cell 'B_423' does not drive any nets. (LINT-1)
+Warning: In design 'SNN', cell 'C28745' does not drive any nets. (LINT-1)
+1

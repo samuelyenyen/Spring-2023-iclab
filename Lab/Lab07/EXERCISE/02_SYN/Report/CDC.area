@@ -1,0 +1,30 @@
+ 
+****************************************
+Report : area
+Design : CDC
+Version: T-2022.03
+Date   : Mon Apr 17 20:53:32 2023
+****************************************
+
+Library(s) Used:
+
+    slow (File: /RAID2/COURSE/iclab/iclabta01/umc018/Synthesis/slow.db)
+
+Number of ports:                           77
+Number of nets:                          3632
+Number of cells:                         3296
+Number of combinational cells:           2904
+Number of sequential cells:               390
+Number of macros/black boxes:               0
+Number of buf/inv:                        597
+Number of references:                     120
+
+Combinational area:              73387.036716
+Buf/Inv area:                     7880.241744
+Noncombinational area:           26162.136517
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (No wire load specified)
+
+Total cell area:                 99549.173232
+Total area:                 undefined
+1

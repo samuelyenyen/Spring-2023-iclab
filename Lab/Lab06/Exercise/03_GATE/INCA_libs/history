@@ -1,0 +1,14 @@
+//
+// File created by:  irun
+// Do not modify this file
+
+s1::(02Apr2023:19:09:00):( irun TESTBED.v -define GATE_TOP -debug -v /RAID2/COURSE/iclab/iclabta01/umc018/Verilog/umc18_neg.v )
+s2::(02Apr2023:20:20:48):( irun TESTBED.v -define GATE_TOP -debug -v /RAID2/COURSE/iclab/iclabta01/umc018/Verilog/umc18_neg.v )
+s3::(02Apr2023:20:46:03):( irun TESTBED.v -define GATE_TOP -debug -v /RAID2/COURSE/iclab/iclabta01/umc018/Verilog/umc18_neg.v )
+s4::(02Apr2023:20:50:30):( irun TESTBED.v -define GATE_TOP -debug -v /RAID2/COURSE/iclab/iclabta01/umc018/Verilog/umc18_neg.v )
+s5::(03Apr2023:10:17:29):( irun TESTBED.v -define GATE_TOP -debug -v /RAID2/COURSE/iclab/iclabta01/umc018/Verilog/umc18_neg.v )
+s6::(03Apr2023:10:40:56):( irun TESTBED.v -define GATE_TOP -debug -v /RAID2/COURSE/iclab/iclabta01/umc018/Verilog/umc18_neg.v )
+s7::(03Apr2023:10:54:42):( irun TESTBED.v -define GATE_TOP -debug -v /RAID2/COURSE/iclab/iclabta01/umc018/Verilog/umc18_neg.v )
+s8::(03Apr2023:11:01:40):( irun TESTBED.v -define GATE_TOP -debug -v /RAID2/COURSE/iclab/iclabta01/umc018/Verilog/umc18_neg.v )
+s9::(03Apr2023:11:21:45):( irun TESTBED.v -define GATE_TOP -debug -v /RAID2/COURSE/iclab/iclabta01/umc018/Verilog/umc18_neg.v )
+s10::(03Apr2023:20:41:28):( irun TESTBED.v -define GATE_TOP -debug -v /RAID2/COURSE/iclab/iclabta01/umc018/Verilog/umc18_neg.v )

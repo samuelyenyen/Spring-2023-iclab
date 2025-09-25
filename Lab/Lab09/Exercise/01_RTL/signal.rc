@@ -1,0 +1,108 @@
+Magic 271485
+Revision Verdi_P-2019.06
+
+; Window Layout <x> <y> <width> <height> <signalwidth> <valuewidth>
+viewPort 8 31 1920 1017 382 179
+
+; File list:
+; openDirFile [-d delimiter] [-s time_offset] [-rf auto_bus_rule_file] path_name file_name
+openDirFile -d / "" "/RAID2/COURSE/iclab/iclab081/Lab09/Exercise/01_RTL/bridge.fsdb"
+
+; file time scale:
+; fileTimeScale ### s|ms|us|ns|ps
+
+; signal spacing:
+signalSpacing 5
+
+; windowTimeUnit is used for zoom, cursor & marker
+; waveform viewport range
+zoom 0.000000 7268.040509
+cursor 0.000000
+marker 0.000000
+
+; user define markers
+; userMarker time_pos marker_name color linestyle
+; visible top row signal index
+top 0
+; marker line index
+markerPos 33
+
+; event list
+; addEvent event_name event_expression
+; curEvent event_name
+
+
+
+COMPLEX_EVENT_BEGIN
+
+
+COMPLEX_EVENT_END
+
+
+
+; toolbar current search type
+; curSTATUS search_type
+curSTATUS ByChange
+
+
+addGroup "G1"
+activeDirFile "" "/RAID2/COURSE/iclab/iclab081/Lab09/Exercise/01_RTL/bridge.fsdb"
+addSignal -h 15 /TESTBED/dut/clk
+addSignal -h 15 /TESTBED/inf/rst_n
+addSignal -h 15 -UNSIGNED /TESTBED/dut/curr_state[2:0]
+addSignal -h 15 -UNSIGNED -holdScope next_state[2:0]
+addGroup "G2"
+addSignal -h 15 /TESTBED/inf/AW_ADDR[16:0]
+addSignal -h 15 -holdScope AW_READY
+addSignal -h 15 -holdScope AW_VALID
+addGroup "G3"
+addSignal -h 15 /TESTBED/inf/W_DATA[63:0]
+addSignal -h 15 -holdScope W_READY
+addSignal -h 15 -holdScope W_VALID
+addGroup "G4"
+addSignal -h 15 /TESTBED/inf/AR_ADDR[16:0]
+addSignal -h 15 -holdScope AR_READY
+addSignal -h 15 -holdScope AR_VALID
+addGroup "G5"
+addSignal -h 15 /TESTBED/inf/R_DATA[63:0]
+addSignal -h 15 -holdScope R_READY
+addSignal -h 15 -holdScope R_RESP[1:0]
+addSignal -h 15 -holdScope R_VALID
+addGroup "G7"
+addSignal -h 15 /TESTBED/inf/B_READY
+addSignal -h 15 -holdScope B_RESP[1:0]
+addSignal -h 15 -holdScope B_VALID
+addGroup "G6"
+addSignal -h 15 -UNSIGNED -UDEC /TESTBED/inf/C_addr[7:0]
+addSignal -h 15 -holdScope C_in_valid
+addSignal -h 15 -holdScope C_data_w[63:0]
+addSignal -h 15 -holdScope C_r_wb
+addGroup "G8"
+addSignal -h 15 /TESTBED/inf/C_data_r[63:0]
+addSignal -h 15 -holdScope C_out_valid
+addGroup "G9"
+
+; getSignalForm Scope Hierarchy Status
+; active file of getSignalForm
+activeDirFile "" "/RAID2/COURSE/iclab/iclab081/Lab09/Exercise/01_RTL/bridge.fsdb"
+
+GETSIGNALFORM_SCOPE_HIERARCHY_BEGIN
+getSignalForm close
+
+"/$unit_0x53ffd77f"
+"/TESTBED"
+"/TESTBED/inf"
+
+SCOPE_LIST_BEGIN
+"/$unit_0x53ffd77f"
+"/TESTBED"
+"/usertype"
+"/TESTBED/inf"
+"/TESTBED/test_p"
+"/TESTBED/dut"
+"/TESTBED/dram_r"
+SCOPE_LIST_END
+
+GETSIGNALFORM_SCOPE_HIERARCHY_END
+
+
